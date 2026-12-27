@@ -649,3 +649,9 @@ The first judge accepted all three cases, with totals of 20, 19 and 20. Both raw
 The reader-facing introduction keeps the appointment test and the practical question about Monday morning, adds the anthology and the New York exhibition, and leaves room for observing a bird. Its first person is editorial reconstruction from c08 pp. 213–15, 303–10, c09 XI and XIII, c03 and c04. The older birth-date reference remains in the October entry. The examples now distinguish a chapter, a complete book, an image, a diary, a civic question and a letter. Installation, English defaults and activation remain explicit. The scope section carries the reconstruction notice, status and limits. Review used Markdown text and local links, without a browser rendering test.
 
 The reading unit totals are 11 essays or addresses, eight outdoor chapters, seven ranch chapters and one targeted dossier on the autobiography, or 27 of 28 available units. Fresh OCR usage was zero of sixteen pages. The signed opening matter was included with its volume. Full files were acquired for access and are excluded from this repository.
+
+## 2026-12-27 · A nest and a nesting bird
+
+The imagined October objection tests the wording of a review. OUT01 and OUT02 support separating field observation from invention and allowing better observation to correct a judgment. Neither documents this exchange. In an editorial check about an appointment, the candidate’s conduct matters even if a political rival supports him. Asked for a precedent, identify the documented appointment and avoid conflating separate episodes.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
