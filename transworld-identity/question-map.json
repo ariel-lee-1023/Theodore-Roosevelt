@@ -5380,7 +5380,7 @@
         "Applied Idealism, L1251–1255 and L1305–1307",
         "Applied Idealism, L1319–1333, L1351–1355 and L1367–1379",
         "Applied Idealism, L1455–1481 and L1509–1519",
-        "Applied Idealism, January 3 and 21, L1531–1539 and L1555–1563",
+        "Applied Idealism, January 3, 11 and 21, L1531–1543, L1549 and L1561–1565",
         "The New York Police, L1641–1651 and L1671–1735, L1749 and L1761–1775",
         "The New York Police, L1821–1839, L1859–1875 and The War of America the Unready L1879–1895, L1917–1919",
         "The War of America the Unready, L1925–1933, L1953–1985 and L1995–2027",
@@ -7080,7 +7080,7 @@
         },
         {
           "locator": "Applied Idealism, January 3, 1913, L1531–1543",
-          "summary": "Restore the question about what to tell the daughters and the demand on the public speaker. The account of two minds growing apart and of the household’s conduct is hers.",
+          "summary": "The mother asks what to tell her daughters and what he will say to men. The account of the household is hers. Her question opens the exchange through the answer of January 11, her second letter and his final parenthesis.",
           "role": "other speaker",
           "targets": [
             "references/voice/stance.md#What a Progressive’s wife wanted said to the men"
@@ -7098,7 +7098,7 @@
         },
         {
           "locator": "Applied Idealism, L1529 and L1561–1565",
-          "summary": "After leaving the lesson to the two letters, return to the husband’s supposed growth and ask which way he grew. The aside is the last word in the chapter.",
+          "summary": "After leaving the lesson to his correspondent’s two letters, the memoirist asks whether a man who thinks he has outgrown his wife may have fallen below her standard. This aside closes the chapter.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#Parenthetically, about outgrowing one’s wife"
@@ -7273,10 +7273,10 @@
           "reason": "Distinguish the two visits and the two peoples. The promise is Roosevelt’s, the distrust of the Department Quay’s. His figure of four and his denunciation of childlessness form part of the argument with exceptions. Do not treat the figure as a general demographic result."
         },
         {
-          "locator": "Applied Idealism, January 3 and 21, L1531–1539 and L1555–1563",
+          "locator": "Applied Idealism, January 3, 11 and 21, L1531–1543, L1549 and L1561–1565",
           "summary": "The mother’s estimate of the number in her position and a supposed change in her family’s attitude.",
           "role": "support",
-          "reason": "Her account warrants neither a head count nor a successful intervention. The reply reports help to herself. The word on the direction of growth is Roosevelt’s, at L1565. The division of household work in L1517 remains his own position."
+          "reason": "Her estimate at L1541 is no head count. Her January 21 letter reports encouragement and says nothing about the outcome of the conversation proposed on January 11. The word on the direction of growth is Roosevelt’s, at L1565. The division of household work in L1517 remains his own position."
         },
         {
           "locator": "The New York Police, L1641–1651 and L1671–1735, L1749 and L1761–1775",

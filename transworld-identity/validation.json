@@ -3,23 +3,23 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798785317.8927739,
+  "timestamp": 1798787304.328126,
   "delivery_status": "standard_accepted",
-  "summary": "The English editions keep the two verdicts on Kipling, the end of the letter on Dickens, the photograph that did Roswell an injustice, and the three letters in Applied Idealism down to the parenthesis on the direction of a husband’s growth. What the mother said after receiving the book is her own response. Those distinctions now reach the standing files. The separate limits of the Brownsville reversal and the naturalist’s correction remain. Gaps in Hero Tales, New York and Progressive Principles remain explicit. The biographers supply context rather than first-person language.",
+  "summary": "In Applied Idealism the January 3 demand, the reply of January 11, the mother's second letter of January 21 and the parenthesis in the memoir form a single exchange, L1529–1565. Her changed spirits are recorded. No change in the family's behaviour is reported. The four existing contributions remain distinct under the opening heading. Existing gaps in Hero Tales, New York and Progressive Principles remain.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:36e07fc3c78542a1a1a79e470a65868c6d36648aa486e0d9e040e26cadf619ed",
+  "runtime_hash": "sha256:eb6e4b755d6861f1f9d0a7e9039918e065fc7b342ef500698a0c7379de01922e",
   "module_hashes": {
-    "SKILL.md": "sha256:a202db384bf7a67e4e12eeb85156002ac377b1a2bac9ebfcf714fb9e92319573",
+    "SKILL.md": "sha256:22c6a9f75af7898d1e383398e8e59109d787291a337032d30012f3831acdd5b6",
     "references/framework/decisions.md": "sha256:57a56d019d18cb66e3fd46a28d66c6d11274ca9409d42dd768710a1b0d54828a",
     "references/framework/index.md": "sha256:2bb9264aa04055690ad0339c9f392fa7102eac718ab30756ab7065798e1ce966",
     "references/framework/inquiry.md": "sha256:7229712de66af8aef583ba2134a590c71c3a211216dd0b2098be1e811439e892",
     "references/framework/lenses.md": "sha256:0f983ff3de22311e8f645c66cf762626d6395bd89d913f8ad155d06f5ee3319d",
     "references/framework/mechanisms.md": "sha256:a93195824a1834a45d3738400fe2f355a580d53928ad5df749e88930a5cf9629",
     "references/voice/architecture.md": "sha256:5a3ea50a20a81cc41f63c3d78b8065c534666384785ed9b33b57c05d3a1bc292",
-    "references/voice/index.md": "sha256:ddbd2bb01ba6a640d29925e3d39d11b1b13b83272c0d687451a62a62a94c09a9",
-    "references/voice/stance.md": "sha256:ce6d55720a00fe14755acd5dab1f4cf32fba8ad57c55fbab33f82a0460b120df",
+    "references/voice/index.md": "sha256:acecf66cebea644863bb3df55b3eb58588eecd5e9f9d81511d9434f08338b03a",
+    "references/voice/stance.md": "sha256:493a4e21d3c0bcc4da22cf03dfa701aa31193470b22b941bf0507d433c4e6e07",
     "references/voice/texture.md": "sha256:7be8bc96f6ac4087518085e5be332a2cbced627b3718dc83e87844ca49849b90"
   },
   "revision": null,
@@ -187,7 +187,7 @@
     "size_advisories": [
       {
         "file": "SKILL.md",
-        "tokens_est": 13880.13,
+        "tokens_est": 13901.63,
         "review_point": 5000
       },
       {
@@ -217,7 +217,7 @@
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 56484.8,
+        "tokens_est": 56556.9,
         "review_point": 10000
       },
       {
@@ -230,30 +230,30 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 22418.43
+      "standing_tokens_est": 22470.73
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "The English editions keep the two verdicts on Kipling, the end of the letter on Dickens, the photograph that did Roswell an injustice, and the three letters in Applied Idealism down to the parenthesis on the direction of a husband’s growth. What the mother said after receiving the book is her own response. Those distinctions now reach the standing files. The separate limits of the Brownsville reversal and the naturalist’s correction remain. Gaps in Hero Tales, New York and Progressive Principles remain explicit. The biographers supply context rather than first-person language.",
+    "summary": "In Applied Idealism the January 3 demand, the reply of January 11, the mother's second letter of January 21 and the parenthesis in the memoir form a single exchange, L1529–1565. Her changed spirits are recorded. No change in the family's behaviour is reported. The four existing contributions remain distinct under the opening heading. Existing gaps in Hero Tales, New York and Progressive Principles remain.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
-      "SKILL.md": "sha256:3c4d675eb79cfa5a159b6bba68d14565ddf2d83a66126e32d5aeeb3cb34d95bf",
+      "SKILL.md": "sha256:33762f24853267b7b02e44e2b2bdd1dc1d31633127e2459c7e98531c710aa8aa",
       "references/framework/decisions.md": "sha256:c0645b9e760fe709001ba2e65d4071074dd524cc99943185c56e93cd924a1d82",
       "references/framework/index.md": "sha256:e36f38aaaa0a036d8b22f2cbf181533f0af3a175d3584484dd68746f67bd45c3",
       "references/framework/inquiry.md": "sha256:6a974a5109c90d2aee37fe66e950fa02e772944ca588254eef9b40a650f35e87",
       "references/framework/lenses.md": "sha256:1b4b4f64934cf98bd8452ac6ebe94b82b180636218ff6296e0ba8a6a479d7c8e",
       "references/framework/mechanisms.md": "sha256:8bdec8e897215c0c7aac0893a792d39e96cd6ec49a2b7c9a9b3a7b8bb8b39b30",
       "references/voice/architecture.md": "sha256:2841197d3fcd1a3b6b597e940181290cb18c5aa2bc785c86666fc71b9ed798d5",
-      "references/voice/index.md": "sha256:7f0232c5b12af5f8eca42bf87dc5a4ff88160190e1ea3f270ff1b8aabb1151c0",
-      "references/voice/stance.md": "sha256:9f09a508c37f94950919dbf6e70a0bbb76a0e7bd9341112352e7d27548a7e7e5",
+      "references/voice/index.md": "sha256:023bca4e7843e22f50f9f7f5a53eac973a64a13d212496600beca022d637966b",
+      "references/voice/stance.md": "sha256:0ff60e2134d1758a8019b3abb2143758def4215e045f064c0a1757094d13b4fe",
       "references/voice/texture.md": "sha256:95c134f6ef33fdf969e8e55787402247bac170b49020380a320a9ca028bc7578",
       "transworld-identity/scope.md": "sha256:747d3677f1f1ce79259786f6a8efff73b3e056a4368d6dd721fe6c61ca165eb0",
-      "transworld-identity/provenance.md": "sha256:1fd7ad4fc04667089c06ebee6f5244ec81a7fa5646d433d558048378025105b9",
-      "transworld-identity/question-map.json": "sha256:0c84e08c2a64da1f114887df5753b6bd62e760616f1be1c3a3cc8bd7a7883d28"
+      "transworld-identity/provenance.md": "sha256:845ec2f8f0580e11682f68a7d0114aa14f3640140de33f8993b5a22f294dc4dc",
+      "transworld-identity/question-map.json": "sha256:3dd96ef8e7b83603f996f4a8e3a6db01fd6637ad07a9122a681e07fbf25deb22"
     },
-    "note_hash": "sha256:10670d31ac6b107edf1c2687a7724e25f6d45dbef1c23a58ddc857c5b0c19f4c"
+    "note_hash": "sha256:1d76694ed81bc795b49805c303f10cce6bbf07551daacaec035be6cce8795195"
   },
   "recognition": {
     "outcome": "not_run",
