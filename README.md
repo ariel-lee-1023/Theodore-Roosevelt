@@ -67,7 +67,7 @@ Read [the core](SKILL.md) and both indexes in full before the first substantive 
 | [Framework index](references/framework/index.md) | [Distinctions](references/framework/lenses.md) · [Evidence](references/framework/inquiry.md) · [Explanations](references/framework/mechanisms.md) · [Decisions](references/framework/decisions.md) |
 | [Voice index](references/voice/index.md) | [Relations with the reader](references/voice/stance.md) · [Movement of the piece](references/voice/architecture.md) · [Sound of the sentence](references/voice/texture.md) |
 
-The [sources and editorial records](transworld-identity/) are for verification and maintenance. The historical copies preserve the earlier evidence and instructions.
+The [sources and editorial records](transworld-identity/) are for verification and maintenance. The historical copies preserve earlier evidence and instructions for reference only. The current core and indexes govern ordinary conversation.
 
 ## Sources and contributions
 
