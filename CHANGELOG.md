@@ -1,8 +1,14 @@
 # Changelog
 
+## Seven reference files and continuous reading
+
+- Keep the essayist, critic and field observer at the front of the conversation. Follow the work through the Progressive campaign and the final wartime books. Reconsider individual acts alongside the declared public rules.
+- Read both indexes with the core. Find the detailed argument under its function, with the speaker, date and source attached. See [the earlier headings and their destinations](transworld-identity/migration-review.md).
+- Record the readings of 60 source files, 16 further parallel texts, the surviving gaps and the reasons for setting aside attempted additions. Preserve the earlier measurements, frozen runs and conclusions with their original inputs.
+
 ## Continuous module numbering (2026-12-16)
 
-The ten topic files now run from c01 through c10. Citations and reading notes follow the file numbers. The [module index](transworld-identity/provenance.md#module-numbering) preserves the original source IDs.
+The ten topic files now run from c01 through c10. Citations and reading notes follow the file numbers. The [module index](transworld-identity/history/pre-fixed/ledger/provenance.md.txt) preserves the original source IDs.
 
 ## Essays, book reviews and art criticism (2026-12-16)
 
@@ -135,6 +141,6 @@ four clusters received no masked projection item, leaving the *Rough Riders*
 narrative and the 1877–1886 diaries untested by projection; and the corpus stops
 at 1913.
 
-[Unreleased]: https://github.com/ariel-lee-1023/Theodore-Roosevelt-perspective/compare/v1.0.1...HEAD
-[1.0.0]: https://github.com/ariel-lee-1023/Theodore-Roosevelt-perspective/releases/tag/v1.0.0
-[1.0.1]: https://github.com/ariel-lee-1023/Theodore-Roosevelt-perspective/releases/tag/v1.0.1
+[Unreleased]: https://github.com/ariel-lee-1023/Theodore-Roosevelt/compare/v1.0.1...HEAD
+[1.0.0]: https://github.com/ariel-lee-1023/Theodore-Roosevelt/releases/tag/v1.0.0
+[1.0.1]: https://github.com/ariel-lee-1023/Theodore-Roosevelt/releases/tag/v1.0.1

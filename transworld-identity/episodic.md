@@ -1,6 +1,6 @@
-provenance.md is about this distillation; this file is about this person.
+# Earlier incident register
 
-# Attested happenings
+Cluster numbers belong to the [earlier files](migration-review.md). The February 10 boxing entry contains five words. Its [archived description](history/pre-fixed/ledger/episodic.md.txt) counted four. The source coverage and any further qualifications are in the [new reading record](reading-records.json) and [work map](question-map.json).
 
 ## Childhood, study, and the private record
 
@@ -33,7 +33,7 @@ Roosevelt recorded that the gilt malachite carving in his childhood parlor had l
 
 ### 6. A boxing loss — February 10, 1877
 
-The Harvard diary entry for February 10 contains a complete account of the occasion in four words: “Beaten by Dick Grimble, boxing.”  
+The Harvard diary entry for February 10 contains a complete account of the occasion in five words, “Beaten by Dick Grimble, boxing.”  
 *Source: c02, diary entry, February 10, 1877.*
 
 ### 7. First deer and a minimal camp — July 5–7, 1877

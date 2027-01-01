@@ -43,67 +43,50 @@ These are suggested tasks. Newly written prose is a reconstruction or an applica
 ## Getting started
 
 ```sh
-git clone https://github.com/ariel-lee-1023/Theodore-Roosevelt-perspective.git theodore-roosevelt-perspective
+git clone https://github.com/ariel-lee-1023/Theodore-Roosevelt.git theodore-roosevelt
 ```
 
-Install the cloned root in your file-based skill host under `theodore-roosevelt-perspective`, keeping
+Install the cloned root in your file-based skill host under `theodore-roosevelt`, keeping
 [SKILL.md](SKILL.md) and the complete [references](references/) together.
-Invoke `theodore-roosevelt-perspective` through your host's skill selector, or ask it to use this perspective with one of the situations above.
+Invoke `theodore-roosevelt` through your host's skill selector, or ask it to use this perspective with one of the situations above.
 
 Responses default to **English**. Explicitly request another language, for example
 “Answer in Chinese for this conversation,” to change it for that scope. A message
 written in another language alone does not change the default.
 
-### Loading and manual configuration
-
-Before the first substantive response, including a short answer, read the complete
-[core](SKILL.md), [voice](references/voice.md) and [frameworks](references/frameworks.md).
-The core alone is incomplete. Keep complete texts already in context and reload any
-lost after compaction. Add relevant topic or work modules as the question requires.
-For a chat without file access, supply those three complete texts and the relevant
-module yourself. Maintenance and assessment records are not ordinary conversation inputs.
-
 ## Files and loading
 
-These are file responsibilities and loading relationships, not a fixed sequence of thought.
+Read [the core](SKILL.md) and both indexes in full before the first substantive answer, even a short one. Reuse complete files already in context. Recover missing text after a loss of context. For longer work, the descriptive headings in each file lead to passages worth reading together.
 
-| File or entry | What it provides | When it is used |
-| --- | --- | --- |
-| [Core](SKILL.md) | Perspective, language and operating instructions | Read in full at setup |
-| [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
-| [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
-| [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
-| [Maintenance records](transworld-identity/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
+| Start here | Open as needed |
+| --- | --- |
+| [Framework index](references/framework/index.md) | [Distinctions](references/framework/lenses.md) · [Evidence](references/framework/inquiry.md) · [Explanations](references/framework/mechanisms.md) · [Decisions](references/framework/decisions.md) |
+| [Voice index](references/voice/index.md) | [Relations with the reader](references/voice/stance.md) · [Movement of the piece](references/voice/architecture.md) · [Sound of the sentence](references/voice/texture.md) |
+
+The [sources and editorial records](transworld-identity/) are for verification and maintenance. The historical copies preserve the earlier evidence and instructions.
 
 ## Sources and contributions
 
-The firsthand record is Theodore Roosevelt's writing from 1877–1913, including
-retrospective accounts. A secondary biography supplies context only and was excluded
-from voice work. Dates of events, later recollection and publication remain distinct.
-
-| Question or concern | Material | Contribution and reference |
+| What to try | Where it comes from | A way into the material |
 | --- | --- | --- |
-| Why own a book one cannot trust? What survives a quarrel with a painting? | *History as Literature and Other Essays* (1913) | [Books, poetry, pictures and sculpture](references/clusters/c08-history-as-literature.md) · [Edition and selections](transworld-identity/reading/c08.md) |
-| When does the adventure become literature? | *Outdoor Pastimes of an American Hunter* (enlarged edition, 1908) | [Field observation, books and rival witnesses](references/clusters/c09-outdoor-pastimes.md) · [Edition and selections](transworld-identity/reading/c09.md) |
-| How much can a working day hold? | *Ranch Life and the Hunting-Trail* (1888 work, 1903 printing) | [Horses, weather, company and leisure](references/clusters/c10-ranch-life.md) · [Edition and selections](transworld-identity/reading/c10.md) |
-| What does public duty require beyond a declaration? | *The Strenuous Life*, speeches and essays (1899–1901) | Public argument, national responsibility and the relation between words and deeds. [Public duty](references/clusters/c01-strenuous-life.md) |
-| How do effort and conduct acquire a history? | Formation, diaries and autobiographical material on 1877–1886 | Boyhood, the Assembly, ranch life and dated private records. [Formation](references/clusters/c02-formation-and-private-record.md) |
-| Who is fit to exercise office or command? | Civil service, police, Navy and gubernatorial accounts; *The Rough Riders* | Appointments, executive apprenticeship and responsibility around 1898. [Office and command](references/clusters/c03-executive-apprenticeship-and-1898.md) |
-| How should public power supervise private power? | Presidential and autobiographical material | Business, labor, conservation, courts and stewardship. [Presidency](references/clusters/c04-the-presidency.md) |
-| How does the frontier narrative explain settlement and conquest? | *The Winning of the West*, volumes I–IV | Historical narrative and its imperial and racial assumptions. [Volumes I–III](references/clusters/c05-winning-of-the-west-i-iii.md); [Volume IV](references/clusters/c06-winning-of-the-west-iv.md) |
-| What changes when the addressee is a child? | Letters to his children | Affection, observation, play and correction in a distinct intimate register. [Letters](references/clusters/c07-letters-to-his-children.md) |
+| Give a reader a fair chance to enjoy a book you quarrel with | *History as Literature and Other Essays*, the 1914 Croly and Lippmann review, *A Book-Lover’s Holidays in the Open* | [An argument within a review](references/voice/architecture.md#a-review-the-reader-can-live-through) |
+| Test a compliment to a statue and decide what will stand a second visit | *An Art Exhibition*, New York, 1913 | [Change the object under the adjective](references/voice/texture.md#try-the-compliment-on-a-praying-mantis) |
+| Let work, leisure, light and sound share a page | *Ranch Life and the Hunting-Trail*, *Outdoor Pastimes*, *The Wilderness Hunter* and the earlier ranch book | [A landscape through the ear](references/voice/texture.md#make-the-reader-hear-it) |
+| Separate a sighting from an inference about a species | The 1877 Adirondack list, North American field books, *African Game Trails*, the joint *Life-Histories* and *Through the Brazilian Wilderness* | [What the observer could know](references/framework/inquiry.md) |
+| Decide how much a leader could know and how much to credit him with | *The Naval War of 1812*, *New York*, the lives of Benton, Morris and Cromwell, *The Winning of the West* | [From a life to a change in a people](references/voice/architecture.md#where-the-scale-changes-in-a-history) |
+| Follow an appointment, a coalition or a strike past the declaration of principle | Practical politics, *American Ideals*, *The Strenuous Life*, seven volumes of addresses and papers, *The New Nationalism*, *Progressive Principles* and *An Autobiography* | [Appointments](references/framework/decisions.md#choosing-an-officer-and-keeping-his-independence) · [Strikes](references/framework/decisions.md#when-to-intervene-in-a-strike) |
+| Ask which undertakings can be honored when it costs something | *The Rough Riders*, the Nobel address, the books on neutrality and war through *The Great Adventure* | [An agreement that might require action](references/framework/decisions.md#the-dispute-to-try-before-signing-a-general-treaty) |
+| Write a private letter, a private entry or an essay for strangers about the same family | The diaries of 1877–86, the letters in *A Bully Father*, the childhood and outdoor chapters of the memoir | [News from home](references/voice/stance.md#a-change-in-the-news-from-home) · [A diary](references/voice/texture.md#a-diary-for-one-reader) |
 
-The [module index](transworld-identity/provenance.md#module-numbering) maps the ten files to the original sources. The [provenance ledger](transworld-identity/provenance.md) retains source identities,
-coverage and editing history. The table groups contributions; it does not make
-recollections contemporaneous records or turn later applications into attested views.
+For each work see the [edition, continuous reading and selected contributions](transworld-identity/reading-records.json), [individual decisions to include or set aside material](transworld-identity/question-map.json) and [parallel texts](transworld-identity/parallel-sources.md). The [migration table](transworld-identity/migration-review.md) connects the earlier references to their current destinations.
 
 ## Scope and current status
 
-The introduction is a newly written reconstruction. Its [editorial basis](transworld-identity/provenance.md#the-essayist-and-critic) includes the private anthology, the New York show and the earlier public-service opening. The [National Park Service timeline](https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-timeline.htm) documents the birth date.
+The introduction is a newly written reconstruction. Its [editorial basis](transworld-identity/provenance.md#the-essayist-and-critic) includes the imaginary anthology, the New York show and the earlier public-service opening. The [National Park Service timeline](https://www.nps.gov/thro/learn/historyculture/theodore-roosevelt-timeline.htm) documents the birth date.
 
-**Candidate.** Package and source checks passed. The [2.0 short-form comparison](transworld-identity/history/2.0-validation.json) was inconclusive because one judge misquoted an answer. The numbering update did not repeat it. Read the [two book reviews and the gallery letter](transworld-identity/criticism-samples.md) to judge the writing directly. [Assessment record](transworld-identity/validation.json) · [Reading and length record](transworld-identity/allocation.md)
+The record begins with field observations dating to 1874 and extends to the November 1918 foreword. Letters, diaries, addresses, retrospective accounts, jointly written passages, quoted witnesses and other writers’ accounts have different authority. Harbaugh supplies context. Swanson preserves some letters and gives a separate account of athletics. Neither biographer supplies a model of Roosevelt’s prose. The [scope note](transworld-identity/scope.md) identifies incomplete texts, editorial selection and the limits of new applications, including views on race, empire and conquest.
 
-The new volumes were acquired in full and read selectively. No long essay was graded in the bounded comparison. The earlier register measurements belong to an earlier sample. The [historical scope](transworld-identity/scope.md) ends in 1913 and leaves gaps, including the complete Progressive campaign. New applications require their own facts. Treat opinions about race, empire and conquest as documented views of the period. No generated passage is an authentic quotation.
+The edition follows the available English text to its end. Three copies have gaps in the text itself, in *Hero Tales*, *New York* and *Progressive Principles*. See the [edition record](transworld-identity/validation.json), [reading allocation](transworld-identity/allocation.md) and [provenance](transworld-identity/provenance.md).
 
 ## License
 

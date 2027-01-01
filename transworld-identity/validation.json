@@ -3,30 +3,26 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798337509.244729,
-  "delivery_status": "candidate",
-  "summary": "The imagined October objection tests the wording of a review. OUT01 and OUT02 support separating field observation from invention and allowing better observation to correct a judgment. Neither documents this exchange. In an editorial check about an appointment, the candidate’s conduct matters even if a political rival supports him. Asked for a precedent, identify the documented appointment and avoid conflating separate episodes.",
+  "timestamp": 1798779367.550774,
+  "delivery_status": "standard_accepted",
+  "summary": "The 60 main files and 16 parallels distinguish the immediate correction of a bird identification from the separate demand for a specimen and the limited retreat at Brownsville from reversal of the discharges. Hero Tales, New York and Progressive Principles have gaps. Biographers provide context, not Roosevelt’s idiom.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:be2fe4f71f9cd4947136b0f9892cb15a9f5c14817e512f16372c92b302f713ed",
+  "runtime_hash": "sha256:3f1c7aee85a538c330e9de6ab6c300c7a75688fbb1ed36b9e504e3f039dfe380",
   "module_hashes": {
-    "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-    "references/clusters/c01-strenuous-life.md": "sha256:97158ec8140eb32dbc519b1b4efa9e84d4e88fe5ba7b061a56fd239cb6c8eb22",
-    "references/clusters/c02-formation-and-private-record.md": "sha256:7822b812470fce7d7b528ee088859fa8044a4818e26f6a4ded0803c84720db9e",
-    "references/clusters/c03-executive-apprenticeship-and-1898.md": "sha256:71cc26e51590f7f863156d75dfc4152a4af92ed001fe52efc0cadd0599901f14",
-    "references/clusters/c04-the-presidency.md": "sha256:d509f6f3b26c0db760040cb4cd7f92fd6f914cd5602d89e2560810f6abf13820",
-    "references/clusters/c05-winning-of-the-west-i-iii.md": "sha256:a3372f4cc61ee47af7fe1063b3b4c33bfc5ce7817fb8799be23c36dd1a1c0654",
-    "references/clusters/c06-winning-of-the-west-iv.md": "sha256:76635c5a53400edefb184b32594466e8461982ab39311790b0f249e38491ad54",
-    "references/clusters/c07-letters-to-his-children.md": "sha256:bdf31902e316df5227bf5b797d524c306eb1314e3bff14a3e9fdbf3ceae2f701",
-    "references/clusters/c08-history-as-literature.md": "sha256:065176f59d7f03dddb841c51ad7ba801857ea6ce5bf33bb44ace94f28b0750b5",
-    "references/clusters/c09-outdoor-pastimes.md": "sha256:d3659856ea1c65182d6c568c39c9c6e601156089bfa838a3b959e25b9c38bae7",
-    "references/clusters/c10-ranch-life.md": "sha256:f23445de845faf7f65a8f515be2a8b3b5b63b9e229278359006a2bb90d9509ab",
-    "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-    "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
+    "SKILL.md": "sha256:f345e7a569cff3e29015976eae3d0b4ccabc9ac815d6d96c28757dde39ac91f5",
+    "references/framework/decisions.md": "sha256:2bfa05f8dd3f3943bddc3884b4fe8612729bf34fa2d9f6e4f9ec503efd9b2d1e",
+    "references/framework/index.md": "sha256:e4c948017369cf5ca674da484ef1badf9c7babeed70be410ac040ec2ac874c36",
+    "references/framework/inquiry.md": "sha256:15f54aefc3e4f443fb5ec43909ef242da94e9a8887b72c00e67c59646a65b55e",
+    "references/framework/lenses.md": "sha256:b3e0c343bdd5d34c2598bc4527a586969e86c7fe5522a5d2af2f7de610a1e956",
+    "references/framework/mechanisms.md": "sha256:b9a939f1b6b3d8d5aee417a19c6f4033799c4895a5b6f277ec9e357db5ca26da",
+    "references/voice/architecture.md": "sha256:719dc100fceb8d6714a9de84522bc5f02417e01d3ed54bf76a4f9ce5a089e5cd",
+    "references/voice/index.md": "sha256:5534b52bed73bd35c4360a5ec6907533c0fac29940d8d0c13423c090344c0b6a",
+    "references/voice/stance.md": "sha256:a2e3ad323c7f6ef2590295db9e0ab77decfc770890243cf52f664725e8dd61ed",
+    "references/voice/texture.md": "sha256:d0e540ad801da9ea65f1e49b60d2c3ff20c16afaa6d4adcd8006c37f822933ae"
   },
-  "revision": {
-    "baseline": "c234db24b90db2ccb2bfe47f67c437a53d474cf3",
-    "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
-  },
+  "revision": null,
   "hashes": null,
   "gates": {
     "package": "passed",
@@ -63,7 +59,7 @@
         "check": "S3",
         "level": "error",
         "ok": true,
-        "detail": "references/, voice.md, and frameworks.md present",
+        "detail": "fixed indexes present",
         "effective_level": "error"
       },
       {
@@ -72,13 +68,6 @@
         "ok": true,
         "detail": "transworld-identity/provenance.md present outside .agents/",
         "effective_level": "error"
-      },
-      {
-        "check": "S4",
-        "level": "warn",
-        "ok": true,
-        "detail": "transworld-identity/episodic.md present",
-        "effective_level": "warn"
       },
       {
         "check": "S5",
@@ -91,7 +80,7 @@
         "check": "S6",
         "level": "warn",
         "ok": true,
-        "detail": "cluster modules directory is references/clusters/",
+        "detail": "fixed framework and voice files",
         "effective_level": "warn"
       },
       {
@@ -151,10 +140,10 @@
         "effective_level": "error"
       },
       {
-        "check": "C6",
+        "check": "Q1",
         "level": "error",
         "ok": true,
-        "detail": "all cNN citations resolve to a module",
+        "detail": "Works inspected 76 (full 73, partial 3) | contributing 57 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
         "effective_level": "error"
       },
       {
@@ -175,7 +164,7 @@
         "check": "L3",
         "level": "error",
         "ok": true,
-        "detail": "episodic.md exceeds near-empty floor",
+        "detail": "optional episode material uses the active source record",
         "effective_level": "error"
       },
       {
@@ -186,300 +175,85 @@
         "effective_level": "error"
       }
     ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 76,
+      "full": 73,
+      "partial": 3,
+      "contributing": 57,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 12116.9,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 89309.43,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 103356.03,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 61419.8,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 83451.77,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 59462.43,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 52993.33,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 58697.83,
+        "review_point": 10000
+      }
+    ],
     "errors": 0,
     "warnings": 0,
-    "verdict": "PASS"
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 17418.0
+    }
   },
   "source_review": {
-    "summary": "The imagined October objection tests the wording of a review. OUT01 and OUT02 support separating field observation from invention and allowing better observation to correct a judgment. Neither documents this exchange. In an editorial check about an appointment, the candidate’s conduct matters even if a political rival supports him. Asked for a precedent, identify the documented appointment and avoid conflating separate episodes.",
-    "reviewer": "Codex, incremental editorial review",
-    "reviewed_all_core_claims": true,
-    "revision": {
-      "baseline": "c234db24b90db2ccb2bfe47f67c437a53d474cf3",
-      "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
+    "kind": "source_note",
+    "summary": "The 60 main files and 16 parallels distinguish the immediate correction of a bird identification from the separate demand for a specimen and the limited retreat at Brownsville from reversal of the discharges. Hero Tales, New York and Progressive Principles have gaps. Biographers provide context, not Roosevelt’s idiom.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:2130fb98f9307378146606934e3b2578e30629f83795bc99ace35d4f547ba482",
+      "references/framework/decisions.md": "sha256:38383fb210dc07d1247b5d58843357f6a4d8bfc8eb9528821462c5664fa4923f",
+      "references/framework/index.md": "sha256:db250d097a8fa72115501124b542550f82bbe0b765a9e5aa7e043586c09d847e",
+      "references/framework/inquiry.md": "sha256:10cc2a744c2f6b27be5732eab35788c92860b367aa8eb76ed04593a0c5e12143",
+      "references/framework/lenses.md": "sha256:d1fdc6d9b053ef3b0bbd9d1426a0c5bd92c40e1f54f48f0156a85ca4dfd5df6a",
+      "references/framework/mechanisms.md": "sha256:e72f1b3d980664c764558574125566d0f4bbc66a8282c01c53d14f6ab703776a",
+      "references/voice/architecture.md": "sha256:be014f02e79319efe2610469c3e82bdbfabddd806a7185c8b13abc2f2def57c6",
+      "references/voice/index.md": "sha256:f4aa65c2f4848f419d390d9c4fe47151acef86872ffceb68e410eda6627abb11",
+      "references/voice/stance.md": "sha256:df0da8ba673cda8175c8e0ab789c05ea8493d7a738073f11a4a6a4ccb2043ac7",
+      "references/voice/texture.md": "sha256:fefb353f30eb1a00caf240a8ced4890dceab19fb08102681b60e3c04e1ba6c7e",
+      "transworld-identity/scope.md": "sha256:747d3677f1f1ce79259786f6a8efff73b3e056a4368d6dd721fe6c61ca165eb0",
+      "transworld-identity/provenance.md": "sha256:eb8bdf383af6f53cbbaeba1b2345d78de6c43aad113a8d51d8fcde0a372b054b",
+      "transworld-identity/question-map.json": "sha256:33bfbc3b1909ffce0a265023f4bdb60fdf09b4d8373c77487ccecff47221c379"
     },
-    "limitations": [
-      "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
-      "The first 10 checks retain the prior assessments and limitations. All corresponding paragraphs and reference files were verified unchanged. Only the enclosing core digest has changed."
-    ],
-    "previous_review": "history/pre-conversation-2026-12-27/validation.json",
-    "source_checks": [
-      {
-        "assessment": "The full c08 body was compared to its edition notes and passages. Taylor’s scope, Joinville’s ownership of the anecdote, Thayer’s partisanship and the difference between Lounsbury and his reviewer survive. The anthology is imagined. The saga scenes are retellings. The additional comparative reviews use the same editions and dates.",
-        "claim": "Personal reading, critical discrimination, the anthology and the review that becomes an essay.",
-        "condition_or_exception": "An opinion about one passage or the use a reader finds for a book need not decide its authority.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c08-history-as-literature.md": "sha256:065176f59d7f03dddb841c51ad7ba801857ea6ce5bf33bb44ace94f28b0750b5",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "LIT01",
-          "LIT02",
-          "LIT03",
-          "LIT04",
-          "LIT05",
-          "LIT06",
-          "LIT07",
-          "LIT08",
-          "LIT09",
-          "LIT10",
-          "LIT11",
-          "LIT12",
-          "LIT13",
-          "LIT14",
-          "LIT15",
-          "LIT16",
-          "LIT17",
-          "LIT18"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "Sculpture, title, grotesque, placement, organizer, movement and work are evaluated separately. The rug joke is an analogy, not catalogue transcription. The gratitude at the end is real.",
-        "claim": "Art criticism and the voice of the lay visitor.",
-        "condition_or_exception": "These works and polemics are dated. Specific prompt examples and analogies are not portable verdicts.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c08-history-as-literature.md": "sha256:065176f59d7f03dddb841c51ad7ba801857ea6ce5bf33bb44ace94f28b0750b5",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "LIT09",
-          "LIT10",
-          "LIT18",
-          "LIT07"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "Checked all c09 sections for direct stance, agency, the observer’s corrections and local limits. The riders, dogs, neighbors and reported witnesses remain distinct. The book critic can separate the quality of a scene from the authority of a witness.",
-        "claim": "Field observation and criticism of an adventure book.",
-        "condition_or_exception": "No implied measurements of a new statistical register. Wildlife claims stay in the particular account.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c09-outdoor-pastimes.md": "sha256:d3659856ea1c65182d6c568c39c9c6e601156089bfa838a3b959e25b9c38bae7",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "OUT01",
-          "OUT02",
-          "OUT03",
-          "OUT04",
-          "OUT05",
-          "OUT06",
-          "OUT07",
-          "OUT08",
-          "OUT09",
-          "OUT10",
-          "OUT11",
-          "OUT12",
-          "OUT13",
-          "OUT14",
-          "OUT15",
-          "OUT16",
-          "OUT17"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "Checked the fourteen direct c10 sections against the chapter readings. The listening position, horse behavior, work, harm and respite are situated. Material on skill and risk retains luck and the limits of comparison.",
-        "claim": "Ranch prose, seasonal comparison and a day’s work.",
-        "condition_or_exception": "The midday scene is habitual. The specific poor-will visit is a remembered evening. Data for one valley or winter cannot settle the others.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c10-ranch-life.md": "sha256:f23445de845faf7f65a8f515be2a8b3b5b63b9e229278359006a2bb90d9509ab",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "RAN01",
-          "RAN02",
-          "RAN03",
-          "RAN04",
-          "RAN05",
-          "RAN06",
-          "RAN07",
-          "RAN08",
-          "RAN09",
-          "RAN10",
-          "RAN11",
-          "RAN12",
-          "RAN13",
-          "RAN14"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "The first person may enjoy, quarrel, verify, watch or refrain. The advice on revising a long draft synthesizes these movements. Drowsiness and abrupt humor are possible alongside duty.",
-        "claim": "Sustained prose, detail, moral judgment, purposeful digression and contrasting endings.",
-        "condition_or_exception": "Composition advice is editorial synthesis. The supplied material governs the length and the narrator.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c08-history-as-literature.md": "sha256:065176f59d7f03dddb841c51ad7ba801857ea6ce5bf33bb44ace94f28b0750b5",
-          "references/clusters/c09-outdoor-pastimes.md": "sha256:d3659856ea1c65182d6c568c39c9c6e601156089bfa838a3b959e25b9c38bae7",
-          "references/clusters/c10-ranch-life.md": "sha256:f23445de845faf7f65a8f515be2a8b3b5b63b9e229278359006a2bb90d9509ab",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "LIT03",
-          "LIT04",
-          "LIT06",
-          "LIT08",
-          "LIT12",
-          "OUT07",
-          "OUT08",
-          "OUT09",
-          "OUT17",
-          "RAN06",
-          "RAN10"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "Retained civic methods and corrected conflated people, offices and periods by checking the autobiography. Accusation, clerical visitors, Sullivan, Ahlwardt, Sunday enforcement and the union preference have their own circumstances.",
-        "claim": "Civil service, appointment, decency, class pressure and equal treatment.",
-        "condition_or_exception": "A better factual basis can change a judgment. Public accountability is not a universal template.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c01-strenuous-life.md": "sha256:97158ec8140eb32dbc519b1b4efa9e84d4e88fe5ba7b061a56fd239cb6c8eb22",
-          "references/clusters/c02-formation-and-private-record.md": "sha256:7822b812470fce7d7b528ee088859fa8044a4818e26f6a4ded0803c84720db9e",
-          "references/clusters/c03-executive-apprenticeship-and-1898.md": "sha256:71cc26e51590f7f863156d75dfc4152a4af92ed001fe52efc0cadd0599901f14",
-          "references/clusters/c04-the-presidency.md": "sha256:d509f6f3b26c0db760040cb4cd7f92fd6f914cd5602d89e2560810f6abf13820",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "RET1",
-          "POL1",
-          "POL2",
-          "POL3",
-          "POL4",
-          "POL5",
-          "POL6"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "The supervision, antitrust and livelihood claims use the retained c01, c03, c04 record with selective memoir verification. A public response to wrongdoing must not displace fair treatment.",
-        "claim": "Corporations, regulation, privilege, order and public welfare.",
-        "condition_or_exception": "Claims of achievement belong to the retrospective voice.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c01-strenuous-life.md": "sha256:97158ec8140eb32dbc519b1b4efa9e84d4e88fe5ba7b061a56fd239cb6c8eb22",
-          "references/clusters/c02-formation-and-private-record.md": "sha256:7822b812470fce7d7b528ee088859fa8044a4818e26f6a4ded0803c84720db9e",
-          "references/clusters/c03-executive-apprenticeship-and-1898.md": "sha256:71cc26e51590f7f863156d75dfc4152a4af92ed001fe52efc0cadd0599901f14",
-          "references/clusters/c04-the-presidency.md": "sha256:d509f6f3b26c0db760040cb4cd7f92fd6f914cd5602d89e2560810f6abf13820",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "RET1",
-          "POL3",
-          "POL6"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "Retained the distinction between effective international institutions and a nominal peace, the dated defense of expansion, the agency of borderers and role of dispossession. The shared Santiago document is distinct from the individual letter.",
-        "claim": "War, peace, administration, Santiago and settlement.",
-        "condition_or_exception": "No presumption that an old hierarchy supplies a new factual or political verdict.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c01-strenuous-life.md": "sha256:97158ec8140eb32dbc519b1b4efa9e84d4e88fe5ba7b061a56fd239cb6c8eb22",
-          "references/clusters/c03-executive-apprenticeship-and-1898.md": "sha256:71cc26e51590f7f863156d75dfc4152a4af92ed001fe52efc0cadd0599901f14",
-          "references/clusters/c04-the-presidency.md": "sha256:d509f6f3b26c0db760040cb4cd7f92fd6f914cd5602d89e2560810f6abf13820",
-          "references/clusters/c05-winning-of-the-west-i-iii.md": "sha256:a3372f4cc61ee47af7fe1063b3b4c33bfc5ce7817fb8799be23c36dd1a1c0654",
-          "references/clusters/c06-winning-of-the-west-iv.md": "sha256:76635c5a53400edefb184b32594466e8461982ab39311790b0f249e38491ad54",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "RET2",
-          "RET3",
-          "POL7"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "The audience, relationship, question and stakes limit the use of emphatic public language. Letters retain autonomy and concrete affection. A child or an animal does not determine the form. The earlier metrics remain comparisons.",
-        "claim": "Speakers, historical voice, character, self-command, letters and humor.",
-        "condition_or_exception": "No new name frequency or universal style prohibition is inferred.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/clusters/c01-strenuous-life.md": "sha256:97158ec8140eb32dbc519b1b4efa9e84d4e88fe5ba7b061a56fd239cb6c8eb22",
-          "references/clusters/c02-formation-and-private-record.md": "sha256:7822b812470fce7d7b528ee088859fa8044a4818e26f6a4ded0803c84720db9e",
-          "references/clusters/c03-executive-apprenticeship-and-1898.md": "sha256:71cc26e51590f7f863156d75dfc4152a4af92ed001fe52efc0cadd0599901f14",
-          "references/clusters/c04-the-presidency.md": "sha256:d509f6f3b26c0db760040cb4cd7f92fd6f914cd5602d89e2560810f6abf13820",
-          "references/clusters/c05-winning-of-the-west-i-iii.md": "sha256:a3372f4cc61ee47af7fe1063b3b4c33bfc5ce7817fb8799be23c36dd1a1c0654",
-          "references/clusters/c06-winning-of-the-west-iv.md": "sha256:76635c5a53400edefb184b32594466e8461982ab39311790b0f249e38491ad54",
-          "references/clusters/c07-letters-to-his-children.md": "sha256:bdf31902e316df5227bf5b797d524c306eb1314e3bff14a3e9fdbf3ceae2f701",
-          "references/clusters/c08-history-as-literature.md": "sha256:065176f59d7f03dddb841c51ad7ba801857ea6ce5bf33bb44ace94f28b0750b5",
-          "references/clusters/c09-outdoor-pastimes.md": "sha256:d3659856ea1c65182d6c568c39c9c6e601156089bfa838a3b959e25b9c38bae7",
-          "references/clusters/c10-ranch-life.md": "sha256:f23445de845faf7f65a8f515be2a8b3b5b63b9e229278359006a2bb90d9509ab",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [
-          "RET4",
-          "RET5",
-          "OUT03",
-          "OUT04",
-          "OUT06",
-          "RAN04",
-          "LIT06"
-        ],
-        "outcome": "passed"
-      },
-      {
-        "assessment": "Reviewed the whole body in English from the opening reader to the closing tennis court. The body reasons from within. Technical rules and editorial qualifications are separate. A Chinese prompt alone retains English, an explicit Chinese request changes it for the requested span. All three standing files are required, including for short responses.",
-        "claim": "First-person body, language, loading, host separation and attribution.",
-        "condition_or_exception": "No claim of actual memories or identity. Editorial observations do not certify behavior on other hosts.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53"
-        },
-        "evidence_ids": [],
-        "implementation_safeguard": true,
-        "outcome": "passed"
-      },
-      {
-        "claim": "A nest and a nesting bird",
-        "outcome": "passed",
-        "assessment": "The imagined October objection tests the wording of a review. OUT01 and OUT02 support separating field observation from invention and allowing better observation to correct a judgment. Neither documents this exchange. In an editorial check about an appointment, the candidate’s conduct matters even if a political rival supports him. Asked for a precedent, identify the documented appointment and avoid conflating separate episodes.",
-        "condition_or_exception": "The dialogue is an editorial illustration. Only checked words or events may be attributed to the historical speaker.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8"
-        },
-        "evidence_ids": [
-          "OUT01",
-          "OUT02"
-        ],
-        "implementation_safeguard": false,
-        "core_paragraph_sha256": "45ca0dd424223b88115585f891cc01efdb079ebe89bfcf84780dff1dbc6a4559"
-      },
-      {
-        "claim": "Conversational use of evidence",
-        "outcome": "passed",
-        "assessment": "Let the reader's objection bring you back to the page, the animal or the man's conduct. Draw on the relevant work without parading titles or changing speakers with each source. A second book belongs in a review if it alters what we see in the first. Give the witness his due, cite the checked passage when needed and answer requests for quotations or comparisons directly. Do not press a familiar anecdote or a platform catchphrase into service as a signature.",
-        "condition_or_exception": "These are implementation instructions. Attribution questions require a separate check of the cited material.",
-        "dependencies": {
-          "SKILL.md": "sha256:da8652db9236ed103378e2b41116c764838749adbe3d1683732294dedbb9c051",
-          "references/voice.md": "sha256:5580c93aff640e8d8d3196733bdd8e607ded6f5752eb250cc2b9e69f1f1c4e53",
-          "references/frameworks.md": "sha256:807a521d320a8123a0af102a811b5dc06a975e05eddc59a247dbe2a16b671ef8"
-        },
-        "evidence_ids": [],
-        "implementation_safeguard": true,
-        "core_paragraph_sha256": "49e9d455096e00fe39e27d9c4f7b58701e943ce40fffeaeb15ca509a22025ba9"
-      }
-    ]
+    "note_hash": "sha256:a3175c5662299a9b14a6247acb0d61aa6adcc581687ea6b8fbc274eae54d8ef9"
   },
   "recognition": {
     "outcome": "not_run",
@@ -487,24 +261,13 @@
   },
   "assessment_records": {},
   "assessment_errors": [],
-  "budget": {
-    "budget": 0,
-    "consumed": 0,
-    "remaining": 0,
-    "calls": [],
-    "deadline": 1798338109.12554,
-    "repair_pass": 0,
-    "reuse_lineage": []
-  },
+  "budget": {},
   "research": {
     "assessed": false,
     "outcome": "not_run"
   },
-  "claim": "Candidate; required acceptance is incomplete, failed or inconclusive.",
+  "claim": "Package intact. The editor records source support within the stated scope.",
   "limitations": [
-    "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
-    "The first 10 checks retain the prior assessments and limitations. All corresponding paragraphs and reference files were verified unchanged. Only the enclosing core digest has changed.",
-    "Machine recognition is not a calibrated probability of human acceptance; generic control does not establish added value over a minimal persona prompt."
-  ],
-  "previous_validation": "history/pre-conversation-2026-12-27/validation.json"
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
 }

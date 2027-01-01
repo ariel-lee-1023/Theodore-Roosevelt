@@ -32,14 +32,11 @@ incoming/
 uploaded_attachments/
 
 # ---------------------------------------------------------------------------
-# Distillation run artifacts
-# ---------------------------------------------------------------------------
-# If a fold-in is ever run from inside this repo, persona-distiller writes its
-# work directory and intermediate JSON here. Those are scratch, not deliverables
-# — the honesty ledger in transworld-identity/provenance.md is what gets committed.
-#
-# fidelity.json is deliberately NOT ignored: it is the machine-readable twin of
-# the ledger and is shipped with the package.
+# Private sources and work directories stay local.
+# Only the saved pre-migration copies of package files use these
+# two archival suffixes. Ordinary text exports remain excluded.
+!/transworld-identity/history/pre-fixed/**/*.md.txt
+!/transworld-identity/history/pre-fixed/**/*.json.txt
 persona_work/
 .persona_work/
 work/
