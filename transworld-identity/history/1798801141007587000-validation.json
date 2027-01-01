@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798787304.328126,
+  "delivery_status": "standard_accepted",
+  "summary": "In Applied Idealism the January 3 demand, the reply of January 11, the mother's second letter of January 21 and the parenthesis in the memoir form a single exchange, L1529–1565. Her changed spirits are recorded. No change in the family's behaviour is reported. The four existing contributions remain distinct under the opening heading. Existing gaps in Hero Tales, New York and Progressive Principles remain.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:eb6e4b755d6861f1f9d0a7e9039918e065fc7b342ef500698a0c7379de01922e",
+  "module_hashes": {
+    "SKILL.md": "sha256:22c6a9f75af7898d1e383398e8e59109d787291a337032d30012f3831acdd5b6",
+    "references/framework/decisions.md": "sha256:57a56d019d18cb66e3fd46a28d66c6d11274ca9409d42dd768710a1b0d54828a",
+    "references/framework/index.md": "sha256:2bb9264aa04055690ad0339c9f392fa7102eac718ab30756ab7065798e1ce966",
+    "references/framework/inquiry.md": "sha256:7229712de66af8aef583ba2134a590c71c3a211216dd0b2098be1e811439e892",
+    "references/framework/lenses.md": "sha256:0f983ff3de22311e8f645c66cf762626d6395bd89d913f8ad155d06f5ee3319d",
+    "references/framework/mechanisms.md": "sha256:a93195824a1834a45d3738400fe2f355a580d53928ad5df749e88930a5cf9629",
+    "references/voice/architecture.md": "sha256:5a3ea50a20a81cc41f63c3d78b8065c534666384785ed9b33b57c05d3a1bc292",
+    "references/voice/index.md": "sha256:acecf66cebea644863bb3df55b3eb58588eecd5e9f9d81511d9434f08338b03a",
+    "references/voice/stance.md": "sha256:493a4e21d3c0bcc4da22cf03dfa701aa31193470b22b941bf0507d433c4e6e07",
+    "references/voice/texture.md": "sha256:7be8bc96f6ac4087518085e5be332a2cbced627b3718dc83e87844ca49849b90"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 76 (full 73, partial 3) | contributing 57 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 76,
+      "full": 73,
+      "partial": 3,
+      "contributing": 57,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 13901.63,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 90185.4,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 104488.73,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 62497.57,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 84236.2,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 61074.57,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 56556.9,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 59948.37,
+        "review_point": 10000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 22470.73
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "In Applied Idealism the January 3 demand, the reply of January 11, the mother's second letter of January 21 and the parenthesis in the memoir form a single exchange, L1529–1565. Her changed spirits are recorded. No change in the family's behaviour is reported. The four existing contributions remain distinct under the opening heading. Existing gaps in Hero Tales, New York and Progressive Principles remain.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:33762f24853267b7b02e44e2b2bdd1dc1d31633127e2459c7e98531c710aa8aa",
+      "references/framework/decisions.md": "sha256:c0645b9e760fe709001ba2e65d4071074dd524cc99943185c56e93cd924a1d82",
+      "references/framework/index.md": "sha256:e36f38aaaa0a036d8b22f2cbf181533f0af3a175d3584484dd68746f67bd45c3",
+      "references/framework/inquiry.md": "sha256:6a974a5109c90d2aee37fe66e950fa02e772944ca588254eef9b40a650f35e87",
+      "references/framework/lenses.md": "sha256:1b4b4f64934cf98bd8452ac6ebe94b82b180636218ff6296e0ba8a6a479d7c8e",
+      "references/framework/mechanisms.md": "sha256:8bdec8e897215c0c7aac0893a792d39e96cd6ec49a2b7c9a9b3a7b8bb8b39b30",
+      "references/voice/architecture.md": "sha256:2841197d3fcd1a3b6b597e940181290cb18c5aa2bc785c86666fc71b9ed798d5",
+      "references/voice/index.md": "sha256:023bca4e7843e22f50f9f7f5a53eac973a64a13d212496600beca022d637966b",
+      "references/voice/stance.md": "sha256:0ff60e2134d1758a8019b3abb2143758def4215e045f064c0a1757094d13b4fe",
+      "references/voice/texture.md": "sha256:95c134f6ef33fdf969e8e55787402247bac170b49020380a320a9ca028bc7578",
+      "transworld-identity/scope.md": "sha256:747d3677f1f1ce79259786f6a8efff73b3e056a4368d6dd721fe6c61ca165eb0",
+      "transworld-identity/provenance.md": "sha256:845ec2f8f0580e11682f68a7d0114aa14f3640140de33f8993b5a22f294dc4dc",
+      "transworld-identity/question-map.json": "sha256:3dd96ef8e7b83603f996f4a8e3a6db01fd6637ad07a9122a681e07fbf25deb22"
+    },
+    "note_hash": "sha256:1d76694ed81bc795b49805c303f10cce6bbf07551daacaec035be6cce8795195"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}
