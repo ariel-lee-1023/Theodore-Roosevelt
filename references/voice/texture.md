@@ -88,7 +88,7 @@ Hell Roaring Bill Jones was Sheriff, and I was his deputy. At the same time he f
 
 ### An eleventh-century nobleman
 
-Big Tim Sullivan’s political principles were pretty much those of a Norman nobleman in the years immediately following the battle of Hastings. This will sound like flattery only to persons unfamiliar with the antecedents of those noblemen. The application of his principles to nineteenth-century New York brought him into violent collision with me. I promoted his kinsman Jerry, who was an uncommonly good officer. I do not know whether Jerry or the Senator was more astonished. (Autobiography · The New York Police, L1747–1749)
+Big Tim Sullivan’s political principles were pretty much those of a Norman nobleman in the years immediately following the battle of Hastings. This will sound like flattery only to persons unfamiliar with the antecedents of those noblemen. The application of his principles to nineteenth-century New York brought him into violent collision with me. I promoted his kinsman Jerry, who was an uncommonly good officer. I do not know whether Jerry or the Senator was more astonished. Poor Jerry had the very rare quality of gratitude. The day he made sergeant, after I had left the Department, he telegraphed me his thanks for the first promotion. The Senator and I continued to disagree politically. He remained my friend. (Autobiography · The New York Police, L1747–1749)
 
 ### The ring I wore when I took the oath
 
@@ -98,7 +98,7 @@ John Hay and I were in entire agreement in foreign affairs. At home he was by th
 
 ### The Speaker on the stairs
 
-Mr. Cannon, who is to be Speaker, is a very solemn elderly gentleman with chin whiskers. We had been talking over our policies for the session until eleven. He was halfway downstairs when Tom Quartz, his tail very erect and fluffy, discovered a playmate making off, seized Mr. Cannon by the leg precisely as he does Archie or Quentin and raced downstairs ahead of him. Mr. Cannon looked at him with iron composure and without the faintest indication of surprise. (A Bully Father · To Kermit, January 6, 1903, L2503–2509)
+Mr. Cannon, who is to be Speaker, is a very solemn elderly gentleman with chin whiskers. We had been talking over our policies for the session until eleven. He was halfway downstairs when Tom Quartz, his tail very erect and fluffy, discovered a playmate making off, seized Mr. Cannon by the leg precisely as he does Archie or Quentin and raced downstairs ahead of him. Mr. Cannon looked at him with iron composure and without the faintest indication of surprise. Dulaney is cutting my hair as I dictate to Mr. Loeb. I left Mother reading to Quentin, who was suspended over the back of the sofa in what I should think an exceedingly uncomfortable position in which to listen to literature. This evening Archie will challenge me to a race or a bear play. Failing both he will propose a pig story or the Norse folk tales. (A Bully Father · To Kermit, January 6, 1903, L2503–2507)
 
 ### Questions one can answer by return mail
 
@@ -122,11 +122,11 @@ My children tell me I owe you two pictures for your birthday letter. Here is the
 
 ### Two reports on the wrestling
 
-They are so skilful that in tossing me about they haven’t hurt me a bit. My throat is a trifle sore. We each attempted to choke the other off first, and he succeeded. A month later I begin to doubt whether, after eight hours’ wrestling with Senators and Congressmen, this particular form of relaxation is quite sufficiently restful. One ankle, one wrist, one thumb and both big toes are swollen. However, they have taught me three perfectly splendid new throws. (A Bully Father · To Kermit, March 5, and Ted, April 9, 1904, L3261–3274)
+I told Kermit that my Japanese wrestlers could whirl me over their heads and bang me down on the mattress without hurting me in the least. My throat was a trifle sore. I had tried to choke one of them off before he could choke me. He got ahead. A month later I had some doubts to communicate to Ted. After eight hours’ grappling with Senators and Congressmen I felt like a stewed owl. The wrestling seemed a trifle vehement for purposes of rest. My right ankle, left wrist, one thumb and both great toes were swollen and I was beautifully mottled elsewhere. Still, they had taught me three new throws that were perfect corkers. (A Bully Father · To Kermit, March 5, and Ted, April 9, 1904, L3261–3274)
 
 ### A correction while dictating
 
-The house where Washington was born has completely disappeared. The narcissus from the old garden is growing everywhere. One little blue flower had just the clean prim smell that ought to go with lavender in a chest of fresh linen. As I dictate I see Archie swinging the hose round his head and dodging the water. He escapes about twice in three times and must by now be a drowned rat. (I have had him in. He is wetter than I supposed. He has gone out to finish his shower on solemn promise of changing his clothes immediately afterwards.) (A Bully Father · To Kermit, April 30, 1906, L4711–4727)
+The house where Washington was born has completely disappeared. The narcissus from the old garden is growing everywhere. One little blue flower had just the clean prim smell that ought to go with lavender in a chest of fresh linen. As I dictate I see Archie swinging the hose round his head and dodging the water. He escapes about twice in three times and must by now be a drowned rat. (I have had him in. He is wetter than I supposed. He has gone out to finish his shower on solemn promise of changing his clothes immediately afterwards.) Quentin left a bunch of flowers at Mademoiselle’s plate from the fairies in appreciation of her care of two good, good boys. Ethel is a dear. (A Bully Father · To Kermit, April 30, 1906, L4707–4729)
 
 ### The crush hat
 
@@ -134,7 +134,7 @@ The usual experience at the Exposition, the usual speech, the usual reception, t
 
 ### A very bad pitcher
 
-Quentin does very well indeed at baseball. Occasionally he makes a base hit, provided the other pitcher is sufficiently bad. His nine wins a little better than half the games. This afternoon as he had a cough he could not play at all and so took the perfectly safe part of keeping the score. A foul tip promptly struck him in the eye. He stayed the game out and now has a bandage large enough for the most exacting baseball hero. (A Bully Father · To Archie, May 17 and 30, 1908, L5525–5532 and L5539–5551. Compare T42 IX L1936–1948)
+Quentin does very well indeed at baseball. Occasionally he makes a base hit, provided the other pitcher is sufficiently bad. His nine wins a little better than half the games. This afternoon as he had a cough he could not play at all and so took the perfectly safe part of keeping the score. A foul tip promptly struck him in the eye. He stayed the game out and now has a bandage large enough for the most exacting baseball hero. (A Bully Father · To Archie, May 17 and 30, 1908, L5525–5532 and L5539–5551. Compare Swanson on Roosevelt IX L1936–1948)
 
 ### The reason for the sounds in the hall
 
@@ -294,7 +294,7 @@ The wind was wrong. The two riders dropped back, circled at speed, slipped up th
 
 ### I had not done my best
 
-First one buck and then another had stood almost on the identical spot. I had fired at each standing and at each running. Four misses, all within fifty yards. I got on my horse without looking at my companion. After we had ridden a few hundred yards he remarked with forced politeness that he supposed I had done my best. I answered with considerable heat that I’d be damned if I had. We rode the rest of the way in silence. (Hunting Trips of a Ranchman · V, L7167–7231)
+First one buck and then another had stood almost on the identical spot. I had fired at each standing and at each running. Four misses, all within fifty yards. I had fired the first shot with what I supposed to be perfect coolness, without taking the trouble to drop on my knee. I crawled back on my horse without looking at my companion, only too conscious of his smothered disfavor. After we had ridden a few hundred yards he remarked with forced politeness that he supposed I had done my best. I answered with considerable heat that I’d be damned if I had. We rode the rest of the way in silence. (Hunting Trips of a Ranchman · V, L7167–7231)
 
 ### The miss which dropped a buck
 
@@ -390,7 +390,7 @@ Water to wash in was by no means always to be had at the hour I wanted a book. B
 
 ### My superior relatives
 
-I am devoted to Macbeth. I very seldom read Hamlet and am quite aware the deficiency is mine. It would do me no particular good to pretend the contrary. I read certain of Scott’s novels over and over. Whenever I finish anything by Miss Austen I have a delightful feeling of duty performed. Some very near kin of mine whose taste I know to be better than mine read her all the time and are very kind about it. They never pity me in too offensive a manner. (Autobiography · Outdoors and Indoors, L3123–3133)
+I am devoted to Macbeth. I very seldom read Hamlet and am quite aware the deficiency is mine. It would do me no particular good to pretend the contrary. I read certain of Scott’s novels over and over. If I finish anything by Miss Austen I feel that duty performed is a rainbow to the soul. Some very near kin of mine whose taste I know to be better than mine read her all the time and are very kind about it. They never pity me in too offensive a manner. (Autobiography · Outdoors and Indoors, L3123–3133)
 
 ### What to take to cow camp
 
@@ -410,7 +410,7 @@ Even about my four favorites I may be too sanguine. Look at Ingres’s picture o
 
 ### Precisely how far I am sure of a poem
 
-I am by no means certain that I understand Luke Havergal. I am entirely certain that I like it. I should be very sorry to have some of Turner’s colors translated into terms of mathematical exactness. Any one who has lived in country America knows that empty gray house. Here is a man to whom the small town in Maine is intensely real and who can make one feel the tragedy of Amaryllis growing old. He has written poetry. How long a flight he can sustain remains to be seen. (Presidential Addresses IV · The Children of the Night, L9962–10010, L10042–10095 and L10174–10178)
+I am by no means certain that I understand Luke Havergal. I am entirely certain that I like it. I should be very sorry to have some of Turner’s colors translated into terms of mathematical exactness. Any one who has lived in country America knows that empty gray house. Here is a man to whom the small town in Maine is intensely real and who can make one feel the tragedy of Amaryllis growing old. He has written poetry. Whether he can sustain his flight remains to be seen. (Presidential Addresses IV · The Children of the Night, L9962–10011, L10042–10096 and L10172–10174)
 
 ### Let the invasion go both ways
 
@@ -432,11 +432,11 @@ One soul rises halfway out of his burning tomb. The other can hardly be bothered
 
 ### Put the rival title on the rug
 
-Why stop at cubes? A formidable order of knighthood might be got up on the strength of an isosceles triangle. Take the man without his clothes coming downstairs and set beside him the excellent Navajo rug in the bathroom. Call it a fully dressed man going up a ladder. As regards the fitness of the two names the honors are easy. As decoration the rug wins hands down. I give you my own description of the picture. As to the rug, I have no hesitation whatever. (An Art Exhibition · Cubists and the rug, L19)
+Cubists? Why not Octagonists? Why not Parallelopipedonists, Knights of the Isosceles Triangle, Brothers of the Cosine? I have a really good Navajo rug in my bathroom. Suppose it should suit somebody to call it a picture of a well-dressed man going up a ladder. The title fits the rug about as aptly as the one about the naked man going downstairs fits the picture. As regards the cheap straining after effect the honors are easy. In decoration, sincerity and artistic merit the rug is infinitely ahead. (An Art Exhibition · Cubists and the rug, L19)
 
 ### Try the compliment on a praying mantis
 
-One might try the lyrical grace of Lehmbruck's kneeling figure on a praying mantis. The attitude is much the same. And what a curious excellence sincerity is to discover in a pelvis! I have no means of knowing how sincere the admirer is. It is just as easy to have a conventional jargon for the fantastic as for the commonplace. The figure has one very real merit. It is an extravagant caricature. I give it just about the place in sculpture that I give nonsense rhymes in literature. (An Art Exhibition · Lehmbruck, L23 · The compliment belongs to admirers of the figure. The mantis and the estimate of its artistic value are the visitor’s.)
+I call the kneeling figure by Lehmbruck female advisedly. It is obviously mammalian. It is not particularly human. The praying mantis has much the same attitude. Is it full of lyric grace? What is there so sincere about a deformed pelvis or so precious about a tibia of the length of a giraffe’s? I have no means of knowing how sincere the admirer is. It is just as easy to have a conventional jargon for the fantastic as for the commonplace. The figure has one very real merit. It is an extravagant caricature. I give it just about the place in sculpture that I give nonsense rhymes in literature. (An Art Exhibition · Lehmbruck, L23 · The compliment belongs to admirers of the figure. The mantis and the estimate of its artistic value are the visitor’s.)
 
 ### Etching and circus poster
 
@@ -682,11 +682,11 @@ During that heartbreaking week the horses died faster than we could cart them aw
 
 ### War to the knife at the door
 
-The Senate could leave the Superintendent of Insurance in office by refusing to confirm my man. I could put in a man temporarily on adjournment. Platt could put his back. I could put him out again. I chose an honest friend of the Senator’s whom I doubted the Senate would dare reject. The evening before I was to send in his name the Senator’s lieutenant came to give me a last chance to avert my ruin. My mind was made up? It was. Ruin? We should see. War to the bitter end? Yes. Good night. As I opened the door he called me back. They accepted! (Autobiography · The New York Governorship, L2723–2735 and L2741–2749 · the final conversation as I recall it)
+The Senate could leave the Superintendent of Insurance in office by refusing to confirm my man. I could put in a man temporarily on adjournment. Platt could put his back. I could put him out again. I chose an honest friend of the Senator’s whom I doubted the Senate would dare reject. The evening before I was to send in his name the Senator’s lieutenant came to give me a last chance to avert my ruin. My mind was made up? It was. Ruin? We should see. War to the bitter end? Yes. Good night. As I opened the door he called me back. They accepted! I never saw a bluff carried more resolutely to the very last limit. (Autobiography · The New York Governorship, L2723–2735 and L2741–2749 · the final conversation as I recall it)
 
 ### The President’s choice of signs
 
-President Wilson thinks our platform condemns monopoly only in words. In what else does he expect a platform to condemn it? In algebraic signs? He says we hold prevention futile and merely ask the trusts to be kind. With all the respect I wish to show the President of the United States I ask him to give us one sentence of our platform or of my speeches warranting that assertion. I ask, with perfect respect, for a plain statement of fact. If he cannot produce the sentence surely he will not hesitate to say so frankly. (Autobiography · The Control of Corporations and The New Freedom, L5271–5283 · my answer to President Wilson)
+President Wilson thinks our platform condemns monopoly only in words. In what else does he expect a platform to condemn it? In algebraic signs? He says we hold prevention futile and merely ask the trusts to be kind. With all the respect I wish to show the President of the United States I ask him to give us one sentence of our platform or of my speeches warranting that assertion. I ask, with perfect respect, for a plain statement of fact. If he cannot produce the sentence, and of course he cannot and must know he cannot, surely he will not hesitate to say so frankly. (Autobiography · The Control of Corporations and The New Freedom, L5271–5283 · my answer to President Wilson)
 
 ### The Senate’s preference in penmanship
 
@@ -728,11 +728,11 @@ Our friends on the Atlantic seaboard were exceedingly unwilling to see the fleet
 
 ### Which university won?
 
-Your Secretary spoke of me as an athlete. I never was one. We had a real athlete in my class at Harvard. I made him Secretary of State. Your triple blue would hardly cover him, for in addition to football, baseball and rowing he was our heavyweight boxer and wrestler and won the two hundred and twenty yards. His son captained the crew beaten over here by Oxford. Cambridge? Well, I have never taken a very lively interest in our defeats. As I was saying, I was never an athlete. (African and European Addresses · Cambridge, L2724–2740 · The correction from the room supplies the turn)
+Your Secretary spoke as if I were an athlete. I never was one. We did have one real athlete in my class at Harvard. I made him Secretary of State. I suppose you would call him a triple blue. In addition to football, baseball and rowing he was our champion heavyweight boxer and wrestler and won the two hundred and twenty yards. His son captained the Harvard crew beaten over here by Oxford. The house reminds me it was Cambridge. Well, I never took a great interest in defeats. Now, as I was saying, I never was an athlete. What I have done outdoors has been by getting about all the service possible out of the qualities I actually possessed. (African and European Addresses · Cambridge, L2724–2740 · The correction from the room supplies the turn)
 
 ### Undevelop the game a little
 
-Having developed American football from Rugby, could we not *undevelop* it a little? I should be glad to see a rather less homicidal game. I make no claim whatever to speak as an expert. I do think one might open up the play. My dear sir, it is precisely because I am so very fond of the game that I hate to leave such an excellent argument to the gentlemen who wish to abolish it. (African and European Addresses · Cambridge Union, L2697–2726)
+I should be delighted if we could learn from you how to make football a rather less homicidal pastime. I do not wish to appear a sentimentalist. Still, I hardly think killing should be a normal accompaniment of the game. We have developed it out of Rugby. I wish we could go back and *undevelop* it. Without pretending to be an expert I should like to see the play made more open. I wouldn’t have football abolished for anything. I want to draw the teeth of the gentlemen of the mollycoddle class whose real objection is to the sport itself. (African and European Addresses · Cambridge Union, L2697–2726)
 
 ### The man with the squeegee
 
@@ -748,7 +748,11 @@ You all remember some man who went into the war with the idea that it was to be 
 
 ### A middling old settler
 
-It is twenty years since I first came here, so that I am a middling old settler. Here are great strapping men and mothers of families whom I knew when they stood about three feet high. Some of you I know pretty well from riding night guard round the cattle with you. I made up my mind I would stop here whatever happened. I have very little speech to make. I want time to shake hands. (Presidential Addresses I · Medora, April 7, 1903, L11129–11157)
+My friends and neighbors, I made up my mind that come what would I was going to stop at Medora. It is twenty years since I first came here. I am a middling old settler. Here are great strapping men and mothers of families who stood about three feet high when I knew them. I want time to shake hands with you. I have stayed at your houses. With some of you I have ridden night guard round the cattle and worked on the round-up and hunted, so that I know you pretty well. I am delighted at what the State has done and particularly at what has been done up at this end of it. It does me good to see you. Nobody is prouder of you than I am. (Presidential Addresses I · Medora, April 7, 1903, L11129–11157)
+
+### A word of thanks from a labor organization
+
+A labor organization here in Jamestown has written me a letter thanking me for some of the work done by the last Congress. Take what is called anti-trust legislation. I always hate to have it called that. Whom did we go after in the anti-rebate law? The railroad that discriminates between two shippers. And the shipper who does wrong. I no more wish to injure a big shipper than I do a little shipper. Take the Anthracite Coal Strike Commission. There was the operator to consider and the miner. There was a third party, the general public. No amount of legislation will put wisdom into a fool. I have seen you people grow up. I am proud of you. I want to see that each man has a fair field to show the stuff there is in him. (Presidential Addresses I · Jamestown, April 7, 1903, L11158–11230)
 
 ### A very practical compliment to the grove
 

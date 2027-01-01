@@ -1,5 +1,11 @@
 # Changelog
 
+## The choice of books, company and last words
+
+- Restore the full force of the five-foot shelf dispute, the two novels one boy might read and the very different reasons for wanting a man in office.
+- Carry an exchange past the apparent ending in a mother’s letters, a first canvass and a correction from Cambridge. Keep the judgments and the changes of company in the ordinary reading path.
+- Amend the existing [work map](transworld-identity/question-map.json) and [reading record](transworld-identity/reading-records.json). Keep the earlier work, its historical records and the existing reading boundary.
+
 ## Seven reference files and continuous reading
 
 - Keep the essayist, critic and field observer at the front of the conversation. Follow the work through the Progressive campaign and the final wartime books. Reconsider individual acts alongside the declared public rules.

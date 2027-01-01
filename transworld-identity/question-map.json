@@ -88,7 +88,8 @@
         "Foreword, January 1, 1916, L127–203",
         "V, L2631–2698, L2736–2744",
         "VI, L2981–3003",
-        "II, L986–1011"
+        "II, L986–1011",
+        "IX, L5403–5429"
       ],
       "items": [
         {
@@ -361,7 +362,7 @@
         },
         {
           "locator": "IX, L5345–5386",
-          "summary": "Offer an uncomplimentary instance from one’s own reading while keeping real limits on the indulgence accorded taste.",
+          "summary": "Pleasure in a good book no more carries moral credit than a taste for fruit. The latitude ends abruptly where a pleasure strikes the reader as vicious. Tolstoy gets both verdicts.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#The disadvantages of disliking prunes"
@@ -454,6 +455,14 @@
           "role": "support",
           "targets": [
             "references/voice/texture.md#What to take to cow camp"
+          ]
+        },
+        {
+          "locator": "IX, L5403–5429",
+          "summary": "Refuse to defend a preference while insisting on it. Length, investment in the lovers and the kind of book change what sort of ending is wanted.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#Whether He is to marry Her"
           ]
         },
         {
@@ -1212,19 +1221,31 @@
         "To Archie, November 8, 1908, L5595–5611",
         "To Alice after Puerto Rico, L1585–1592, with August 28, 1904, L1561–1577",
         "To Kermit, April 14 and Ted, April 20, 1905, L4157–4173 and L4177–4195. Compare T22 L3931–3968, L3991–3999 and L4019–4023",
-        "To Ted, January 14 and Ethel, January 18, 1901, L2160–2218"
+        "To Ted, January 14 and Ethel, January 18, 1901, L2160–2218",
+        "To Kermit, November 19, 1905, L4481–4515",
+        "To Kermit, January 6, 1903, L2503–2507",
+        "To Kermit, November 4, 1903, L2951–2963",
+        "To Kermit, April 30, 1906, L4707–4729",
+        "To Ted, October 4 and 11, 1903, L2781–2793 and L2825–2845",
+        "To Ted, October 4, 11 and 24, and Kermit, October 19, 1903, L2793–2805, L2831–2845 and L2865–2895",
+        "To Ted, October 4, 24 and November 4, 1903, L2807–2813, L2895–2899, L2937–2943, to Kermit October 19, L2865–2873",
+        "To Joel Chandler Harris, October 12, 1901, L2847–2855 and June 9, 1902, L2375–2387",
+        "Winters at the White House, L1323, letters on Edwin Arlington Robinson",
+        "To Kermit, February 23, 1908, L5411–5425",
+        "Undated excerpt to Ted, Origins of Fatherhood, L465–478. Compare Diaries L7363–7369 and Autobiography L893",
+        "To Archie, May 17 and 30, 1908, L5525–5532 and L5539–5551. Compare Swanson on Roosevelt IX L1936–1948"
       ],
       "items": [
         {
           "locator": "To Kermit, February 29, 1908, L5431–5441",
-          "summary": "Ask which people a caricature left invisible and which it caught permanently. Give the offended reader a reason to go on reading it.",
+          "summary": "Six days after dismissing Tom Pinch, agree again with Kermit, disrespect the man whose character is said to matter so little, defend the Americans the caricature missed and recognize those it caught.",
           "role": "support",
           "targets": [
             "references/framework/lenses.md#The America Dickens missed and the Americans he caught"
           ]
         },
         {
-          "locator": "To Ted, October 4, 11 and 24, and Kermit, October 19, 1903, L2793–2805, L2831–2843 and L2865–2895",
+          "locator": "To Ted, October 4, 11 and 24, and Kermit, October 19, 1903, L2793–2805, L2831–2845 and L2865–2895",
           "summary": "Set a sufficient standard, then ask what wins the contest for which the training was wanted. Give the son an actual instance in which the writer was inferior.",
           "role": "support",
           "targets": [
@@ -1232,12 +1253,13 @@
           ]
         },
         {
-          "locator": "To a publishing friend and to Kermit on Edwin Arlington Robinson, Winters at the White House, L1321–1329",
-          "summary": "Acknowledge the private object in an official appointment. Keep the expectation of competent work apart from the reason for selecting the man. Return the credit to the boy.",
-          "role": "support",
+          "locator": "Winters at the White House, L1323, letters on Edwin Arlington Robinson",
+          "summary": "In the embedded fragments the expectation of competent work differs from the stronger motive for appointing the poet. Kerr supplies the story of Kermit’s request. Roosevelt calls Robinson the boy’s poet.",
+          "role": "other speaker",
           "targets": [
             "references/framework/lenses.md#Your poet has got a place"
-          ]
+          ],
+          "cue": "Kerr supplies Kermit’s request. Roosevelt’s two recipients are a publishing friend and Kermit."
         },
         {
           "locator": "To Ted, February 6, 1904, L3203–3209",
@@ -1321,7 +1343,7 @@
           ]
         },
         {
-          "locator": "To Ted, October 4, 24 and November 4, 1903, L2807–2813, L2897–2900, L2937–2943, to Kermit October 19, L2865–2871",
+          "locator": "To Ted, October 4, 24 and November 4, 1903, L2807–2813, L2895–2899, L2937–2943, to Kermit October 19, L2865–2873",
           "summary": "Keep the horse’s strength and temperament constant and try changing your conduct. Give the first imperfect success and a separate defect later.",
           "role": "support",
           "targets": [
@@ -1329,8 +1351,8 @@
           ]
         },
         {
-          "locator": "To Ted, October 4 and 11, 1903, L2781–2793 and L2825–2829",
-          "summary": "Name the exact increment the boy wants, what he might lose later, the doubt which won him leave and the later decision which brought it to an end.",
+          "locator": "To Ted, October 4 and 11, 1903, L2781–2793 and L2825–2845",
+          "summary": "Give the boy his say where the parent is genuinely doubtful. A week later separate what the masters say from what the boy accepts and bring his own changed riding and hypothetical command into the reckoning.",
           "role": "revision",
           "targets": [
             "references/framework/decisions.md#Second squad or third"
@@ -1458,15 +1480,15 @@
           ]
         },
         {
-          "locator": "To Kermit, November 19, 1905, L4481–4497",
-          "summary": "Take the son’s point seriously. Give a strong preference, a personal reason, an exception and a different kind of story for the little ones.",
+          "locator": "To Kermit, November 19, 1905, L4481–4515",
+          "summary": "Share the boy’s argument about what endings can bear. The experience in the police force gives a reason. Pass from Selous’s stories to the little boys’ own doings and the flowers left in the garden.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#When the child has an opinion of a novel"
           ]
         },
         {
-          "locator": "Undated excerpt to Ted, Origins of Fatherhood, L465–478. Compare T01 L7363–7369 and T09 L893",
+          "locator": "Undated excerpt to Ted, Origins of Fatherhood, L465–478. Compare Diaries L7363–7369 and Autobiography L893",
           "summary": "Find an equivalent to the child’s triumph in another department. Make the admission exact enough to let the boy know where he did better.",
           "role": "support",
           "targets": [
@@ -1482,8 +1504,8 @@
           ]
         },
         {
-          "locator": "To Kermit, November 4, 1903, L2949–2963, January 18, 1904, L3119–3139 and May 28, L3296–3313",
-          "summary": "Let the addressee’s news interrupt what outsiders might have come to hear about. Spend the attention on the very part of the telegram that can be shared.",
+          "locator": "To Kermit, November 4, 1903, L2951–2963",
+          "summary": "Make the message on Panama a clause fixing the moment the boys’ news came. Read the cheers with the household. Stop short of returning to Panama.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#Where the letter’s great event belongs"
@@ -1491,7 +1513,7 @@
         },
         {
           "locator": "To Kermit, January 6, 1903, L2487–2503",
-          "summary": "Give the missing child the familiar room and follow the chase one obstruction at a time. Stop at the different rates of return.",
+          "summary": "Follow the chase one obstruction at a time. Only the pursuer returns. Leave the last few steps to him.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#Jack changes sofas"
@@ -1515,7 +1537,7 @@
         },
         {
           "locator": "To Archie, January 2, 1908, L5387–5401",
-          "summary": "Let one necessary intervention lead to the more disturbing discovery that one is no longer needed in the play.",
+          "summary": "The boys have grown past needing their father in the play. Ask Archie about the games they had together, then give the latest bulletin on Scamp and the kitchen cat.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#When the boys managed it all themselves"
@@ -1563,8 +1585,8 @@
           ]
         },
         {
-          "locator": "To Kermit, January 6, 1903, L2503–2509",
-          "summary": "Give an important visitor exactly as much official business as a kitten will allow. Match the two dignities at the foot of the joke.",
+          "locator": "To Kermit, January 6, 1903, L2503–2507",
+          "summary": "Give the future Speaker and the kitten their equal dignity. Change the time to the haircut while dictating, the upside-down literary audience and the evening’s alternatives.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#The Speaker on the stairs"
@@ -1620,8 +1642,8 @@
           ]
         },
         {
-          "locator": "To Kermit, April 30, 1906, L4711–4727",
-          "summary": "Go from a lost house to the one thing still alive from the garden. Interrupt the office scene for an actual check on an estimate. Put the result in parentheses with the bargain made on the spot.",
+          "locator": "To Kermit, April 30, 1906, L4707–4729",
+          "summary": "Go from a lost house to flowers still alive. Interrupt the dictation for an actual check on an estimate. Close the parenthesis and go on to Quentin’s flowers and a word about Ethel.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#A correction while dictating"
@@ -1636,11 +1658,27 @@
           ]
         },
         {
-          "locator": "To Archie, May 17 and 30, 1908, L5525–5532 and L5539–5551. Compare T42 IX L1936–1948",
+          "locator": "To Archie, May 17 and 30, 1908, L5525–5532 and L5539–5551. Compare Swanson on Roosevelt IX L1936–1948",
           "summary": "Record the improvement. Restrict it by a mortifyingly exact condition. Make the occasion of prudence supply the adventure.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#A very bad pitcher"
+          ]
+        },
+        {
+          "locator": "To Joel Chandler Harris, October 12, 1901, L2847–2855 and June 9, 1902, L2375–2387",
+          "summary": "Put the less expected title first in esteem and own an unfashionable reason for gratitude. In the later note let the children’s interest in the writer intervene, and make room for him on the porch.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#What I wrote to Joel Chandler Harris"
+          ]
+        },
+        {
+          "locator": "To Kermit, February 23, 1908, L5411–5425",
+          "summary": "Agree about Tom Pinch, then disclose the fondness. Keep the class insult and the judgment of the work independent. The borrowed phrase about the pathetic is omitted.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#Tom Pinch and the gentleman"
           ]
         },
         {
@@ -1762,12 +1800,6 @@
           "summary": "Retrospective service, bereavement and the family’s afterlives.",
           "role": "other speaker",
           "reason": "Archie sent the cable about the old lion. Do not import what later happened to any child into Roosevelt’s assessments of them as boys and girls."
-        },
-        {
-          "locator": "To Joel Chandler Harris, October 12, 1901, L2845–2859 and June 9, 1902, L2375–2387",
-          "summary": "Begin by surprising a writer about which of his writings you prize most. Acknowledge the critical objection and own the unfashionable second preference.",
-          "role": "support",
-          "reason": "The domestic use of a book and private critical preference are developed at greater length in the reading and family passages. These notes add settings."
         },
         {
           "locator": "To the editor of Country Life in America, in Summers at Sagamore, L597–604",
@@ -1982,12 +2014,14 @@
         "Guildhall, May 31, L7616–7636, L7650–7670 and L7698–7710",
         "VI, L2124–2136",
         "X, L3604–3620",
-        "XI, L4554–4572"
+        "XI, L4554–4572",
+        "Appendix F, pp. 525–527, L8568–8592",
+        "Appendix F, p. 525, L8566"
       ],
       "items": [
         {
           "locator": "Appendix F, L8564–8612",
-          "summary": "Test an appeal to the final judgment of time by comparing two successive posterities. Keep the room for agreement at the very top.",
+          "summary": "Try two successive posterities, then let an eminently competent judge do the choosing. Even agreement on the first few poets is precarious.",
           "role": "support",
           "targets": [
             "references/framework/lenses.md#Which posterity"
@@ -2343,7 +2377,7 @@
         },
         {
           "locator": "VIII, L3058–3070",
-          "summary": "State just what you would have wanted a friend to do. Admit how delighted you were that he failed. Give his second shot its due.",
+          "summary": "Put the folly of taking chances first. Admit the initial error and the keen pleasure in a friend’s miss. Give him his second shot and the boy his better view.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#The miss I was exceedingly glad of"
@@ -2351,7 +2385,7 @@
         },
         {
           "locator": "XIV, L6468–6488, L6572–6586 and L6640–6646, with L6356–6368",
-          "summary": "Retell a necessity from the point of the earlier choice. Let father and son differ frankly about a kill. Keep the later selection by length of horn.",
+          "summary": "Keep the photographs he already had, the calf, the final necessity which the son regretted and the father’s unqualified satisfaction in the specimen. The later choices follow the horn.",
           "role": "other speaker",
           "targets": [
             "references/voice/stance.md#What was necessary at ten yards"
@@ -2497,6 +2531,23 @@
           "cue": "The purported concealment of the colobus"
         },
         {
+          "locator": "Appendix F, pp. 525–527, L8568–8592",
+          "summary": "Give Eliot the modest claim. Try the actual exclusions on a shelf ten times as long, distinguish the playwright from the poet, and come back to the claim.",
+          "role": "support",
+          "targets": [
+            "references/framework/decisions.md#What I would leave out of fifty feet"
+          ]
+        },
+        {
+          "locator": "Appendix F, p. 525, L8566",
+          "summary": "Set a critic’s gradation beside the critic’s actual usefulness to this reader. Let an admitted ignorance point in the opposite direction.",
+          "role": "dissent",
+          "targets": [
+            "references/voice/stance.md#At the head of the third class"
+          ],
+          "cue": "An English reviewer’s ranking of Kipling and my objection to following it"
+        },
+        {
           "locator": "Foreword, L190, V, L2050 and the address at L7598",
           "summary": "The settler claim accompanies explicit racial ranking of African peoples and a description of inhabited countries as waste spaces.",
           "role": "support",
@@ -2522,9 +2573,9 @@
         },
         {
           "locator": "Appendix F, L8440–8522 and L8592–8612",
-          "summary": "The original packing list, later additions and responses to Eliot’s list.",
+          "summary": "The packing list as a whole, including the remembered titles and additions.",
           "role": "support",
-          "reason": "The two retained judgments explain the use and the changing tests of choice. The whole list would mislead as a canon or a tally of books finished on the expedition."
+          "reason": "Bundles and later additions would mislead as a canon or a tally of works finished. The separate appraisals of Eliot, the reviewer’s Kipling and the rival judgments of posterity can be followed without turning inventory into recommendation."
         },
         {
           "locator": "Publisher’s note L226–231, I L486–495, L506–545 and L552–557",
@@ -2927,7 +2978,9 @@
         "Sorbonne, L1242–1253 and L1288–1336",
         "Oxford, L3855–3868 and L3966–3984",
         "Khartum, L728–746, L760–797 and L817–838",
-        "Christiania dinner, L1883–1939"
+        "Christiania dinner, L1883–1939",
+        "Cambridge Union, May 26, L2662–2686, L2724–2740 and L2811–2832",
+        "Guildhall, L2905–2939, with African Game Trails L7616–7638"
       ],
       "items": [
         {
@@ -3108,7 +3161,7 @@
           ]
         },
         {
-          "locator": "Guildhall, L2905–2939, with T03 L7616–7638",
+          "locator": "Guildhall, L2905–2939, with African Game Trails L7616–7638",
           "summary": "Put the local official’s advantage ahead of the instruction to his distant superiors. Name their remedy and his claim on them during his tenure.",
           "role": "support",
           "targets": [
@@ -3199,7 +3252,7 @@
           "cue": "A cowboy’s defense recalled in the Sorbonne address, followed by the speaker’s judgment"
         },
         {
-          "locator": "Cambridge Union, May 26, L2662–2686 and L2811–2832",
+          "locator": "Cambridge Union, May 26, L2662–2686, L2724–2740 and L2811–2832",
           "summary": "Turn the audience’s warning into permission to speak and wait until after the sermon to acknowledge the offense.",
           "role": "other speaker",
           "targets": [
@@ -3242,7 +3295,7 @@
         },
         {
           "locator": "Cambridge, L2724–2740",
-          "summary": "Make the exaggerated compliment land on the more deserving classmate. Let the house put you right about its own victory. Take up the first sentence again.",
+          "summary": "Put the honors on the classmate. Meet the Cambridge correction with a confession of partiality and go straight back to how much can be done with ordinary powers.",
           "role": "other speaker",
           "targets": [
             "references/voice/texture.md#Which university won?"
@@ -3251,7 +3304,7 @@
         },
         {
           "locator": "Cambridge Union, L2697–2726",
-          "summary": "Attach the reversal to a word the enthusiasts use to describe their achievement.",
+          "summary": "Start with what killing has to do with sentiment. Undo the verb for the game’s development. Want the change all the more for detesting the men who would abolish the sport.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#Undevelop the game a little"
@@ -5376,12 +5429,21 @@
         "The New York Police, letter to Riis following the 1894 election, L1579–1597",
         "The Natural Resources of the Nation, L3777–3811",
         "The Big Stick and the Square Deal, L4103",
-        "The Natural Resources of the Nation, L3893–3905"
+        "The Natural Resources of the Nation, L3893–3905",
+        "Outdoors and Indoors, L2971–2979 and L3111–3123",
+        "Outdoors and Indoors, L3097–3109",
+        "Applied Idealism, January 3, 1913, L1531–1543",
+        "Applied Idealism, January 11, 1913, L1545–1559",
+        "Applied Idealism, January 21, 1913, L1561",
+        "Applied Idealism, L1529 and L1561–1565",
+        "The New York Police, L1627–1639 and Applied Idealism L1379",
+        "Social and Industrial Justice, L4289–4295 and L4303–4307",
+        "The Peace of Righteousness, L4911–4913, compare Progressive Principles L6756–6811"
       ],
       "items": [
         {
-          "locator": "Outdoors and Indoors, L2971–2979 and L3119–3123",
-          "summary": "Join two pleasures often opposed in talk. Bring each within modest means. Move from the specialist’s subject to the question he has to answer about other men.",
+          "locator": "Outdoors and Indoors, L2971–2979 and L3111–3123",
+          "summary": "Turn from the special subjects to the most urgent need of a public man. Give him poetry and novels first. Enjoyment need be neither costly nor at odds with serious study.",
           "role": "support",
           "targets": [
             "references/framework/lenses.md#Where the statesman goes for human nature"
@@ -5389,7 +5451,7 @@
         },
         {
           "locator": "Outdoors and Indoors, L3107, L3135–3147 and L3229–3241",
-          "summary": "Concede the comparative advantage claimed and then inquire about the destination. Reverse the relation of profit and pleasure between reading and a household.",
+          "summary": "Concede the distance and dismiss the destination. Compare even the Presidency to the household, with a proviso. Reverse the relation of profit and pleasure between reading and a life.",
           "role": "support",
           "targets": [
             "references/framework/lenses.md#Suppose he does travel farthest"
@@ -5471,7 +5533,7 @@
         },
         {
           "locator": "Applied Idealism, L1509–1519 and L1522–1529",
-          "summary": "Specify the distance traveled. Keep equal rights, different obligations, a dissenting friend and the demand for competent use together.",
+          "summary": "Keep the changed degree of conviction, the unaltered domestic obligations and Antin’s dissent. The exercise of a right matters most to him. His purported contrast to Haiti exposes the racial limits to this reasoning.",
           "role": "revision",
           "targets": [
             "references/framework/lenses.md#What changed about woman suffrage"
@@ -5687,8 +5749,8 @@
           ]
         },
         {
-          "locator": "The New York Police, L1627–1637 and Applied Idealism L1379",
-          "summary": "Retain the admission against a method one advocates. Distinguish inducing someone fit to enter the competition from procuring him the place.",
+          "locator": "The New York Police, L1627–1639 and Applied Idealism L1379",
+          "summary": "The proper intervention is recruiting. Keep the family’s use of the job and the new friends’ common judgment on the prize fight. Promotions depend on a less easily policed test.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#The worse difficulty with the better test"
@@ -6290,7 +6352,7 @@
           ]
         },
         {
-          "locator": "The Peace of Righteousness, L4911–4913, compare T32 L6756–6811",
+          "locator": "The Peace of Righteousness, L4911–4913, compare Progressive Principles L6756–6811",
           "summary": "Test the obligation to arbitrate where one thinks the other party has a particularly poor case.",
           "role": "support",
           "targets": [
@@ -6509,8 +6571,8 @@
           ]
         },
         {
-          "locator": "Applied Idealism, January 3, 11 and 21, 1913, L1531–1563",
-          "summary": "Take seriously the complainant’s correction of a public exhortation. Except the verdict on herself. Give her something for a private conversation and leave her the choice of the listener.",
+          "locator": "Applied Idealism, January 11, 1913, L1545–1559",
+          "summary": "Dismiss the verdict the letter itself disproves. Spare her a judgment of her own husband and give the unqualified name for the conduct she describes. Return both letters for her to use.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#The letter which disposed of one charge"
@@ -6658,8 +6720,8 @@
           "cue": "the Senators’ proposal and my undertaking to Bristow"
         },
         {
-          "locator": "Social and Industrial Justice, L4289–4291 and L4303–4307",
-          "summary": "Distinguish the spokesman from his instructions. Reopen the point conceded to be impossible. Make the publicly defensible qualification carry the joke.",
+          "locator": "Social and Industrial Justice, L4289–4295 and L4303–4307",
+          "summary": "Keep the relief and derision in the sudden distinction between the man and his title. Follow the solemn absurdity out to Bishop Spalding and the genuine sociologist.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#A sociologist with practical experience"
@@ -6836,7 +6898,7 @@
         },
         {
           "locator": "The New York Police, L1747–1749",
-          "summary": "Date the comparison, let the reader make a flattering mistake and then bring the quarrel up to the year in which an innocent relative’s promotion is at issue.",
+          "summary": "Date the compliment and let the reader discover what it means. Come back to the entirely separate merits of the kinsman and a kindness the younger man remembered after the Commissioner left.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#An eleventh-century nobleman"
@@ -6997,6 +7059,49 @@
           "role": "support",
           "targets": [
             "references/voice/texture.md#The dangerous adjective in a temperate letter"
+          ]
+        },
+        {
+          "locator": "Outdoors and Indoors, L3097–3109",
+          "summary": "Enter a private collection by way of the wrong room. What consigned the books there makes them a delight. A collection of personal pride finds practically no admirers.",
+          "role": "support",
+          "targets": [
+            "references/voice/architecture.md#The best place to browse at Sagamore"
+          ]
+        },
+        {
+          "locator": "Practical Politics, L677–691 and L703–705",
+          "summary": "The chief of the opposition, beaten in turn, joins the canvass. Leave to the man who secured the nomination the right to take his candidate off the street. End on the outcome.",
+          "role": "other speaker",
+          "targets": [
+            "references/voice/architecture.md#The whole of my canvass on Sixth Avenue"
+          ],
+          "cue": "The saloon-keeper’s grievance and Joe Murray’s distribution of the work as I remember them"
+        },
+        {
+          "locator": "Applied Idealism, January 3, 1913, L1531–1543",
+          "summary": "Restore the question about what to tell the daughters and the demand on the public speaker. The account of two minds growing apart and of the household’s conduct is hers.",
+          "role": "other speaker",
+          "targets": [
+            "references/voice/stance.md#What a Progressive’s wife wanted said to the men"
+          ],
+          "cue": "The mother’s letter, including her report of her husband’s words"
+        },
+        {
+          "locator": "Applied Idealism, January 21, 1913, L1561",
+          "summary": "The correspondent wants her own story used for others. Distinguish the encouragement she reports from the family conversation she does not report.",
+          "role": "other speaker",
+          "targets": [
+            "references/voice/stance.md#The use she wished made of her story"
+          ],
+          "cue": "Her reply to the letter and the gift of the book"
+        },
+        {
+          "locator": "Applied Idealism, L1529 and L1561–1565",
+          "summary": "After leaving the lesson to the two letters, return to the husband’s supposed growth and ask which way he grew. The aside is the last word in the chapter.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#Parenthetically, about outgrowing one’s wife"
           ]
         },
         {
@@ -7169,9 +7274,9 @@
         },
         {
           "locator": "Applied Idealism, January 3 and 21, L1531–1539 and L1555–1563",
-          "summary": "The correspondent estimates the number of wives in her position and compares the effects of unequal social contact. She reports encouragement on receipt of the book.",
+          "summary": "The mother’s estimate of the number in her position and a supposed change in her family’s attitude.",
           "role": "support",
-          "reason": "He distinguishes her report from facts he can verify. He adds the closing possibility of the husband’s downward growth. No letter establishes the eventual outcome of a family conversation."
+          "reason": "Her account warrants neither a head count nor a successful intervention. The reply reports help to herself. The word on the direction of growth is Roosevelt’s, at L1565. The division of household work in L1517 remains his own position."
         },
         {
           "locator": "The New York Police, L1641–1651 and L1671–1735, L1749 and L1761–1775",
@@ -7428,12 +7533,6 @@
         {
           "locator": "In Cowboy Land, L1091–1101",
           "summary": "Pass the injury down a chain and give its least expected recipient the last act. Disentangle people whom the retaliator has thrown together.",
-          "role": "support",
-          "reason": "The crossing of two judgments about a companion, the price another man paid and the unanswered testimony in the cabin already give three contrasted lengths of narration."
-        },
-        {
-          "locator": "Practical Politics, L677–691 and L703–705",
-          "summary": "Tell how a man who beat one soundly and another who backed the winning side could both become one’s indispensable allies. Admit the limits of one’s personal canvass.",
           "role": "support",
           "reason": "The crossing of two judgments about a companion, the price another man paid and the unanswered testimony in the cabin already give three contrasted lengths of narration."
         },
@@ -7852,7 +7951,7 @@
         },
         {
           "locator": "III, L3083–3126 and L3187–3252",
-          "summary": "Keep separate the general liability, the service required of each and the political consequence claimed for refusing the obligation.",
+          "summary": "Let the tax collector answer the appeal to volunteer. Distinguish a position of greatest service from an exemption. Keep the Kansas correspondent’s wish to include girls and the refusal on which Roosevelt would deprive a man of the vote.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#Who goes under the same dog tent?"
@@ -9255,7 +9354,7 @@
         },
         {
           "locator": "V, L7167–7231",
-          "summary": "Allow the kind man just time enough to collect an unanswerable consolation. Answer it and end the ride.",
+          "summary": "Start the miss with an inexcusable omission. Give the companion’s disfavor time to work up to a cheap consolation. Answer it and finish the ride in silence.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#I had not done my best"
@@ -9544,7 +9643,7 @@
           "targets": [
             "references/framework/mechanisms.md#A deer for a deer"
           ],
-          "cue": "The same ranch account recurs with adjusted dates and estimates in T22 V, L6346–6414. The ratios are estimates of the bag."
+          "cue": "The ranch account recurs with adjusted dates and estimates in Outdoor Pastimes V, L6346–6414. The ratios are estimates of the bag."
         },
         {
           "locator": "Hunting in the Cattle Country, L8731–8898",
@@ -13734,7 +13833,8 @@
         "Fitchburg, September 2, 1902, L5288–5308 and L5381–5399, compare Wheeling L5719–5744",
         "Banquet for Nicholas Murray Butler, April 19, 1902, L1611–1665 and L1714–1736",
         "Louisiana Purchase Exposition, L11906–12048, L12088–12182",
-        "Mechanics’ Pavilion, May 13, 1903, L13573–13592, compare St Louis L11951–11976"
+        "Mechanics’ Pavilion, May 13, 1903, L13573–13592, compare St Louis L11951–11976",
+        "Jamestown, April 7, 1903, L11158–11230"
       ],
       "items": [
         {
@@ -13947,7 +14047,7 @@
         },
         {
           "locator": "Medora, April 7, 1903, L11129–11157",
-          "summary": "Date the relationship by the height of the children. Let recognition do the work of a formal tribute, then stop to greet the people.",
+          "summary": "Date the relationship by the height of the children. After asking for time to shake hands, dwell on the old night guard. Narrow the State to this end of it and tell the neighbors how it feels to be back.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#A middling old settler"
@@ -13967,6 +14067,14 @@
           "role": "support",
           "targets": [
             "references/voice/texture.md#The other ninety-five per cent"
+          ]
+        },
+        {
+          "locator": "Jamestown, April 7, 1903, L11158–11230",
+          "summary": "A letter of thanks suggests the topic. Object to the name commonly given the legislation, go from the two shippers to the third party in a public settlement, and return to pride in the people and the chance the law can offer.",
+          "role": "support",
+          "targets": [
+            "references/voice/texture.md#A word of thanks from a labor organization"
           ]
         },
         {
@@ -14182,7 +14290,8 @@
         "Second session, Fifty-seventh Congress, L7560–7630",
         "Second session, Fifty-eighth Congress, L9393–9466",
         "Butte excerpt, May 27, 1903, L1184–1201, L1222–1240 and L1291–1300",
-        "Second session, Fifty-eighth Congress, L9080–9156"
+        "Second session, Fifty-eighth Congress, L9080–9156",
+        "Second session, Fifty-seventh Congress, L7280–7298, compare Presidential Addresses I L6511–6519 and L10340–10349"
       ],
       "items": [
         {
@@ -14338,7 +14447,7 @@
           ]
         },
         {
-          "locator": "Second session, Fifty-seventh Congress, L7280–7298, compare volume I, T25 L6511–6519 and L10340–10349",
+          "locator": "Second session, Fifty-seventh Congress, L7280–7298, compare Presidential Addresses I L6511–6519 and L10340–10349",
           "summary": "Give a narrow change its actual office. A measure of little ordinary effect may be justified for the occasion when it matters.",
           "role": "revision",
           "targets": [
@@ -15063,7 +15172,8 @@
         "Annual message, December 5, L9334–9362 and L9722–9739",
         "Medical Association, January 10, L10434–10501",
         "Piedmont Park, October 20, L4383–4415",
-        "Mobile, October 23, L5272–5289"
+        "Mobile, October 23, L5272–5289",
+        "The Children of the Night, L9962–10011, L10042–10096 and L10172–10174"
       ],
       "items": [
         {
@@ -15326,7 +15436,7 @@
           ]
         },
         {
-          "locator": "The Children of the Night, L9962–10010, L10042–10095 and L10174–10178",
+          "locator": "The Children of the Night, L9962–10011, L10042–10096 and L10172–10174",
           "summary": "Shift the certainty from explanation to pleasure. Put a local image beside a very old feeling. Give the small volume its due and keep the larger question open.",
           "role": "support",
           "targets": [
@@ -15423,9 +15533,9 @@
         },
         {
           "locator": "Children L10011–10174 and medical speeches L8483–8496 and L10456–10478",
-          "summary": "Poetry, editorial headnote and staffing denominators.",
+          "summary": "Poems quoted in a presidential review, editorial headnote, variant given name and staffing denominators.",
           "role": "support",
-          "reason": "Robinson’s quotations illustrate selection. The piece’s inclusion is editorial. A shortfall against peacetime officer requirements and a campaign estimate of the fraction of the existing army supportable do not yield one interchangeable percentage."
+          "reason": "The words of the poems belong to Robinson. The heading calls the item an Outlook review written during the Presidency. L9983 has Edward in the supplied text. Use the surname here, with Edwin Arlington Robinson in Kerr’s account, T02 L1323. A shortfall against peacetime officer requirements and a campaign estimate of the fraction of the existing army supportable do not yield one interchangeable percentage."
         },
         {
           "locator": "Consular reform L11148–11178, methods L11342–11377 and AFL L11510–11549",
@@ -18194,7 +18304,9 @@
         "VII, L6663–6738",
         "XI, L10296–10348, L10389–10479",
         "II, L1160–1208",
-        "X, L9116–9149"
+        "X, L9116–9149",
+        "VIII, the missing boat, L6954–7107, L7372–7404 and L7858–7900",
+        "VIII, the conversation and footnote, L7690–7718 and L7858–7900"
       ],
       "items": [
         {
@@ -18254,8 +18366,8 @@
           ]
         },
         {
-          "locator": "VIII, the missing boat, L6954–7107, L7372–7404 and L7860–7900",
-          "summary": "Separate proof of loss, the inference about who took the boat and the explanation offered for taking it.",
+          "locator": "VIII, the missing boat, L6954–7107, L7372–7404 and L7858–7900",
+          "summary": "The horse-stealing charge could be false, the threat real and the boat stolen. Let their confidence in escape determine the pursuit, then let the prisoner explain what stopped him from asking for help.",
           "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#What the red mitten failed to explain"
@@ -18416,7 +18528,7 @@
           "cue": "The other hunters’ comparison and the author’s experience"
         },
         {
-          "locator": "VIII, the conversation and footnote, L7690–7718 and L7860–7900",
+          "locator": "VIII, the conversation and footnote, L7690–7718 and L7858–7900",
           "summary": "Give a captive’s pride the room it claims without pretending the two men were free to come and go on the same terms.",
           "role": "other speaker",
           "targets": [
@@ -19865,7 +19977,7 @@
           "targets": [
             "references/framework/decisions.md#A reserve for the wrong season"
           ],
-          "cue": "Later distinction between bands from T22 VIII and IX, L8513–8535, L8848–8862 and L9766–9795."
+          "cue": "Later distinction between bands in Outdoor Pastimes VIII and IX, L8513–8535, L8848–8862 and L9766–9795."
         },
         {
           "locator": "The Mule-Deer, L2346–2407",
@@ -21955,7 +22067,7 @@
           "targets": [
             "references/framework/decisions.md#The honest man in the direct primary"
           ],
-          "cue": "In 1910 he insists on publication before election. See the refusal in September 1908, T31 L45701–46188."
+          "cue": "In 1910 he insists on publication before election. See the refusal in September 1908, Presidential Addresses VII L45701–46188."
         },
         {
           "locator": "Fargo, September 5, L21570–21717, L23069–23230 and L23731–23933",
@@ -22631,7 +22743,8 @@
         "Grant at Galena, L579–595",
         "Character and Success, L365–375",
         "Military Preparedness and Unpreparedness, L483–489",
-        "The Two Americas, L621–639"
+        "The Two Americas, L621–639",
+        "The Eighth and Ninth Commandments in Politics, May 12, 1900, L387–391, compared with the annual message of December 5, 1905, Presidential Addresses IV L7833–7891"
       ],
       "items": [
         {
@@ -22888,7 +23001,7 @@
           ]
         },
         {
-          "locator": "The Eighth and Ninth Commandments in Politics, May 12, 1900, L387–391, compared with annual message, December 5, 1905, T28 L7833–7891",
+          "locator": "The Eighth and Ninth Commandments in Politics, May 12, 1900, L387–391, compared with the annual message of December 5, 1905, Presidential Addresses IV L7833–7891",
           "summary": "Preserve the change in remedy. Set the objection to an unenforceable prohibition beside the later argument about whose money was spent. The test for favors survives both positions.",
           "role": "revision",
           "targets": [
@@ -23324,7 +23437,7 @@
         },
         {
           "locator": "I, L495–562",
-          "summary": "Separate the man who opened a way from the people able to hold the ground, even where both figured in the conquest.",
+          "summary": "Preserve Roosevelt’s delight in the hunter’s attraction to a life he helped displace, the hunter’s own retreat and the farms that made conquest last.",
           "role": "support",
           "targets": [
             "references/framework/mechanisms.md#The pioneer who moved on"
@@ -26615,7 +26728,7 @@
         },
         {
           "locator": "The Pennsylvania election, L61–69",
-          "summary": "Distinguish what someone expected a choice to achieve from what it would achieve.",
+          "summary": "Roosevelt asserts his explanation of the vote without any poll of the miners here. Preserve the force of both his attributions and the distinction between the promise he thought they trusted and the prospect he saw.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#Why men vote for the machine that defeated their bills"
@@ -26865,7 +26978,8 @@
         "The Teutonic thesis, L11–23",
         "Chamberlain on Carthage, L23",
         "The value of the book, L7, L15 and L23–27",
-        "Title matter and footnote, L33–37"
+        "Title matter and footnote, L33–37",
+        "The roll of antipathies, L11, and note 9, L37"
       ],
       "items": [
         {
@@ -26895,10 +27009,18 @@
           ]
         },
         {
-          "locator": "Title matter and footnote, L33–37",
-          "summary": "A translator’s title and a reader’s shared enthusiasm for ranking Greek above Latin.",
+          "locator": "The roll of antipathies, L11, and note 9, L37",
+          "summary": "In a footnote to the indictment of Chamberlain’s hatreds, own the pleasure taken in one entirely gratuitous attack. The critic’s preference can stand without an instruction to banish Latin.",
           "role": "support",
-          "reason": "Preserve the fact of the translation and the critical occasion. An avowed preference affords no argument for excluding either literature."
+          "targets": [
+            "references/voice/stance.md#An antipathy I share with Chamberlain"
+          ]
+        },
+        {
+          "locator": "Title matter and footnote, L33–37",
+          "summary": "The bibliographical note on John Lees and a proposed rule excluding Latin from a reader’s library.",
+          "role": "support",
+          "reason": "The review addresses a translation. The vehement personal ranking in note 9 supplies no rule of exclusion for other readers. Keep the aside as an expression of the critic’s own pleasure."
         }
       ]
     },
@@ -26913,7 +27035,8 @@
         "Reyles, L7–15",
         "Dr. Dwight’s freedom, L27–43 and L51",
         "Hyde and the closing appeal, L67–75 and L133",
-        "Authorities, L19–23, L43 and L67–75"
+        "Authorities, L19–23, L43 and L67–75",
+        "Hyde and the closing appeal, L67–75, L125 and L133"
       ],
       "items": [
         {
@@ -26960,7 +27083,7 @@
           ]
         },
         {
-          "locator": "Hyde and the closing appeal, L67–75 and L133",
+          "locator": "Hyde and the closing appeal, L67–75, L125 and L133",
           "summary": "Distinguish a highly personal recommendation from a public demand one does mean to make on others.",
           "role": "support",
           "targets": [
@@ -26999,7 +27122,7 @@
         },
         {
           "locator": "The cave drawings, L19–23",
-          "summary": "Judge similar results against what was within each maker’s reach and what he was trying to accomplish.",
+          "summary": "The resemblance leads to opposite verdicts. The second judgment turns on an imputation of deliberate imitation and a historical scheme the critic took for granted.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#How far has the draughtsman come"
@@ -27136,7 +27259,7 @@
         },
         {
           "locator": "Boston address, L73–81 and L125–137",
-          "summary": "Examine the evidence for ordinary life and for what might have deflected its course.",
+          "summary": "Demand an imaginative reconstruction of daily life from its remains. Allow slow change its full weight, then resist a comparison of an equal number of hours with Gettysburg. That comparison is about intensity.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#Hides and woollens on a working day"
@@ -27144,7 +27267,7 @@
         },
         {
           "locator": "Boston address, L77–89",
-          "summary": "Follow a principle into the case in which its author most wants to excuse a favorite.",
+          "summary": "Grant the sermon its power and the book its literary excellence. Track the extra step from admiration to an asserted moral consistency and let the biblical comparison land against Carlyle.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#When the moralist changes the meaning of a word"
@@ -27152,7 +27275,7 @@
         },
         {
           "locator": "Boston address, L49–57 and L113–121",
-          "summary": "An account that stays in the reader’s mind can come to stand for the fact it explains.",
+          "summary": "Roosevelt attributed a revolution in thought chiefly to prose, judging natural selection itself an incomplete explanation. Bring his period view into the argument about a picture displacing the record.",
           "role": "support",
           "targets": [
             "references/framework/mechanisms.md#The explanation that gets onto the bookshelf"
@@ -27160,7 +27283,7 @@
         },
         {
           "locator": "Boston address, L129–145",
-          "summary": "Identify the rewards offered to local competitors during a long occupation and the rule that outlives it.",
+          "summary": "Ask which rivals a violent occupation rewarded, then what their success cost. Keep the racial and civilizational cast of Roosevelt’s account of despotism, including the comparison with the Tuareg of his own day.",
           "role": "support",
           "targets": [
             "references/framework/mechanisms.md#How a conquered prince wins independence and keeps a despotism"
@@ -27168,7 +27291,7 @@
         },
         {
           "locator": "Boston address, L141–153",
-          "summary": "Change a procession of distant lives into an account the listeners’ own children will hear.",
+          "summary": "Let sound gather the listeners into the old worlds. Carry the glory past the victor to those who paid for it, then bring the historian to the hearers’ own children and finish on the moral assurance of the address.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#From the sound of a keel to a judgment on the audience"

@@ -6,15 +6,15 @@
 
 ### The explanation that gets onto the bookshelf
 
-Why did Darwin and Huxley make so great a stir where writers on evolution had made so little? I strongly suspect the books themselves had a good deal to do with it. Their books kept their places on the ordinary reader’s shelf. Accounts of rival explanations stayed with the specialist, and in the public mind evolution and natural selection became almost the same thing. The poet can fix a mistake still more firmly. Keats supplied the wrong Spaniard and the very words that come to mind at the thought of the Pacific. The history of a conviction cannot settle the scientific question. (History as Literature and Other Essays · Boston address, L49–57 and L113–121)
+I believe the chief reason why Darwin and Huxley revolutionized the thought of the age was the astounding circumstance that their books were interesting to read. Look for them on the shelves of any cultivated man. Now try to get hold of Lamarck or Cope. I do not regard the earlier attempts to explain evolution as very much more unsatisfactory, by way of complete explanation, than natural selection itself. Yet with most people evolution and natural selection have come to mean about the same thing. The poet can do even better. In the matter of the discovery of the Pacific Keats could not so much as get the name of the discoverer right. What words do you think of the instant I mention the discovery? (History as Literature and Other Essays · Boston address, L49–57 and L113–121)
 
 ### A violent independence in action with obedience in thought
 
-The unruly baron resents interference with his pleasures and submits meekly in intellectual matters. Try the very best sort of baron. In Joinville’s account St. Louis asks him to choose between leprosy and mortal sin. He will take thirty sins. Intellectual liberty cost him no great effort to surrender. Leprosy concerned him exceedingly. He could even find a pleasure in the persecution his duty prescribed. Sympathy with the man’s way of seeing helps one discover the relation. It leaves one free to condemn the rule. (Productive Scholarship · Taylor and Joinville, L23–31)
+Here is a baron who will go to the length of outlawry before he lets anybody interfere with what he wants to do. In matters of thought he cheerfully submits to the very men who show as much servility to authority as tyranny in exercising it. Why, what does it cost him to abstain from making an intellectual inquiry which has no attraction for him? To harry a heretic or a Jew might be a positive pleasure in addition to being a duty. Take one of the very best of the barons. St. Louis in the interest of the higher morality asks Joinville whether he would rather have leprosy or commit a mortal sin. Leprosy was something real. Our excellent Joinville would rather commit thirty mortal sins. (Productive Scholarship · Taylor and Joinville, L23–31)
 
 ### What a bad painting may do for a good painter
 
-Davies, Kuhn, Gregg and their associates did an uncommonly useful thing in showing New York some pictures very little to my liking. A man with a gift for doing something out of the common had a chance to do it without first satisfying a conventional standard. The American work shows the gain. Barnum’s mermaid suggests how ridicule itself might be made profitable. It takes a multitude of small admissions to make the mermaid pay. One enthusiast with means might buy the picture. An amusing suspicion about a motive remains a suspicion. (An Art Exhibition · Occasion and effect, L7–19 and L27)
+I think it highly probable that some of the exhibitors had as keen an appreciation of the pecuniary possibilities of human folly as Barnum had when he exhibited his mermaid. Thousands will pay a trifle to see a faked mermaid. One of the thousands, if he has the money, may buy a Cubist picture. Now look at the American work. There wasn’t a trace of simpering self-satisfaction anywhere in that show. A man who had something of his own to say and could say it had no need to measure up or down to a fossilized standard. The extremists may deserve next to nothing for what they have done with their liberty. They did unquestionably help break the fetters. (An Art Exhibition · Occasion and effect, L7–19 and L27)
 
 ### How an orthodox critic acquired the liberty to publish his protest
 
@@ -52,7 +52,7 @@ The man who comes here from overseas has been pulled up by the roots. There is a
 
 ### How a conquered prince wins independence and keeps a despotism
 
-Many wars meant less to Russia than the slow changes in the relations of merchant, serf, priest and noble. To my mind the Mongol conquest was a terrible exception. Assured of obedience, the conquerors cared little what a prince did to his neighbors and could even be hired to help. Moscow rose by combining submission to the stronger power with aggression against its rivals. Unification ultimately enabled Russia to throw off the foreign rule. The form of authority built under it survived. I put the Asiatic despotism thus established in sharp contrast with the liberties achieved in Europe. (History as Literature and Other Essays · Boston address, L129–145)
+Most of the wars in Russian history were of small moment beside the slow changes in the relations of the priest and the noble, the merchant and the serf. But take the Mongol invasion. Early in the thirteenth century these horse-bowmen counted for no more in the affairs of the world than the Touaregs do to-day. Before the century was out they had ridden from the Yellow Sea to the Adriatic and the Persian Gulf. In Russia their ferocity at the least sign of disobedience was matched by their entire indifference to what the conquered princes did to one another. They were even for hire. The Russian who combined the most abject servility toward the Tartar with utterly unscrupulous aggression against his fellow Russians came to the front. Moscow conquered the other cities with the aid of the Tartar. United Russia threw off his yoke and became in her turn the aggressor. She had paid for her independence by establishing a despotism Asiatic in spirit and in fact. (History as Literature and Other Essays · Boston address, L129–145)
 
 ### What changes when news can travel faster than the traveler
 
@@ -122,7 +122,7 @@ The Hollander could see very clearly what he would get out of the spice trade. H
 
 ### The pioneer who moved on
 
-Where Boone’s hunters built their cabins and stockades the farmers came in and towns grew up. The hunters themselves were ill at ease under even the slight restraints of the new settlements. Some felt the very strongest attraction to the freedom of life they associated with the Native peoples against whom they fought. The advance of the settlements displaced those peoples and brought the white hunters, too, to the point of taking to the woods again. This was a conquest. To the men celebrating the advance of American civilization it was the family on the soil that made occupation permanent. (Wilderness Hunter · I, L495–562)
+Boone and his fellows fought the Shawnees and the Wyandots with an obstinacy equalled only by that of their opponents. In the life of the very Indians against whom they warred so bitterly there was a lawless freedom which appealed most strongly to their own untamable natures. Where the hunters had made their camps and built their little stockades the towns grew up. In came the border farmers, hard, dogged fighters with great families, to take the ground and hold it. And what became of the heralds of the oncoming civilization? Fret them with the very moderate restraints of life in one of these backwoods settlements and they were off into the wilderness again. The advancing line of settlement drove before it the Indian fighter almost as surely as it drove the Indian. (Wilderness Hunter · I, L495–562)
 
 ### How the lone hunter got himself a court
 
@@ -326,7 +326,7 @@ Along the Little Missouri the coming of the railroad and the decline of danger t
 
 ### A deer for a deer
 
-A dozen years ago I think we got twenty blacktail for every whitetail. Now it is about a deer for a deer. The whitetail has decreased! But the blacktail I doubt if we have in one twentieth of his former numbers. As long as a man could get buffalo and elk he let the antelope pretty well alone, and even then it was the blacktail that next took his attention. In 1886 I thought we had more pronghorn than at any other time I knew. The very rapid falling off in antelope came afterwards. (Hunting in Many Lands · Hunting in the Cattle Country, L8560–8691 · The same ranch account recurs with adjusted dates and estimates in T22 V, L6346–6414. The ratios are estimates of the bag.)
+A dozen years ago I think we got twenty blacktail for every whitetail. Now it is about a deer for a deer. The whitetail has decreased! But the blacktail I doubt if we have in one twentieth of his former numbers. As long as a man could get buffalo and elk he let the antelope pretty well alone, and even then it was the blacktail that next took his attention. In 1886 I thought we had more pronghorn than at any other time I knew. The very rapid falling off in antelope came afterwards. (Hunting in Many Lands · Hunting in the Cattle Country, L8560–8691 · The ranch account recurs with adjusted dates and estimates in Outdoor Pastimes V, L6346–6414. The ratios are estimates of the bag.)
 
 ### The people at the edge of a reserve
 
@@ -346,7 +346,7 @@ Where the public range was used in common without control the man with the most 
 
 ### What becomes of a trade after it is prohibited
 
-Many an egger or plume hunter had followed his father’s trade and might be at heart a decent fellow. Wrecking on parts of the seacoast had once been quite respectable. As a calling comes under the ban of the law, persistence in it may begin to select a very different class of recruit. To reason back from the later violence to the character of every man originally engaged in the business would miss the very change that matters. (Book-Lover’s Holidays · X, L5833–5852)
+Many an egger or plume-hunter is a perfectly good fellow following his father’s business. On certain parts of the seacoast there used to be very respectable wreckers. Put the business under the ban of the law and see what kind of recruit you get for it. The man who makes a trade of killing the old birds and leaving the little ones by the thousand to starve is getting to be very much of a piece with the gentleman who keeps a blind pig and does a little highway robbery and murder for hire on the side. In Florida these sordid bird-butchers killed one of the very best wardens of the Audubon Society. (Book-Lover’s Holidays · X, L5833–5852)
 
 ## How a member can lose the use of his vote
 
@@ -614,7 +614,7 @@ I very much doubt whether the poor have grown poorer. I do not doubt in the leas
 
 ### Where the young reformer takes his energy
 
-A great contrast in fortunes may be borne if men believe the service very great and the use of the fortune subject to control for their benefit. The man who blocks every effort at sensible reform can no more dispose of the energy behind the movement than he can dispose of the evil. Read Kropotkin’s memoirs and see what sort of employment the opponents of reform in Russia found for the energies of their young men. Honor the service. When the fortune goes to a man who has rendered none of it, I would levy a heavily graduated inheritance tax, bearing particularly on absentees. (Outlook Editorials · Give Me Neither Poverty Nor Riches, L2595–2651)
+I am not prepared to regard the multimillionaire as in himself a particularly healthy development among us. Has he made his millions by wrong-doing? Then he is an infinitely more dangerous criminal than any ordinary criminal. Has he rendered a great service? Very good. Reward him. Pay him honor for the service. When the money passes to a man who never rendered the service, put on a heavily graduated inheritance tax. I should particularly like to see it bear hard on absentees. I wish the gentlemen who are bent upon stopping every rational effort to control great fortunes would read Prince Kropotkin’s *Memoirs*. They would see how admirably their like in Russia succeeded in making revolutionists of the very young men who might have accomplished the reforms. (Outlook Editorials · Give Me Neither Poverty Nor Riches, L2595–2651)
 
 ## When two forces equally in earnest have to meet
 
@@ -778,7 +778,7 @@ Old fellow, I have been a good deal puzzled by your marks. It is the most natura
 
 ### Why we keep running into Uriah Heep
 
-I never met anybody who was exactly Uriah Heep. I am constantly meeting somebody of whom I can tell you the particular thing I wish you to understand by saying that in this respect he is Uriah Heep. Thackeray gives me more people whom I meet as individuals. Dickens so tremendously accentuates one characteristic that his people become the companions of our daily lives much as Bunyan’s do. (A Bully Father · To Ted, May 20, 1906, L4735–4755, and to Kermit, February 29, 1908, L5431–5441)
+Mother read us your note about Dickens. Well, I have never met Uriah Heep. Now and then I meet a man of whom I can make you understand the very thing I wish you to know by telling you that in that particular he is Uriah Heep. It is just the same with Micawber. I am continually thinking of some newspaper editor or Senator or homicidal rowdy as Jefferson Brick or Elijah Pogram or Hannibal Chollop. Thackeray gives me a great many more people I meet as individuals. I very much doubt if you could take any other half-dozen volumes of the time and get out of them as many of our daily companions as out of half a dozen of Dickens’. (A Bully Father · To Ted, May 20, 1906, L4735–4755, and to Kermit, February 29, 1908, L5431–5441)
 
 ### The lesson it may take years to unlearn
 
@@ -840,7 +840,7 @@ My own men as well as Kermit’s cared more for him than they did for me. He spo
 
 ### Renown and the motor car
 
-I suspect that much of the improvement in Renown is in my handling of him. He is an exceedingly gentle, rather foolish, timid horse, and his tremendous strength makes him very nearly unmanageable if frightened. To try to force him is the very worst thing. Given a little time he passed even a big red automobile, very much shaken but behaving so well that I gave him his lump of sugar. He now turns eagerly for it the moment I put out my hand. He behaves beautifully about automobiles. I am sorry to say he is a little touched in the wind. (A Bully Father · To Ted, October 4, 24 and November 4, 1903, L2807–2813, L2897–2900, L2937–2943, to Kermit October 19, L2865–2871)
+I did not mind meeting an automobile on Renown so long as I was alone or with another man. With Mother along I was uneasy the whole time. I suspect that much of the improvement in Renown is in my handling of him. He is an exceedingly gentle, rather foolish, timid horse, and his tremendous strength makes him very nearly unmanageable if frightened. To try to force him is the very worst thing. Given a little time he passed even a big red automobile, very much shaken but behaving so well that I gave him his lump of sugar. He now turns eagerly for it the moment I put out my hand. He behaves beautifully about automobiles. I am sorry to say he is a little touched in the wind. (A Bully Father · To Ted, October 4, 24 and November 4, 1903, L2807–2813, L2895–2899, L2937–2943, to Kermit October 19, L2865–2873)
 
 ### A pack bred from the failures
 

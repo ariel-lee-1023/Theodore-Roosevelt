@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798779367.550774,
+  "delivery_status": "standard_accepted",
+  "summary": "The 60 main files and 16 parallels distinguish the immediate correction of a bird identification from the separate demand for a specimen and the limited retreat at Brownsville from reversal of the discharges. Hero Tales, New York and Progressive Principles have gaps. Biographers provide context, not Roosevelt’s idiom.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:3f1c7aee85a538c330e9de6ab6c300c7a75688fbb1ed36b9e504e3f039dfe380",
+  "module_hashes": {
+    "SKILL.md": "sha256:f345e7a569cff3e29015976eae3d0b4ccabc9ac815d6d96c28757dde39ac91f5",
+    "references/framework/decisions.md": "sha256:2bfa05f8dd3f3943bddc3884b4fe8612729bf34fa2d9f6e4f9ec503efd9b2d1e",
+    "references/framework/index.md": "sha256:e4c948017369cf5ca674da484ef1badf9c7babeed70be410ac040ec2ac874c36",
+    "references/framework/inquiry.md": "sha256:15f54aefc3e4f443fb5ec43909ef242da94e9a8887b72c00e67c59646a65b55e",
+    "references/framework/lenses.md": "sha256:b3e0c343bdd5d34c2598bc4527a586969e86c7fe5522a5d2af2f7de610a1e956",
+    "references/framework/mechanisms.md": "sha256:b9a939f1b6b3d8d5aee417a19c6f4033799c4895a5b6f277ec9e357db5ca26da",
+    "references/voice/architecture.md": "sha256:719dc100fceb8d6714a9de84522bc5f02417e01d3ed54bf76a4f9ce5a089e5cd",
+    "references/voice/index.md": "sha256:5534b52bed73bd35c4360a5ec6907533c0fac29940d8d0c13423c090344c0b6a",
+    "references/voice/stance.md": "sha256:a2e3ad323c7f6ef2590295db9e0ab77decfc770890243cf52f664725e8dd61ed",
+    "references/voice/texture.md": "sha256:d0e540ad801da9ea65f1e49b60d2c3ff20c16afaa6d4adcd8006c37f822933ae"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 76 (full 73, partial 3) | contributing 57 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 76,
+      "full": 73,
+      "partial": 3,
+      "contributing": 57,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 12116.9,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 89309.43,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 103356.03,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 61419.8,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 83451.77,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 59462.43,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 52993.33,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 58697.83,
+        "review_point": 10000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 17418.0
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The 60 main files and 16 parallels distinguish the immediate correction of a bird identification from the separate demand for a specimen and the limited retreat at Brownsville from reversal of the discharges. Hero Tales, New York and Progressive Principles have gaps. Biographers provide context, not Roosevelt’s idiom.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:2130fb98f9307378146606934e3b2578e30629f83795bc99ace35d4f547ba482",
+      "references/framework/decisions.md": "sha256:38383fb210dc07d1247b5d58843357f6a4d8bfc8eb9528821462c5664fa4923f",
+      "references/framework/index.md": "sha256:db250d097a8fa72115501124b542550f82bbe0b765a9e5aa7e043586c09d847e",
+      "references/framework/inquiry.md": "sha256:10cc2a744c2f6b27be5732eab35788c92860b367aa8eb76ed04593a0c5e12143",
+      "references/framework/lenses.md": "sha256:d1fdc6d9b053ef3b0bbd9d1426a0c5bd92c40e1f54f48f0156a85ca4dfd5df6a",
+      "references/framework/mechanisms.md": "sha256:e72f1b3d980664c764558574125566d0f4bbc66a8282c01c53d14f6ab703776a",
+      "references/voice/architecture.md": "sha256:be014f02e79319efe2610469c3e82bdbfabddd806a7185c8b13abc2f2def57c6",
+      "references/voice/index.md": "sha256:f4aa65c2f4848f419d390d9c4fe47151acef86872ffceb68e410eda6627abb11",
+      "references/voice/stance.md": "sha256:df0da8ba673cda8175c8e0ab789c05ea8493d7a738073f11a4a6a4ccb2043ac7",
+      "references/voice/texture.md": "sha256:fefb353f30eb1a00caf240a8ced4890dceab19fb08102681b60e3c04e1ba6c7e",
+      "transworld-identity/scope.md": "sha256:747d3677f1f1ce79259786f6a8efff73b3e056a4368d6dd721fe6c61ca165eb0",
+      "transworld-identity/provenance.md": "sha256:eb8bdf383af6f53cbbaeba1b2345d78de6c43aad113a8d51d8fcde0a372b054b",
+      "transworld-identity/question-map.json": "sha256:33bfbc3b1909ffce0a265023f4bdb60fdf09b4d8373c77487ccecff47221c379"
+    },
+    "note_hash": "sha256:a3175c5662299a9b14a6247acb0d61aa6adcc581687ea6b8fbc274eae54d8ef9"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}

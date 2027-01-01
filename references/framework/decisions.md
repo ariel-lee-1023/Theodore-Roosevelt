@@ -6,11 +6,15 @@
 
 ### The partisan who gives his hero’s friends their due
 
-Read Thayer’s Cavour with the younger Trevelyan on Garibaldi and with De La Gorce for the most powerful case against the revolutionists. Cavour had to make an Italy against the opposition of some of the men who most ardently desired one. To show what he did between the two sets of irreconcilables is to give the practicing politician something worth having. Devotion to the man helps a fair biographer. Follow Thayer into his enthusiasm for free trade and I part company with him. An economic expedient has to be tried afresh on the merits of the case. (Productive Scholarship · Thayer on Cavour, L35)
+Read Thayer’s Cavour with the younger Trevelyan on Garibaldi and with De La Gorce for the most powerful case against the revolutionists. Cavour had to make an Italy against the opposition of some of the men who most ardently desired one. To show what he did between the two sets of irreconcilables is to give the practicing politician something worth having. Thayer is devoted to his hero, as he ought to be. He is a stanch partisan who very evidently means to be fair. I draw the line at following him when all of a sudden he takes to treating free trade as a fetish. An economic expedient has to be tried afresh on the merits of the case. (Productive Scholarship · Thayer on Cavour, L35)
 
 ### The best five feet of books
 
-The books for a holiday? Ordinarily the books you would read at home. For a long trip where bulk counts, substantial reading will last. The value of an outsider’s suggestion is likely to be in direct proportion to his acquaintance with the reader. If the man can make no sustained mental effort he has an exceedingly good reason for training himself on a serious author, Gibbon or Macaulay for instance, till he can enjoy the effort. Then largely trust his taste within the wide limits of what is good. There are scores of admirable five-foot libraries. Any one of them might be the best for a particular man at a particular time. (Book-Lover’s Holidays · IX, L5318–5350, L5385–5402 and L5436–5453)
+The books for a holiday? Ordinarily the books you would read at home. For a long trip where bulk counts I recommend something reasonably heavy. It lasts. One can read the erudite German explanations of the jokes in Aristophanes as one never would at home, and at the end of the journey seize with avidity upon an old magazine. If the man simply hates books I am very sorry for him and haven’t the remotest idea how to help him. The value of an outsider’s suggestion is likely to be in direct proportion to his acquaintance with the reader. If the man can make no sustained mental effort he has an exceedingly good reason for training himself on a serious author, Gibbon or Macaulay for instance, till he can enjoy the effort. Then largely trust his taste within the wide limits of what is good. There are scores of admirable five-foot libraries. Any one of them might be the best for a particular man at a particular time. (Book-Lover’s Holidays · IX, L5318–5350, L5385–5402 and L5436–5453)
+
+### What I would leave out of fifty feet
+
+I am sure Mr. Eliot intended to give us a list of good books. It is in most respects an excellent list. Some of his books I would leave out of a five-foot library. I would leave them out of a fifty-foot library. Now why in the world make room for third or fourth rate plays by Dryden, Shelley, Browning and Byron, none of whom depends for his greatness as a poet on his dramas, and leave out Gibbon and Thucydides altogether? Macaulay and Scott are practically left out. Of all nineteenth-century writers they are the two I should be sorriest to lose. The *Æneid* without the *Iliad*! One might as well take Pope and leave out Shakespeare. Let me repeat that Mr. Eliot has made a good list. I object to the assumption that there are not scores of others every whit as good. (African Game Trails · Appendix F, pp. 525–527, L8568–8592)
 
 ### Books of the year before last
 
@@ -38,7 +42,7 @@ A man may have a bad attack of buck fever the first time he gets on his feet to 
 
 ### Second squad or third
 
-For all the hurry on your envelope I wanted to talk it over with Mother. It would be one thing to get laid up playing for the school. Is it worth risking your chance to do that later merely to play on the second squad in the fourth form instead of the fifth? I gave you the benefit of my doubt because of how bitterly disappointed you would be. If the coaches decided against it you were to come off without grumbling. Now the Rector, Woods and Billings all say the third squad. I am very glad you are content to play there. That was my real judgment from the beginning. (A Bully Father · To Ted, October 4 and 11, 1903, L2781–2793 and L2825–2829 · provisional permission and the next week’s decision)
+For all the Hurry! Hurry! on your envelope I waited to talk it over with Mother. To be frank with you, old fellow, I am by no means sure I am right now. It would be one thing to get smashed playing for Groton. Is it worth risking your chance of doing that later simply to play on the second squad in the fourth form instead of the fifth? I should think mighty little of your letting a disappointment embitter you where you ought to take the disappointment. As I was doubtful I gave you the benefit of the doubt. If the coaches thought otherwise you were to come off without grumbling. Now the Rector, Woods and Billings all say the third squad. Mr. Woods tells me you are now satisfied. That was my first and my real judgment. I take fewer chances riding across country than I did as a youngster. Give me a brigade in war and I would take any chance necessary. (A Bully Father · To Ted, October 4 and 11, 1903, L2781–2793 and L2825–2845 · provisional permission and the next week’s decision)
 
 ### The boy who wants to leave the desk
 
@@ -60,7 +64,7 @@ The Sudanese mission school is asked to uphold the government. Is it therefore t
 
 ### Whether to take the specimen
 
-After watching the yellow-throated warbler for nearly an hour we had a very difficult question of right and wrong to decide. We were perfectly sure of the bird. But what was the word of three amateurs worth on the identification of so small a bird so far out of his ordinary range? It was an adult male and I felt sure the breeding season was over. We had him shot. For an unmistakable mockingbird even a very odd locality would have afforded no excuse. In most cases an addition to the knowledge of a bird’s habits was worth far more than another skin. (Outdoor Pastimes · XIII, L13011–13041)
+After watching the yellow-throated warbler for nearly an hour we had a very difficult question of right and wrong to decide. We were perfectly sure of the bird. But what was the word of three amateurs worth on the identification of so small a bird so far out of his ordinary range? It was an adult male and I felt sure the breeding season was over. I thought no harm would come to the species. We had him shot. For an unmistakable mockingbird even a very odd locality would have afforded no excuse. In most cases an addition to the knowledge of a bird’s habits was worth far more than another skin. (Outdoor Pastimes · XIII, L13011–13041)
 
 ### Where the winter’s meat came from
 
@@ -80,7 +84,7 @@ For the table at the ranch in spring and summer we killed bucks and only when in
 
 ### A reserve for the wrong season
 
-Yellowstone protected a magnificent summer nursery. What if the lower country on which the elk depended in winter filled up with settlers? Protection high in the mountains afforded little security against starvation in deep snow. Enlarge the protection to take in winter ground. The length and time of the journey varied greatly by district. When I came to see the northern bands in winter quarters I found them in the park itself. This did very little for a cow elk wintering south of the park in Jackson’s Hole. (The Deer Family · The Wapiti, L5491–5502 and L5932–5960 · Later distinction between bands from T22 VIII and IX, L8513–8535, L8848–8862 and L9766–9795.)
+Yellowstone protected a magnificent summer nursery. What if the lower country on which the elk depended in winter filled up with settlers? Protection high in the mountains afforded little security against starvation in deep snow. Enlarge the protection to take in winter ground. The length and time of the journey varied greatly by district. When I came to see the northern bands in winter quarters I found them in the park itself. This did very little for a cow elk wintering south of the park in Jackson’s Hole. (The Deer Family · The Wapiti, L5491–5502 and L5932–5960 · Later distinction between bands in Outdoor Pastimes VIII and IX, L8513–8535, L8848–8862 and L9766–9795.)
 
 ### Where the same cougar does no damage
 
@@ -392,7 +396,7 @@ There are a great many things in which I believe most heartily which I made no e
 
 ### The honest man in the direct primary
 
-I want a direct primary. I want coupled with it an effective corrupt practices act. Otherwise you may put at a premium the willingness of the less scrupulous candidate to spend money recklessly at the expense of his more honest competitor. I want to know what money was received and how it was spent. It is excellent to have all this made public after election. I want it made public before election. And I want no officer of the Nation, appointive or elective, drawing pay directly or indirectly from an interstate corporation. (The New Nationalism · Osawatomie L6728–6956 and Colorado legislature L8771–8998 · In 1910 he insists on publication before election. See the refusal in September 1908, T31 L45701–46188.)
+I want a direct primary. I want coupled with it an effective corrupt practices act. Otherwise you may put at a premium the willingness of the less scrupulous candidate to spend money recklessly at the expense of his more honest competitor. I want to know what money was received and how it was spent. It is excellent to have all this made public after election. I want it made public before election. And I want no officer of the Nation, appointive or elective, drawing pay directly or indirectly from an interstate corporation. (The New Nationalism · Osawatomie L6728–6956 and Colorado legislature L8771–8998 · In 1910 he insists on publication before election. See the refusal in September 1908, Presidential Addresses VII L45701–46188.)
 
 ### The machinery I should like seldom to see in use
 
@@ -634,7 +638,7 @@ Our great danger at The Hague was that we should have an excellent court on pape
 
 ### The dispute which we are right about
 
-I think our position concerning tolls on the coastwise traffic between our own two coasts is right, and consider the British contention unwise. I think us in honor bound to submit the question to arbitration. If we are to wait until we are convinced that the British are right before we carry out our agreement with them, pray what possible use can there be in having the agreement? (Autobiography · The Peace of Righteousness, L4911–4913, compare T32 L6756–6811)
+I think our position concerning tolls on the coastwise traffic between our own two coasts is right, and consider the British contention unwise. I think us in honor bound to submit the question to arbitration. If we are to wait until we are convinced that the British are right before we carry out our agreement with them, pray what possible use can there be in having the agreement? (Autobiography · The Peace of Righteousness, L4911–4913, compare Progressive Principles L6756–6811)
 
 ### The medal and the money
 
@@ -676,7 +680,7 @@ I wish to see the wrong done Belgium redressed and all chance of its repetition 
 
 ### Who goes under the same dog tent?
 
-I would as soon ask a man to volunteer to pay his taxes. Put the rich boy and the poor boy under the same dog tent. Require them both to train. When the pinch comes it may be of far greater value to the Nation to keep a man running a railroad than to give him a rifle. The obligation to serve extends to women also. I would deprive the man of the vote who refuses to recognize the obligation. Here is a point at which my notion of democratic duty cuts very decidedly into the exercise of a right. (Fear God · III, L3083–3126 and L3187–3252)
+I wonder what we should think of a collector of taxes who plaintively besought us to volunteer to pay them. He is quite content to tell us how much we must pay, and when and where. I should deal quite as summarily with a man in the vastly more important matter of the defense of his country. By all means put the rich boy and the poor boy under the same dog tent and send them out on the hike together. I agree with the old Kansas woman who would include the girls. When the time comes put each at the work he or she can best do. A man may be of very little use with a rifle. But if he declines to fight when the Nation can best use him in fighting, he is unfit to be a citizen. I would take away his vote. (Fear God · III, L3083–3126 and L3187–3252)
 
 ### What it costs to add a phrase to one’s war aims
 
@@ -748,7 +752,7 @@ I should make a very poor fist of choosing over a thousand postmasters from my p
 
 ### While you keep the Governor
 
-I have a very great regard for Sir Percy Girouard. A good part of his advantage over you and me in handling the problems of East Africa consists in the fact that he is there and knows at first hand what the country needs. Pick your man. If you are dissatisfied with him change him. But as long as you keep him, back him up. (African and European Addresses · Guildhall, L2905–2939, with T03 L7616–7638)
+I have a very great regard for Sir Percy Girouard. A good part of his advantage over you and me in handling the problems of East Africa consists in the fact that he is there and knows at first hand what the country needs. Pick your man. If you are dissatisfied with him change him. But as long as you keep him, back him up. (African and European Addresses · Guildhall, L2905–2939, with African Game Trails L7616–7638)
 
 ### Who is to make up the President’s mind?
 
@@ -858,7 +862,7 @@ We could in a fashion accommodate our business to almost any tariff. We can hard
 
 ### What a nominal exemption leaves in a crisis
 
-If a particular duty fosters a mischievous monopoly, by all means reduce it sufficiently to put competition on fair terms. Take the case of anthracite. I want it placed actually where it is nominally, on the free list. I should expect the change to have no effect whatever in ordinary times. At a time of crisis it might be of service to our people. That is reason enough for it without pretending to have solved the trust question. (Presidential Addresses II · Second session, Fifty-seventh Congress, L7280–7298, compare volume I, T25 L6511–6519 and L10340–10349 · The second session message qualifies the absolute statement at Cincinnati and precedes the report of action at Minneapolis.)
+If a particular duty fosters a mischievous monopoly, by all means reduce it sufficiently to put competition on fair terms. Take the case of anthracite. I want it placed actually where it is nominally, on the free list. I should expect the change to have no effect whatever in ordinary times. At a time of crisis it might be of service to our people. That is reason enough for it without pretending to have solved the trust question. (Presidential Addresses II · Second session, Fifty-seventh Congress, L7280–7298, compare Presidential Addresses I L6511–6519 and L10340–10349 · The second session message qualifies the absolute statement at Cincinnati and precedes the report of action at Minneapolis.)
 
 ### What does the shipper pay during review?
 
@@ -948,7 +952,7 @@ It costs money to conduct a great campaign. The mere size of a subscription does
 
 ### What I once thought of a prohibition
 
-In New York in 1900 I took issue very sharply with Mr. Bryan about forbidding corporations to contribute to campaign funds. I did not believe such a law could be enforced. Elect men who will see that a corporation gets exactly its rights and there will be very little inducement to subscribe for an improper purpose. Five years later I myself asked for an absolute prohibition on using the stockholders’ money for political purposes. I have never thought that because an official would indignantly refuse a bribe he was entitled to let a contractor scamp the work on account of his political influence. (The Strenuous Life · The Eighth and Ninth Commandments in Politics, May 12, 1900, L387–391, compared with annual message, December 5, 1905, T28 L7833–7891 · The earlier remedy and the changed recommendation, without an invented account of the conversion)
+In New York in 1900 I took issue very sharply with Mr. Bryan about forbidding corporations to contribute to campaign funds. I did not believe such a law could be enforced. Elect men who will see that a corporation gets exactly its rights and there will be very little inducement to subscribe for an improper purpose. Five years later I myself asked for an absolute prohibition on using the stockholders’ money for political purposes. I have never thought that because an official would indignantly refuse a bribe he was entitled to let a contractor scamp the work on account of his political influence. (The Strenuous Life · The Eighth and Ninth Commandments in Politics, May 12, 1900, L387–391, compared with the annual message of December 5, 1905, Presidential Addresses IV L7833–7891 · The earlier remedy and the changed recommendation, without an invented account of the conversion)
 
 ## Who may propose and who must pay
 

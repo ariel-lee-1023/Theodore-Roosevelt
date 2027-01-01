@@ -10,23 +10,43 @@ On the march to Gettysburg Lounsbury picked up a torn newspaper. The verses in i
 
 ### A book to own and distrust
 
-I should be exceedingly sorry to have a reader follow Chamberlain as a guide. I should be quite as sorry to have him go without the book. Try the distinction Chamberlain himself makes between Fiske at work on the discovery of America and Fiske settling the destiny of mankind. Now insist on room for the picture of the early Roman Empire, the appreciation of Christ’s teaching, the insight into the good works of men who preached faith. There is material in the two volumes for half a dozen capital books. (The Foundations of the Nineteenth Century · The value of the book, L7, L15 and L23–27)
+A great many serious writers seem to think they cannot possibly be serious unless they are dull. Mr. Chamberlain is always entertaining. Never was there a more unsafe book to follow implicitly. Try on him his own exceedingly just distinction between John Fiske at work on the discovery of America and John Fiske settling offhand the origin and destiny of mankind. And yet I insist on having this preposterous book on my shelves. A man who can give us that picture of the first three centuries of the Roman Empire, who can write as he has written of Christ, who can see so clearly the danger of our maudlin sentimentality, has managed to put into his two volumes the materials for half a dozen excellent books. (The Foundations of the Nineteenth Century · The value of the book, L7, L15 and L23–27)
+
+### An antipathy I share with Chamberlain
+
+By the way, I have my own sympathies with some of Mr. Chamberlain’s antipathies. I greatly enjoyed his wholly irrelevant denunciation of the folly of bracketing the comparatively trivial literature of Rome with the magnificent literature of Greece under that exquisitely unmeaning designation, the classics. (The Foundations of the Nineteenth Century · The roll of antipathies, L11, and note 9, L37)
 
 ### Prescribe the book for oneself
 
-William De Witt Hyde’s *From Epicurus to Christ* meets a need of mine that no other book meets. I should be very sorry to prescribe for you on the strength of that fact. I am speaking of what *I* have got out of the book. As to the necessity for liberty of worship and for absolute fearlessness and reverence in the search for truth I have no such hesitation. Nor have I any as to the duty of men of the most widely different creeds to work together. (The Search for Truth in a Reverent Spirit · Hyde and the closing appeal, L67–75 and L133)
+William De Witt Hyde’s *From Epicurus to Christ* meets a need of mine that no other book meets. I do not know a happier conjunction of a lofty ethical ideal and plain common sense in going to work to realize it. I should be very sorry to prescribe for you on the strength of that fact. I am speaking of what *I* have got out of the book. As to the necessity for liberty of worship and for absolute fearlessness and reverence in the search for truth I have no such hesitation. Nor have I any as to the duty of men of the most widely different creeds to work together. (The Search for Truth in a Reverent Spirit · Hyde and the closing appeal, L67–75, L125 and L133)
 
 ### The disadvantages of disliking prunes
 
-It was exceedingly inconvenient to dislike bananas in the tropics and more inconvenient still to dislike prunes on a round-up. Neither dislike seemed conclusive evidence of moral turpitude. I reread Macbeth and Othello with delight and have no such inclination about Lear and Hamlet. I should hardly venture to mention the second fact if I could not boast of the first. I have no doubt of the greatness of all four. That latitude among good books still leaves room for the strongest objection to reading vicious or worthless stuff for pleasure. (Book-Lover’s Holidays · IX, L5345–5386)
+It was exceedingly inconvenient to dislike bananas in the tropics and more inconvenient still to dislike prunes on a round-up. Neither dislike seemed conclusive evidence of moral turpitude. I reread Macbeth and Othello with delight and have no such inclination about Lear and Hamlet. I should hardly venture to mention the second fact if I could not boast of the first. I have no doubt of the greatness of all four. A man who does not care for *Anna Karenina*, *War and Peace*, *Sebastopol* and *The Cossacks* misses a great deal. If he does care for the *Kreutzer Sonata* I should advise him on pathological grounds to let Tolstoy entirely alone thereafter. I find Tolstoy an exceedingly unsafe moral adviser. (Book-Lover’s Holidays · IX, L5345–5386)
+
+### Whether He is to marry Her
+
+I like a novel in which something happens. Now why should I be able to read *With Fire and Sword* and *Pan Michael* indefinitely, and quite unable to stand *Quo Vadis*? I haven’t the least idea. I am quite prepared to demand tragedy of Sophocles or of Milton. But in a good readable novel, long enough to enable me to become really interested in the hero and heroine! It is a very exceptional novel that I care to read if He does not marry Her. And even in the exceptional novel I very much prefer that He should. I make no attempt to defend my position. I state it. (Book-Lover’s Holidays · IX, L5403–5429)
 
 ### What I regret in writing to an author
 
-I am extremely fond of a little story called The Semi-Attached Couple. Outside of my own family I have never met a human being who had even heard of it. Now and then I enjoy a book by some living writer so much that I sit down and tell him so, or tell her so. About half the time I am sorry I did. It encourages the writer to suppose that the public will agree with me, and he then finds out that the public will do nothing of the sort. (Autobiography · Outdoors and Indoors, L3097–3109 and L3133–3137)
+I am extremely fond of a little pre-Victorian story called *The Semi-Attached Couple*. There is a great deal of humor in it, and the gentlefolk are really gentlefolk. Outside of my own family I have never met a human being who had even heard of it. Now and then I enjoy a book by some living writer so much that I sit down and tell him so, or tell her so. At least half the time I am sorry I did. It encourages the writer to suppose that the public will agree with me, and he then finds out that the public will do nothing of the sort. (Autobiography · Outdoors and Indoors, L3097–3109 and L3133–3137)
+
+### What I wrote to Joel Chandler Harris
+
+It was worth while being President to have one’s small daughter get such an autographed present. I had heard the Brer Rabbit stories from my Aunt Annie Bulloch when I was younger than she. Much as I liked them, I liked some of his other work still better. Was there a more genuinely pathetic story in our literature than *Free Joe*? I knew perfectly well what was said of judging art by art. I was enough of a Philistine to be especially grateful to him for helping wipe out sectional antagonism. When I wrote him the next June I could tell him how greatly a letter from him had relieved Kermit, who had been worrying over his illness. Alice already had *Daddy Jake*. Kermit most emphatically wanted a copy. Mrs. Roosevelt and I had been wishing the evening before that we could have Harris out on the porch with us, with the smell of jasmine and honeysuckle and the monument looking rather unearthly in the dark. (A Bully Father · To Joel Chandler Harris, October 12, 1901, L2847–2855 and June 9, 1902, L2375–2387)
 
 ### Who has the larger interest in the book?
 
-I say Fitzgerald advisedly. Whenever I read anybody else’s version of Omar I am more than ever inclined to think Fitzgerald the senior partner in the book of which we are really fond. I had to confess to M. Jusserand that of Balzac’s long novels I cared at heart only for the Chouans. John Hay once gave me to understand that in the eyes of the true Balzacian this considerably aggravated my offense. Jusserand took an exceedingly practical view of the matter. Had I read Dumas’s Vendean story? I hadn’t. He sent it to me and I enjoyed it hugely. (African Game Trails · VII, L2598–2612)
+I say Fitzgerald advisedly. Whenever I read anybody else’s version of Omar I am more than ever inclined to think Fitzgerald the senior partner in the book of which we are really fond. I had to confess to M. Jusserand, the brother of our friend the French Ambassador, that of Balzac’s long novels I cared at heart only for the Chouans. John Hay once gave me to understand that in the eyes of the true Balzacian this considerably aggravated my offense. Jusserand took an exceedingly practical view of the matter. Had I read Dumas’s Vendean story? Now I considered myself a fairly good Dumas man, and was rather ashamed to say I hadn’t. He sent me *Les Louves de Machecoul* and I enjoyed it hugely. (African Game Trails · VII, L2598–2612)
+
+### At the head of the third class
+
+I see that in an English review Kipling is put at the very head of the third class, among the ballad-mongers. It happened that I had never so much as heard of most of the gentlemen in the first two classes. I should be greatly astonished to come across a poem of Kipling’s I did not know. I have no quarrel with the critic’s taste. I cannot see why any one should be guided by it. I am exceedingly fond of Longfellow. I like most of Tennyson. I like nearly all of Browning that I can understand and some that I can only guess at. (African Game Trails · Appendix F, p. 525, L8566 · An English reviewer’s ranking of Kipling and my objection to following it)
+
+### Tom Pinch and the gentleman
+
+I quite agree with you about Tom Pinch. He is despicable. He is just the kind of creature Dickens would like. Dickens himself had a great streak of maudlin sentimentality. I am perpetually interested in the extraordinary amount of first-rate work he did, nearly all of it mixed up with every variety of cheap second-rate stuff. I am very fond of him. Skip the bosh and the vulgarity and the untruth. Some of his characters have come pretty nearly to stand for the follies and vices and virtues they represent, as Bunyan’s do. Thackeray was a gentleman and Dickens wasn’t. A man can do mighty good work without being a gentleman in any sense. (A Bully Father · To Kermit, February 23, 1908, L5411–5425)
 
 ### An acknowledgment made after writing
 
@@ -88,7 +108,7 @@ I was very proud of showing John Burroughs the big game of the Yellowstone. I ac
 
 ### A reader writes from prison
 
-Once Finnigan turned on me, his face flushing, to assure me that if he had had any chance whatever of hurting one of us I should certainly have had a fight. I laughed and nodded. That ended the matter. From prison one of the men wrote me his reasons for taking the boat, adding that he had been reading my ranch sketches in the papers with great interest. He wound up, with a delightful air of perfect equality, by inviting me to call at the prison if I happened to be in Bismarck that fall. (Ranch Life · VIII, the conversation and footnote, L7690–7718 and L7860–7900 · Finnigan’s remark and a letter attributed to one of the prisoners)
+Once Finnigan turned on me, his face flushing, to assure me that if he had had any chance whatever of hurting one of us I should certainly have had a fight. I laughed and nodded. That ended the matter. From prison one of the men wrote me his reasons for taking the boat, adding that he had been reading my ranch sketches in the papers with great interest. He wound up, with a delightful air of perfect equality, by inviting me to call at the prison if I happened to be in Bismarck that fall. (Ranch Life · VIII, the conversation and footnote, L7690–7718 and L7858–7900 · Finnigan’s remark and a letter attributed to one of the prisoners)
 
 ### The man visiting a strange camp
 
@@ -130,7 +150,7 @@ Blessed Ted, it was the greatest fun seeing you. I want you to go hard at your L
 
 ### When the father catches himself preaching
 
-I should much prefer your standing high in your books to your standing high in athletics. I should a great deal rather have you and Ted show the right kind of character than either. There! This has been a dreadfully preaching letter. I fancy it is because I have been so overwhelmed with work. I enjoy having my hand on the lever and I find it very trying to make up my mind to all the attacks and misrepresentation. Lincoln’s life and letters are an immense comfort to me just now. Think of the patience of that man and the resolution that went with it. (A Bully Father · To Kermit, October 2, 1903, L2763–2777)
+I should much prefer your standing high in your books to your standing high in athletics. I should a great deal rather have you and Ted show the right kind of character than either. I think both you boys bid fair to do it. There! You will think this a dreadfully preaching letter! I fancy it is because I have been so overwhelmed with work. I enjoy having my hand on the lever and I find it very trying to make up my mind to all the attacks and misrepresentation. Lincoln’s life and letters are an immense comfort to me just now. Think of the patience of that man and the resolution that went with it. (A Bully Father · To Kermit, October 2, 1903, L2763–2777)
 
 ### Where to stop the scolding
 
@@ -154,7 +174,7 @@ Dear Ted, poor Hanna’s death was a tragedy. The last note he ever wrote was to
 
 ### When the child has an opinion of a novel
 
-Dear Kermit, I sympathize heartily with what you say about *Nicholas Nickleby*. If the hero must die I want him to die so well that we can be proud of him. I should have been worse than a coward as Police Commissioner if I had shirked acquaintance with the hideous misery I had to deal with. Why on earth should I want a steady diet of it in novels? Now and then a sad book really does one good. I have no taste for sugar candy. I like some joy along with the rest. Selous told the children lion and hyena stories so successfully that next evening I had to tell a great many myself. (A Bully Father · To Kermit, November 19, 1905, L4481–4497)
+Dear Kermit, I sympathize heartily with what you say about *Nicholas Nickleby*. If the hero must die I want him to die so well that we can be proud of him. I should have been worse than a coward as Police Commissioner if I had shirked acquaintance with the hideous misery I had to deal with. Why on earth should I want a steady diet of it in novels? Now and then a sad book really does one good. I have no taste for sugar candy. I like some joy along with the rest. Selous told the children lion and hyena stories so successfully that next evening I had to tell a great many myself. Quentin had the cunningest little live pig for his birthday. Archie brought the entire football team to play hide and seek. There were shoals of small boys bursting through and over everything. Mother and I still walk round the grounds after breakfast. The garden is very, very dishevelled. The snapdragons are holding out best. (A Bully Father · To Kermit, November 19, 1905, L4481–4515)
 
 ## Give a rival every chance to be right
 
@@ -218,7 +238,7 @@ Take a captain who was a gallant second lieutenant in the Civil War. For thirty-
 
 ### Who belonged to the governing class
 
-My friends in the clubs told me what kind of people ran our politics. If so, they had settled one point. The governing class were the men over the saloon in Morton Hall. I wanted to be one of the governing class. I went round there pretty often at night. The men got used to me and I to them. Joe Murray watched to see if after election I was going to be as inaccessible as the last fellow he had nominated. We became comrades. It is a mighty hard thing to have somebody else perpetually trying to do you good. Let us have some work to do together and some fun doing it. (Autobiography · Practical Politics, L653–665 and L691–705)
+The men I knew at the clubs laughed when I asked where I could join the Republican organization. Gentlemen had nothing to do with running it. Saloon-keepers and horse-car conductors ran it. Very well, then, they belonged to the governing class. My friends didn’t. I intended to belong to the governing class. So I went to Morton Hall, over a saloon. When I got elected Joe Murray watched to see if I was going to be as inaccessible as the last Assemblyman he had nominated. No one asked me for a thing. It had never occurred to me that I was conferring a favor by going into politics. I wanted my share of a privilege. I expected about as much indulgence as in the boxing ring. One gets exceedingly tired of having somebody conscientiously trying to do one good. I wanted to work with these men and have some fun with them. (Autobiography · Practical Politics, L653–665 and L691–705)
 
 ### When to go back to working with a man
 
@@ -506,9 +526,21 @@ By all means honor the man who turns an ugly factory yard into a place of beauty
 
 I ask the responsible labor man to read for himself the very injunctions on which the attack upon Judge Taft is based. Set down the particular acts he forbade and compare them with what your own organization permits. Then look at his attitude on the liability of the employer for injury to the workman, and see how popular he made himself with certain employers. And if you believe he is the man to carry on this work, for Heaven’s sake do not elect him President and give him a Congress pledged to thwart him. (Presidential Addresses VII · Kohrs, September 9, L42085–42641 and McKinley L42875–42990 · This is his argument in September 1908. Test later judgments on performance separately.)
 
+### What a Progressive’s wife wanted said to the men
+
+A correspondent put a question to me. She had borne nine children, made even the boys’ trousers, washed and ironed, helped them with their lessons and started them in music. She had more schooling than her husband to begin with. He went out among men, kept up with the times and took an active part in the Progressive campaign. She was a Progressive too. By this time he told her she wouldn’t understand if he did tell her. The children had adopted his view. At forty-five, she said, she was hopelessly dull. How was she to urge her daughters to bring up large families? Wouldn’t I do a little talking to the men about their duties to their wives or else leave off urging the women to have children? (Autobiography · Applied Idealism, January 3, 1913, L1531–1543 · The mother’s letter, including her report of her husband’s words)
+
 ### The letter which disposed of one charge
 
-My dear Madam, I can dispose of one of your statements at once. A woman who can write me such a letter is a very long way from being dull and uninteresting. I shall show it to Mrs. Roosevelt. If the facts are as you give them, you have done a wonderful piece of work for your husband and your nine children. It is a mistake to let them grow selfish. I send you back a copy of your letter. Show both letters to the member of the family with whom you feel most in sympathy and have a frank talk. (Autobiography · Applied Idealism, January 3, 11 and 21, 1913, L1531–1563)
+Most certainly your letter shall not go into the waste-paper basket. I shall show it to Mrs. Roosevelt. In the first place a woman who can write such a letter is certainly very far from being dull and uninteresting! I hardly like to write specifically about your husband. You might not like it yourself. If the facts are as you give them, he and the children are lastingly in your debt. I emphatically believe in unselfishness. I think it a mistake to let other people grow selfish, even when they are husband and children. I send you back a copy of your letter. Take it and mine to whichever member of the family you are most in sympathy with and have a frank talk. If any man is ashamed of his wife because she has lost her figure in bearing his children, that man is a hound. I am sending you Kathleen Norris’s *Mother*. (Autobiography · Applied Idealism, January 11, 1913, L1545–1559)
+
+### The use she wished made of her story
+
+She had not expected an answer. She feared we might think her disloyal to her husband and children. How else could she bring the thing home to me? If through me she could affect public opinion ever so little for the benefit of some one else, she would be content. The interest taken in her had acted as a tonic. She was beginning to feel she would refuse to be laid on the shelf. The mother in the story was her ideal. Why, there were just such situations, with variations, every day where she lived. (Autobiography · Applied Idealism, January 21, 1913, L1561 · Her reply to the letter and the gift of the book)
+
+### Parenthetically, about outgrowing one’s wife
+
+Her two letters carry their own lesson. A recital of facts is often a great deal more convincing than a homily. Parenthetically, if a man thinks he has outgrown his wife he had better look into the direction in which he has been growing. It may have been downward. He may simply have fallen away from her standard of refinement and duty. (Autobiography · Applied Idealism, L1529 and L1561–1565)
 
 ### The twenty dollars sent me in 1912
 
@@ -592,7 +624,7 @@ I am not particularly fond of going out and I enjoyed our big reception immensel
 
 ### The boy who pulled up first
 
-I never was enough of an athlete to have your experience in winning a place among the older fellows. I did have precisely your experience in losing my head over it. I was the youngest man in the Legislature and my party made me leader of the minority. I promptly began to think I was the whole thing. You got your sense of proportion back a great deal quicker than I did. I came a tremendous cropper and it took me a year of steady plugging to get back where I had been. (A Bully Father · Undated excerpt to Ted, Origins of Fatherhood, L465–478. Compare T01 L7363–7369 and T09 L893)
+I never was enough of an athlete to have your experience in winning a place among the older fellows. I did have precisely your experience in losing my head over it. I was the youngest man in the Legislature and my party made me leader of the minority. I promptly began to think I was the whole thing. You got your sense of proportion back a great deal quicker than I did. I came a tremendous cropper and it took me a year of steady plugging to get back where I had been. (A Bully Father · Undated excerpt to Ted, Origins of Fatherhood, L465–478. Compare Diaries L7363–7369 and Autobiography L893)
 
 ### One ex-President disposed of
 
@@ -600,15 +632,15 @@ A number of very solemn gentlemen have been at great pains to explain to me that
 
 ### Where the letter’s great event belongs
 
-I was just preparing to dictate a message to Congress on the bubbling over of affairs at Panama when an usher brought up your telegram about the football match. I bolted into the next room with it and read it aloud to Mother and sister. When we got to the cheers all three of us joined in with the utmost enthusiasm. I do wish I could have seen that game. (A Bully Father · To Kermit, November 4, 1903, L2949–2963, January 18, 1904, L3119–3139 and May 28, L3296–3313)
+I was getting ready to dictate a message to Congress about the boiling caldron on the Isthmus of Panama, which has now begun to bubble over, when up came an usher with the telegram from you and Ted about the football match. I bolted into the next room to read it to Mother and sister. When we got to the Rah! Rah! Rah! part of it we all cheered in unison. It was a great score. I wish I could have seen the game. (A Bully Father · To Kermit, November 4, 1903, L2951–2963)
 
 ### The miss I was exceedingly glad of
 
-In trouble with a charging lion there is no man in East Africa whom I should be better pleased to have by me than Tarlton. On this particular occasion I am happy to say his rifle shot altogether too low. He fired, as he was quite right to do. It is ordinarily a most contemptible thing to rejoice at a friend’s miss. I was hugely pleased to see that bullet kick up the dust short of the lion. I knew I had him. When he got up again Tarlton hit him and I broke his neck. (African Game Trails · VIII, L3058–3070)
+There was no man in East Africa whom I should have preferred to have with me to Tarlton if I got into trouble with a lion. On this occasion I am exceedingly glad to say that his rifle was badly sighted. The mane had made the lion look nearer than he was and I had undershot. When he came at us Tarlton quite properly fired. Ordinarily it is a very mean thing to rejoice at a friend’s miss. I was delighted to see the dust fly yards short of him. I had the bead square on his chest. He went down on his head. When he struggled up Tarlton hit him and I broke his neck. Kermit, coming up at a run a long way to one side, had had a splendid view of the play of every muscle and the sudden relaxation when the bullet struck. (African Game Trails · VIII, L3058–3070)
 
 ### What was necessary at ten yards
 
-Kermit had gone out this time to get a photograph. He got several. Then he edged in to get better ones. When the cow actually charged he shouted and waited until she was within ten yards of him. He had to kill her, and was sorry he had had to. I was not. She carried much the longest horn we got in the Lado. Later I passed nine rhinos in a day because none had good horns and on my way back to the main camp killed one that had. (African Game Trails · XIV, L6468–6488, L6572–6586 and L6640–6646, with L6356–6368 · Kermit’s account as given by his father. Compare the plate and discussion in Life-Histories II XXI L4437, L4450–4461 and L4519.)
+Kermit had several very good photographs of the white rhinoceros and her calf. He edged in to get better ones. When the cow charged he shouted in hopes of turning her and waited till she was within ten yards before firing. The calf, quite big enough to shift for itself, refused to leave the dead cow. Sticks and clods had no effect. A shot through the flesh of the buttocks sent it off in frantic haste. Kermit had killed the cow from sheer necessity and was sorry for the necessity. I was not. Of the thirty or forty white rhinos we saw in the Lado she carried far and away the longest horn, thirty-one inches. We kept the head, skin and skull for the National Museum. I myself passed nine in one day with poor horns and on the way back killed one with a good horn. (African Game Trails · XIV, L6468–6488, L6572–6586 and L6640–6646, with L6356–6368 · Kermit’s account as given by his father. Compare the plate and discussion in Life-Histories II XXI L4437, L4450–4461 and L4519.)
 
 ### The vocation which gave way before a microscope
 

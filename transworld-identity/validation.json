@@ -3,24 +3,24 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798779367.550774,
+  "timestamp": 1798785317.8927739,
   "delivery_status": "standard_accepted",
-  "summary": "The 60 main files and 16 parallels distinguish the immediate correction of a bird identification from the separate demand for a specimen and the limited retreat at Brownsville from reversal of the discharges. Hero Tales, New York and Progressive Principles have gaps. Biographers provide context, not Roosevelt’s idiom.",
+  "summary": "The English editions keep the two verdicts on Kipling, the end of the letter on Dickens, the photograph that did Roswell an injustice, and the three letters in Applied Idealism down to the parenthesis on the direction of a husband’s growth. What the mother said after receiving the book is her own response. Those distinctions now reach the standing files. The separate limits of the Brownsville reversal and the naturalist’s correction remain. Gaps in Hero Tales, New York and Progressive Principles remain explicit. The biographers supply context rather than first-person language.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:3f1c7aee85a538c330e9de6ab6c300c7a75688fbb1ed36b9e504e3f039dfe380",
+  "runtime_hash": "sha256:36e07fc3c78542a1a1a79e470a65868c6d36648aa486e0d9e040e26cadf619ed",
   "module_hashes": {
-    "SKILL.md": "sha256:f345e7a569cff3e29015976eae3d0b4ccabc9ac815d6d96c28757dde39ac91f5",
-    "references/framework/decisions.md": "sha256:2bfa05f8dd3f3943bddc3884b4fe8612729bf34fa2d9f6e4f9ec503efd9b2d1e",
-    "references/framework/index.md": "sha256:e4c948017369cf5ca674da484ef1badf9c7babeed70be410ac040ec2ac874c36",
-    "references/framework/inquiry.md": "sha256:15f54aefc3e4f443fb5ec43909ef242da94e9a8887b72c00e67c59646a65b55e",
-    "references/framework/lenses.md": "sha256:b3e0c343bdd5d34c2598bc4527a586969e86c7fe5522a5d2af2f7de610a1e956",
-    "references/framework/mechanisms.md": "sha256:b9a939f1b6b3d8d5aee417a19c6f4033799c4895a5b6f277ec9e357db5ca26da",
-    "references/voice/architecture.md": "sha256:719dc100fceb8d6714a9de84522bc5f02417e01d3ed54bf76a4f9ce5a089e5cd",
-    "references/voice/index.md": "sha256:5534b52bed73bd35c4360a5ec6907533c0fac29940d8d0c13423c090344c0b6a",
-    "references/voice/stance.md": "sha256:a2e3ad323c7f6ef2590295db9e0ab77decfc770890243cf52f664725e8dd61ed",
-    "references/voice/texture.md": "sha256:d0e540ad801da9ea65f1e49b60d2c3ff20c16afaa6d4adcd8006c37f822933ae"
+    "SKILL.md": "sha256:a202db384bf7a67e4e12eeb85156002ac377b1a2bac9ebfcf714fb9e92319573",
+    "references/framework/decisions.md": "sha256:57a56d019d18cb66e3fd46a28d66c6d11274ca9409d42dd768710a1b0d54828a",
+    "references/framework/index.md": "sha256:2bb9264aa04055690ad0339c9f392fa7102eac718ab30756ab7065798e1ce966",
+    "references/framework/inquiry.md": "sha256:7229712de66af8aef583ba2134a590c71c3a211216dd0b2098be1e811439e892",
+    "references/framework/lenses.md": "sha256:0f983ff3de22311e8f645c66cf762626d6395bd89d913f8ad155d06f5ee3319d",
+    "references/framework/mechanisms.md": "sha256:a93195824a1834a45d3738400fe2f355a580d53928ad5df749e88930a5cf9629",
+    "references/voice/architecture.md": "sha256:5a3ea50a20a81cc41f63c3d78b8065c534666384785ed9b33b57c05d3a1bc292",
+    "references/voice/index.md": "sha256:ddbd2bb01ba6a640d29925e3d39d11b1b13b83272c0d687451a62a62a94c09a9",
+    "references/voice/stance.md": "sha256:ce6d55720a00fe14755acd5dab1f4cf32fba8ad57c55fbab33f82a0460b120df",
+    "references/voice/texture.md": "sha256:7be8bc96f6ac4087518085e5be332a2cbced627b3718dc83e87844ca49849b90"
   },
   "revision": null,
   "hashes": null,
@@ -187,42 +187,42 @@
     "size_advisories": [
       {
         "file": "SKILL.md",
-        "tokens_est": 12116.9,
+        "tokens_est": 13880.13,
         "review_point": 5000
       },
       {
         "file": "references/framework/decisions.md",
-        "tokens_est": 89309.43,
+        "tokens_est": 90185.4,
         "review_point": 10000
       },
       {
         "file": "references/framework/inquiry.md",
-        "tokens_est": 103356.03,
+        "tokens_est": 104488.73,
         "review_point": 10000
       },
       {
         "file": "references/framework/lenses.md",
-        "tokens_est": 61419.8,
+        "tokens_est": 62497.57,
         "review_point": 10000
       },
       {
         "file": "references/framework/mechanisms.md",
-        "tokens_est": 83451.77,
+        "tokens_est": 84236.2,
         "review_point": 10000
       },
       {
         "file": "references/voice/architecture.md",
-        "tokens_est": 59462.43,
+        "tokens_est": 61074.57,
         "review_point": 10000
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 52993.33,
+        "tokens_est": 56484.8,
         "review_point": 10000
       },
       {
         "file": "references/voice/texture.md",
-        "tokens_est": 58697.83,
+        "tokens_est": 59948.37,
         "review_point": 10000
       }
     ],
@@ -230,30 +230,30 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 17418.0
+      "standing_tokens_est": 22418.43
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "The 60 main files and 16 parallels distinguish the immediate correction of a bird identification from the separate demand for a specimen and the limited retreat at Brownsville from reversal of the discharges. Hero Tales, New York and Progressive Principles have gaps. Biographers provide context, not Roosevelt’s idiom.",
+    "summary": "The English editions keep the two verdicts on Kipling, the end of the letter on Dickens, the photograph that did Roswell an injustice, and the three letters in Applied Idealism down to the parenthesis on the direction of a husband’s growth. What the mother said after receiving the book is her own response. Those distinctions now reach the standing files. The separate limits of the Brownsville reversal and the naturalist’s correction remain. Gaps in Hero Tales, New York and Progressive Principles remain explicit. The biographers supply context rather than first-person language.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
-      "SKILL.md": "sha256:2130fb98f9307378146606934e3b2578e30629f83795bc99ace35d4f547ba482",
-      "references/framework/decisions.md": "sha256:38383fb210dc07d1247b5d58843357f6a4d8bfc8eb9528821462c5664fa4923f",
-      "references/framework/index.md": "sha256:db250d097a8fa72115501124b542550f82bbe0b765a9e5aa7e043586c09d847e",
-      "references/framework/inquiry.md": "sha256:10cc2a744c2f6b27be5732eab35788c92860b367aa8eb76ed04593a0c5e12143",
-      "references/framework/lenses.md": "sha256:d1fdc6d9b053ef3b0bbd9d1426a0c5bd92c40e1f54f48f0156a85ca4dfd5df6a",
-      "references/framework/mechanisms.md": "sha256:e72f1b3d980664c764558574125566d0f4bbc66a8282c01c53d14f6ab703776a",
-      "references/voice/architecture.md": "sha256:be014f02e79319efe2610469c3e82bdbfabddd806a7185c8b13abc2f2def57c6",
-      "references/voice/index.md": "sha256:f4aa65c2f4848f419d390d9c4fe47151acef86872ffceb68e410eda6627abb11",
-      "references/voice/stance.md": "sha256:df0da8ba673cda8175c8e0ab789c05ea8493d7a738073f11a4a6a4ccb2043ac7",
-      "references/voice/texture.md": "sha256:fefb353f30eb1a00caf240a8ced4890dceab19fb08102681b60e3c04e1ba6c7e",
+      "SKILL.md": "sha256:3c4d675eb79cfa5a159b6bba68d14565ddf2d83a66126e32d5aeeb3cb34d95bf",
+      "references/framework/decisions.md": "sha256:c0645b9e760fe709001ba2e65d4071074dd524cc99943185c56e93cd924a1d82",
+      "references/framework/index.md": "sha256:e36f38aaaa0a036d8b22f2cbf181533f0af3a175d3584484dd68746f67bd45c3",
+      "references/framework/inquiry.md": "sha256:6a974a5109c90d2aee37fe66e950fa02e772944ca588254eef9b40a650f35e87",
+      "references/framework/lenses.md": "sha256:1b4b4f64934cf98bd8452ac6ebe94b82b180636218ff6296e0ba8a6a479d7c8e",
+      "references/framework/mechanisms.md": "sha256:8bdec8e897215c0c7aac0893a792d39e96cd6ec49a2b7c9a9b3a7b8bb8b39b30",
+      "references/voice/architecture.md": "sha256:2841197d3fcd1a3b6b597e940181290cb18c5aa2bc785c86666fc71b9ed798d5",
+      "references/voice/index.md": "sha256:7f0232c5b12af5f8eca42bf87dc5a4ff88160190e1ea3f270ff1b8aabb1151c0",
+      "references/voice/stance.md": "sha256:9f09a508c37f94950919dbf6e70a0bbb76a0e7bd9341112352e7d27548a7e7e5",
+      "references/voice/texture.md": "sha256:95c134f6ef33fdf969e8e55787402247bac170b49020380a320a9ca028bc7578",
       "transworld-identity/scope.md": "sha256:747d3677f1f1ce79259786f6a8efff73b3e056a4368d6dd721fe6c61ca165eb0",
-      "transworld-identity/provenance.md": "sha256:eb8bdf383af6f53cbbaeba1b2345d78de6c43aad113a8d51d8fcde0a372b054b",
-      "transworld-identity/question-map.json": "sha256:33bfbc3b1909ffce0a265023f4bdb60fdf09b4d8373c77487ccecff47221c379"
+      "transworld-identity/provenance.md": "sha256:1fd7ad4fc04667089c06ebee6f5244ec81a7fa5646d433d558048378025105b9",
+      "transworld-identity/question-map.json": "sha256:0c84e08c2a64da1f114887df5753b6bd62e760616f1be1c3a3cc8bd7a7883d28"
     },
-    "note_hash": "sha256:a3175c5662299a9b14a6247acb0d61aa6adcc581687ea6b8fbc274eae54d8ef9"
+    "note_hash": "sha256:10670d31ac6b107edf1c2687a7724e25f6d45dbef1c23a58ddc857c5b0c19f4c"
   },
   "recognition": {
     "outcome": "not_run",

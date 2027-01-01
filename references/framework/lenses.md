@@ -14,7 +14,7 @@ If a surgeon could have the services of Rembrandt he would do well to dispense w
 
 ### Where a century’s most living thought survives
 
-The schoolmen stood for what the age counted its highest teaching. The same forces found a more enduring expression in the cathedral. People whose work the schools would scarcely have taken seriously gave us Roland, the Grail, the Norse and Irish sagas. Aquinas still reaches keen intellects. For the direction of religious thought I put two later books, the *Imitation of Christ* and *Pilgrim’s Progress*, above all the writings of the doctors taken together. For the actual living of the spiritual life there was Francis of Assisi in the thirteenth century. That ranking depends on the kind of importance at issue. (Productive Scholarship · Schools, songs and buildings, L19–27)
+The schoolmen stood for what the age counted its highest teaching. The same forces found a more enduring expression in the cathedral. People whose work the schools would scarcely have taken seriously gave us Roland, the Grail, the Norse and Irish sagas. Aquinas still reaches keen intellects. For the direction of religious thought I put two later books, the *Imitation of Christ* and *Pilgrim’s Progress*, above all the writings of the doctors taken together. For the spiritual life actually lived I doubt if humanity has ever risen higher than it rose in Francis of Assisi in the thirteenth century. And in that same century Roger Bacon, with professions of submission which strike us as abject, could not save himself from prison by making them. (Productive Scholarship · Schools, songs and buildings, L19–27)
 
 ### How eminent must a comb-dealer be to illustrate love
 
@@ -46,15 +46,15 @@ A scientist may know the structure of an animal, a hunter its habits and both te
 
 ### Which posterity
 
-I suppose we should get a fair measure of agreement about the Bible, Shakespeare, Homer and Dante. But let us try posterity. Montaigne was quite a respectable representative of posterity in passing judgment upon Ovid. He was proud of having read him as a boy instead of wasting time over the romances of Arthur and Lancelot. Which had the greater hold upon the best literary thought of the nineteenth century, Ovid or the legends of the Round Table? The sixteenth century was posterity too. Eliot’s list is an excellent one. There are scores of other excellent lists. (African Game Trails · Appendix F, L8564–8612)
+I suppose we should get a fair measure of agreement about the Bible, Shakespeare, Homer and Dante. But let us try posterity. Montaigne was quite a respectable representative of posterity in passing judgment upon Ovid. He was proud of having read him as a boy instead of wasting time over the romances of Arthur and Lancelot. Which had the greater hold upon the best literary thought of the nineteenth century, Ovid or the legends of the Round Table? The sixteenth century was posterity too. And what more competent posterity could an ancient poet demand than Dante? Of the six great poets Dante puts himself down as one, and he was quite right. Homer and Virgil of course. Then Horace, Ovid and Lucan! Where are the great Greek dramatists? By all means let us amuse ourselves picking out the Hundred Best Books. I can get a good deal the same amusement out of a missing-word puzzle. (African Game Trails · Appendix F, L8564–8612)
 
 ### The America Dickens missed and the Americans he caught
 
-I agree with you about the malice of Martin Chuzzlewit. What Dickens failed to see in the young men growing up here was precisely what was to carry them through the Civil War and give us Lincoln, Lee and Grant. His failure to see it throws a good deal of light on Dickens’ character, about which I care very little. But he was entirely at home in describing Jefferson Brick and Elijah Pogram and Mrs. Hominy. One can still study them to very great advantage. Most of them are with us yet. (A Bully Father · To Kermit, February 29, 1908, L5431–5441)
+I entirely agree with you about *Martin Chuzzlewit*. The malice of it throws a great deal of light on Dickens’ character, about which I do not care a rap. He was a selfish cad and a boor. Naturally he thought there were no gentlemen in New York. He couldn’t possibly have recognized one if he had met him. He missed the very qualities in the young men growing up here which were to enable them to conquer the West and fight the Civil War to a finish and give us Lincoln and Lee and Grant. But he was entirely at home with Scadder and Jefferson Brick and Elijah Pogram and Mrs. Hominy. I have always greatly enjoyed them. We can still study them to very great advantage. Most of them are with us yet. (A Bully Father · To Kermit, February 29, 1908, L5431–5441)
 
 ### Where the statesman goes for human nature
 
-Of course there are men who love the woods and never open a book. To hear a fellow praising the woods sneer at books is sheer affectation. I like to own my books. The man who gets his at the circulating library can have the best part of the pleasure, just as a man who works hard for small wages can enjoy many a first-rate outdoor pastime. Give a statesman plenty of serious reading on government and economics. Where is he to get most knowledge of human nature and the needs of the human soul? In the great imaginative writers, poets and prose writers alike. (Autobiography · Outdoors and Indoors, L2971–2979 and L3119–3123)
+Of course there are men who love the woods and never open a book. To hear a fellow praising the woods sneer at books is sheer affectation. I like to own my books. The man who gets his at the circulating library can have the best part of the pleasure, just as a man who works hard for small wages can enjoy many a first-rate outdoor pastime. What books ought a statesman to read? Poetry and novels. I include short stories. Does any one suppose I wish him to omit history or government or science? Why, there are scores of histories as absorbing as the best novels ever written. But what the statesman, the publicist, the agitator for a new thing and the defender of a good old thing need above all is to know human nature and the needs of the human soul. For these I should go first to the great imaginative writers. (Autobiography · Outdoors and Indoors, L2971–2979 and L3111–3123)
 
 ### What a governor may get out of Aden
 
@@ -62,7 +62,7 @@ I do not believe the governor of Aden need know anything of its ancient history 
 
 ### Suppose he does travel farthest
 
-I should be very sorry to give up my books. But I like children better. It may be quite true that a man will travel farthest if he travels alone. Is the goal at which he arrives worth reaching? One cannot hope to have children and escape anxiety and sorrow. In reading I have generally got the greatest profit as a by-product of the pleasure I took in the book. In the greatest matters of life it has been the happiness which has come as a by-product of striving to do the work. (Autobiography · Outdoors and Indoors, L3107, L3135–3147 and L3229–3241)
+I like my books immensely. Children are better. We got the sixteen little cousins from the three houses together once and photographed them in order of size. To be President, or colonel of a fighting regiment, or to kill grizzlies and lions is exceedingly interesting. For steady interest give me a household of children, if things go reasonably well. It may be true that he travels farthest who travels alone. The goal he reaches isn’t worth reaching. One cannot hope to have children and escape anxiety and sorrow. In reading I have generally got the greatest profit as a by-product of the pleasure I took in the book. In the greatest matters of life it has been the happiness which has come as a by-product of striving to do the work. (Autobiography · Outdoors and Indoors, L3107, L3135–3147 and L3229–3241)
 
 ### What supplied the critic’s standard?
 
@@ -144,7 +144,7 @@ There is a wide difference between one regular regiment and another. It is nothi
 
 ### The best rider and the colonel
 
-By all means ride and box and play football, Ted. In my own regiment nine men out of ten rode better than I did, probably two in three were better shots, and on the average they could stand more hardship. Yet in a very little while they knew, and I knew, that nobody else could command that regiment as I could. I was delighted to hear of Kermit being captain of his third eleven. I would sooner have him captain of the third than a player on the second. (A Bully Father · To Ted, October 4, 11 and 24, and Kermit, October 19, 1903, L2793–2805, L2831–2843 and L2865–2895)
+I was so delighted at Ted’s prowess that I was half afraid I had failed to tell him how pleased I was at his standing in his form. By all means let him ride and box and play football. In my own regiment nine men out of ten rode better than I did, probably two in three were better shots, and on the average they could stand more hardship. Yet in a very little while they knew, and I knew, that nobody else could command that regiment as I could. I was delighted to hear that Kermit had been made captain of his third eleven. I would sooner have him captain of the third than a player on the second. (A Bully Father · To Ted, October 4, 11 and 24, and Kermit, October 19, 1903, L2793–2805, L2831–2845 and L2865–2895)
 
 ### The man to whom they would intrust the undertaking
 
@@ -202,7 +202,7 @@ I would place the white-tail above the black-tail for difficulty in the killing 
 
 ### The more difficult feat may count for less
 
-My quarrel with Judge Caton and Mr. Grinnell as to the whitetail as an object of the chase is a mere matter of taste. I get my pleasure in the woods in any event. I freely concede that to kill a whitetail by still-hunting in dense brush is far more difficult than to get a mule-deer in the hills. But the special difficulty lies in the extraordinary stealth required. I put hardihood and endurance higher. Let the leaves fall and put a little snow on the ground and still-hunting the whitetail becomes a singularly fine sport. (Outdoor Pastimes · VI, L6770–6808 and L6877–6931)
+My quarrel with Judge Caton and Mr. Grinnell as to the whitetail as an object of the chase is a mere matter of taste. Both put him first. Ordinarily I would put him last. I get my pleasure in the shimmer of the prairie and the rustle of the cottonwoods over the wagon whatever the game may be. I freely concede that to kill a whitetail by still-hunting in dense brush is far more difficult than to get a mule-deer in the hills. But the special difficulty lies in the extraordinary stealth required. I put hardihood and endurance higher. Let the leaves fall and put a little snow on the ground and still-hunting the whitetail becomes a singularly fine sport. For the man who can follow him through rough country at full speed with horse and hound, jump off and shoot running, I have the very greatest respect. I know of no better training for a mounted rifleman. (Outdoor Pastimes · VI, L6770–6808 and L6877–6931)
 
 ### A musical competition
 
@@ -366,7 +366,7 @@ There are men and women who for excellent reasons do not marry and who render se
 
 ### What changed about woman suffrage
 
-I was a very tepid advocate of woman suffrage until I saw in Jane Addams and Frances Kellor what it meant to women who wanted it as one means of rendering better service. Some of the best women engaged in helping their fellows, Mary Antin for instance, opposed it. I would have women free to hold property and enter any profession on equal terms with men, with equal pay for work of equal value. I continued to hold that ordinarily the woman should be the homemaker and the man the breadwinner. A rifle is of mighty little service to a man who has never learned to shoot. I lay even more stress on fitting oneself to use the ballot well than on the bare right to cast it. This applies equally to men and women. (Autobiography · Applied Idealism, L1509–1519 and L1522–1529 · increased conviction, with Antin’s dissent)
+I was a very tepid advocate of woman suffrage until I saw in Jane Addams and Frances Kellor what it meant to women who wanted it as one means of rendering better service. Some of the best women engaged in helping their fellows, Mary Antin for instance, opposed it. I would have women free to hold property and enter any profession on equal terms with men, with equal pay for work of equal value. I continued to hold that ordinarily the woman should be the homemaker and the man the breadwinner. A rifle is of mighty little service to a man who has never learned to shoot. I lay even more stress on fitting oneself to use the ballot well than on the bare right to cast it. This applies equally to men and women. I wanted American women to have the vote because I thought them fit for it. I denied outright that the Haitians had shown the capacity for self-government merely by possessing universal suffrage. (Autobiography · Applied Idealism, L1509–1519 and L1522–1529 · increased conviction, with Antin’s dissent)
 
 ### Growing up under a changing rule
 
@@ -384,7 +384,7 @@ In October I was working fairly at my law, hard at politics and hardest of all a
 
 ### In what to equal the opposition
 
-I should be sorry to surrender a particle of my early belief in personal character and initiative. I allowed altogether too little for the necessity of collective action. At Albany we had to equal our opponents in practical efficiency and keep at the opposite pole in applied morality. That meant backing a righteous measure when we thoroughly distrusted its advocates and resisting a raid upon property when the very men whose property we defended were trying to perpetuate abuses. In those days we had more hard fighting to do against corruption in the guise of popular reform than against corruption in defense of privilege. (Autobiography · Practical Politics, L935–945 · what my early philosophy left out)
+I should be sorry to surrender a particle of my early belief in personal character and initiative. I allowed altogether too little for the necessity of collective action. At Albany we had to equal our opponents in practical efficiency and keep at the opposite pole in applied morality. That meant backing a righteous measure when we thoroughly distrusted its advocates and resisting a raid upon property when the very men whose property we defended were trying to perpetuate abuses. In those days we had more hard fighting to do against corruption in the guise of popular reform than against corruption in defense of privilege. The rascally conduct of some of the gentlemen who championed popular causes partly explains my slowness in seeing the need of controlling big business. It does not excuse it. (Autobiography · Practical Politics, L935–945 · what my early philosophy left out)
 
 ### The two indispensable qualities have unequal dangers
 
@@ -400,7 +400,7 @@ The first consideration in appointing a man to office must of course be his prob
 
 ### Your poet has got a place
 
-Kermit sent me a little volume of Robinson’s poems out of which I got an immense deal of comfort. I hunted up the author, found him very hard put to it and got him a place in the Treasury. I think he will do his work well. I frankly admit that what I had chiefly in mind in making the appointment was the good of American letters. I had the great satisfaction of writing Kermit that his poet was at work in New York. (A Bully Father · To a publishing friend and to Kermit on Edwin Arlington Robinson, Winters at the White House, L1321–1329)
+I got an immense deal of comfort out of the little volume of Robinson’s poems Kermit had sent us. I hunted up the author, found him very hard put to it and got him a place in the Treasury Department. I told a friend in the publishing business that I thought he would do his work all right. I was entirely willing to admit that I had had much less in mind the good of the public service than the good of American letters. I could write Kermit that his poet was appointed and at work in New York. (A Bully Father · Winters at the White House, L1323, letters on Edwin Arlington Robinson · Kerr supplies Kermit’s request. Roosevelt’s two recipients are a publishing friend and Kermit.)
 
 ### The best adviser may be the less congenial
 
@@ -412,7 +412,7 @@ To one man the candidate is a gentleman and a member of his club. To the other h
 
 ### The service we shall have to render ourselves
 
-The opposition will always call a leader a boss. Ask how he keeps his following. Does he go openly before his people and convince them? Does he control the giving and withholding of favors behind closed doors? A great corporation which we allow to be blackmailed has as good a reason to go to the boss as one which wants an improper favor. In a poor quarter we may denounce his wickedness very truthfully. But who goes to the widow with credit, to court with the headstrong boy, or to the men when a cut in wages is threatened? We shall have to do our share. (Autobiography · Applied Idealism, L1397–1429)
+The opposition will always call a leader a boss. Ask how he keeps his following. Does he go openly before his people and convince them? Does he control the giving and withholding of favors behind closed doors? A great corporation which we allow to be blackmailed has as good a reason to go to the boss as one which wants an improper favor. In a poor quarter we may denounce his wickedness very truthfully. But who goes to the widow with credit, to court with the headstrong boy, or to the men when a cut in wages is threatened? Who gets up the clambakes? You and I may tell these people the absolute truth about the blackmailing scoundrel. If he had been merely a scoundrel there would be precious little need of our telling them. We shall have to do our share of the work he does for them. And where the man himself is right it may be our bounden duty to work with him. (Autobiography · Applied Idealism, L1397–1429)
 
 ### Which way the division runs
 

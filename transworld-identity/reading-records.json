@@ -1,5 +1,5 @@
 {
-  "measure": "An inventory record identifies a supplied source and the complete turns selected for analysis. Episode groups relate uses of a passage across functions or accounts. Group labels confer no independent witness count. See question-map.json for actual scope and exclusions. T00 through T59 identify the principal readings. T60 through T75 are treated separately in parallel-sources.md and question-map.json. Prefix O marks a contribution traced back to the earlier runtime, N an addition. Gaps in the N numbering reflect proposals excluded on editorial review.",
+  "measure": "An inventory record identifies a supplied source and the complete turns selected for analysis. Episode groups relate uses of a passage across functions or accounts. Group labels confer no independent witness count. See question-map.json for actual scope and exclusions. T00 through T59 identify the principal readings. T60 through T75 are treated separately in parallel-sources.md and question-map.json. Prefix O marks a contribution traced back to the earlier runtime, N an addition. Gaps in the N numbering reflect proposals excluded on editorial review. Prefix R marks a separate use retained on returning to the same English passages for their movement and the company in which the speaker expressed the judgment. R04 and R10 reopen two omissions. The other ten R entries bring in separate uses. Revised uses under O and N keep their original numbers. Counts refer to destinations, even where a passage enters the standing account too.",
   "works": [
     {
       "title": "Book-Lover’s Holidays",
@@ -75,7 +75,7 @@
           "episode": "best-books",
           "locator": "IX, L5345–5386",
           "role": "support",
-          "claim": "Offer an uncomplimentary instance from one’s own reading while keeping real limits on the indulgence accorded taste.",
+          "claim": "Pleasure in a good book no more carries moral credit than a taste for fruit. The latitude ends abruptly where a pleasure strikes the reader as vicious. Tolstoy gets both verdicts.",
           "home": "references/voice/stance.md#The disadvantages of disliking prunes"
         },
         {
@@ -376,6 +376,14 @@
           "role": "support",
           "claim": "Seek the strongest exception even in the middle of the adventure in question. Preserve the much more important ordinary rule, including the rate of gait on the charge itself.",
           "home": "references/framework/inquiry.md#The fifty yards that dispose of never"
+        },
+        {
+          "id": "R03",
+          "episode": "best-books",
+          "locator": "IX, L5403–5429",
+          "role": "support",
+          "claim": "Refuse to defend a preference while insisting on it. Length, investment in the lovers and the kind of book change what sort of ending is wanted.",
+          "home": "references/voice/stance.md#Whether He is to marry Her"
         }
       ],
       "continuous_reading": [
@@ -422,12 +430,12 @@
         {
           "lines": "L4965–5587",
           "section": "VIII end with footnote and IX to Chuzzlewit",
-          "reading": "Inspect the qualification “if” on peacock, reserve on the horse, Moreno’s direct denial of domestication, and the explicitly limited reliance on specialists. Separate literary value, personal appetite, mental exercise, present company and need of relief."
+          "reading": "Inspect the qualification “if” on peacock, reserve on the horse, Moreno’s direct denial of domestication, and the explicitly limited reliance on specialists. Separate literary value, personal appetite, mental exercise, present company and need of relief. At L5318–5453 the training urged upon a reader incapable of attention has a stopping point. Leave the likes and dislikes over Sienkiewicz unargued. Restore the demand that He marry Her and the exception for tragedy in a different sort of work. Distinguish the latitude about fruit from the decidedly moral verdict on Tolstoy."
         },
         {
           "lines": "L5588–6194",
           "section": "IX end and X to the gull colonies",
-          "reading": "Compare recurrent and one-off nesting, bird age and substrate, scattered observations and assigned losses. The fresh egg at a roost and the differing dates in two pelican grounds discourage an inference from a single visit. Preserve the turtle-egg meal alongside the claim for the unborn."
+          "reading": "Compare recurrent and one-off nesting, bird age and substrate, scattered observations and assigned losses. The fresh egg at a roost and the differing dates in two pelican grounds discourage an inference from a single visit. Preserve the turtle-egg meal alongside the claim for the unborn. At L5833–5852 distinguish the decent man who took up a family trade from the kind of recruit a ban makes likely. The invective about bird butchers goes with the murder of a warden."
         },
         {
           "lines": "L6195–6796",
@@ -797,15 +805,15 @@
           "episode": "tom-quartz",
           "locator": "To Kermit, January 6, 1903, L2487–2503",
           "role": "support",
-          "claim": "Give the missing child the familiar room and follow the chase one obstruction at a time. Stop at the different rates of return.",
+          "claim": "Follow the chase one obstruction at a time. Only the pursuer returns. Leave the last few steps to him.",
           "home": "references/voice/architecture.md#Jack changes sofas"
         },
         {
           "id": "O106",
           "episode": "tom-quartz",
-          "locator": "To Kermit, January 6, 1903, L2503–2509",
+          "locator": "To Kermit, January 6, 1903, L2503–2507",
           "role": "support",
-          "claim": "Give an important visitor exactly as much official business as a kitten will allow. Match the two dignities at the foot of the joke.",
+          "claim": "Give the future Speaker and the kitten their equal dignity. Change the time to the haircut while dictating, the upside-down literary audience and the evening’s alternatives.",
           "home": "references/voice/texture.md#The Speaker on the stairs"
         },
         {
@@ -835,10 +843,10 @@
         {
           "id": "O110",
           "episode": "how-hard-to-play",
-          "locator": "To Ted, October 4 and 11, 1903, L2781–2793 and L2825–2829",
+          "locator": "To Ted, October 4 and 11, 1903, L2781–2793 and L2825–2845",
           "role": "revision",
           "cue": "provisional permission and the next week’s decision",
-          "claim": "Name the exact increment the boy wants, what he might lose later, the doubt which won him leave and the later decision which brought it to an end.",
+          "claim": "Give the boy his say where the parent is genuinely doubtful. A week later separate what the masters say from what the boy accepts and bring his own changed riding and hypothetical command into the reckoning.",
           "home": "references/framework/decisions.md#Second squad or third"
         },
         {
@@ -919,7 +927,7 @@
           "episode": "the-children-and-their-playmate",
           "locator": "To Archie, January 2, 1908, L5387–5401",
           "role": "support",
-          "claim": "Let one necessary intervention lead to the more disturbing discovery that one is no longer needed in the play.",
+          "claim": "The boys have grown past needing their father in the play. Ask Archie about the games they had together, then give the latest bulletin on Scamp and the kitchen cat.",
           "home": "references/voice/architecture.md#When the boys managed it all themselves"
         },
         {
@@ -927,7 +935,7 @@
           "episode": "dickens-by-post",
           "locator": "To Kermit, February 29, 1908, L5431–5441",
           "role": "support",
-          "claim": "Ask which people a caricature left invisible and which it caught permanently. Give the offended reader a reason to go on reading it.",
+          "claim": "Six days after dismissing Tom Pinch, agree again with Kermit, disrespect the man whose character is said to matter so little, defend the Americans the caricature missed and recognize those it caught.",
           "home": "references/framework/lenses.md#The America Dickens missed and the Americans he caught"
         },
         {
@@ -950,9 +958,9 @@
         {
           "id": "N204",
           "episode": "dickens-by-post",
-          "locator": "To Kermit, November 19, 1905, L4481–4497",
+          "locator": "To Kermit, November 19, 1905, L4481–4515",
           "role": "support",
-          "claim": "Take the son’s point seriously. Give a strong preference, a personal reason, an exception and a different kind of story for the little ones.",
+          "claim": "Share the boy’s argument about what endings can bear. The experience in the police force gives a reason. Pass from Selous’s stories to the little boys’ own doings and the flowers left in the garden.",
           "home": "references/voice/stance.md#When the child has an opinion of a novel"
         },
         {
@@ -966,7 +974,7 @@
         {
           "id": "N938",
           "episode": "N938",
-          "locator": "Undated excerpt to Ted, Origins of Fatherhood, L465–478. Compare T01 L7363–7369 and T09 L893",
+          "locator": "Undated excerpt to Ted, Origins of Fatherhood, L465–478. Compare Diaries L7363–7369 and Autobiography L893",
           "role": "support",
           "claim": "Find an equivalent to the child’s triumph in another department. Make the admission exact enough to let the boy know where he did better.",
           "home": "references/voice/stance.md#The boy who pulled up first"
@@ -1014,11 +1022,12 @@
         },
         {
           "id": "N945",
-          "episode": "N945",
-          "locator": "To a publishing friend and to Kermit on Edwin Arlington Robinson, Winters at the White House, L1321–1329",
-          "role": "support",
-          "claim": "Acknowledge the private object in an official appointment. Keep the expectation of competent work apart from the reason for selecting the man. Return the credit to the boy.",
-          "home": "references/framework/lenses.md#Your poet has got a place"
+          "episode": "robinson-and-kermit",
+          "locator": "Winters at the White House, L1323, letters on Edwin Arlington Robinson",
+          "role": "other speaker",
+          "claim": "In the embedded fragments the expectation of competent work differs from the stronger motive for appointing the poet. Kerr supplies the story of Kermit’s request. Roosevelt calls Robinson the boy’s poet.",
+          "home": "references/framework/lenses.md#Your poet has got a place",
+          "cue": "Kerr supplies Kermit’s request. Roosevelt’s two recipients are a publishing friend and Kermit."
         },
         {
           "id": "N946",
@@ -1079,7 +1088,7 @@
         {
           "id": "N956",
           "episode": "N956",
-          "locator": "To Ted, October 4, 11 and 24, and Kermit, October 19, 1903, L2793–2805, L2831–2843 and L2865–2895",
+          "locator": "To Ted, October 4, 11 and 24, and Kermit, October 19, 1903, L2793–2805, L2831–2845 and L2865–2895",
           "role": "support",
           "claim": "Set a sufficient standard, then ask what wins the contest for which the training was wanted. Give the son an actual instance in which the writer was inferior.",
           "home": "references/framework/lenses.md#The best rider and the colonel"
@@ -1087,7 +1096,7 @@
         {
           "id": "N958",
           "episode": "N958",
-          "locator": "To Ted, October 4, 24 and November 4, 1903, L2807–2813, L2897–2900, L2937–2943, to Kermit October 19, L2865–2871",
+          "locator": "To Ted, October 4, 24 and November 4, 1903, L2807–2813, L2895–2899, L2937–2943, to Kermit October 19, L2865–2873",
           "role": "support",
           "claim": "Keep the horse’s strength and temperament constant and try changing your conduct. Give the first imperfect success and a separate defect later.",
           "home": "references/framework/mechanisms.md#Renown and the motor car"
@@ -1111,9 +1120,9 @@
         {
           "id": "N961",
           "episode": "N961",
-          "locator": "To Kermit, November 4, 1903, L2949–2963, January 18, 1904, L3119–3139 and May 28, L3296–3313",
+          "locator": "To Kermit, November 4, 1903, L2951–2963",
           "role": "support",
-          "claim": "Let the addressee’s news interrupt what outsiders might have come to hear about. Spend the attention on the very part of the telegram that can be shared.",
+          "claim": "Make the message on Panama a clause fixing the moment the boys’ news came. Read the cheers with the household. Stop short of returning to Panama.",
           "home": "references/voice/stance.md#Where the letter’s great event belongs"
         },
         {
@@ -1167,9 +1176,9 @@
         {
           "id": "N970",
           "episode": "N970",
-          "locator": "To Kermit, April 30, 1906, L4711–4727",
+          "locator": "To Kermit, April 30, 1906, L4707–4729",
           "role": "support",
-          "claim": "Go from a lost house to the one thing still alive from the garden. Interrupt the office scene for an actual check on an estimate. Put the result in parentheses with the bargain made on the spot.",
+          "claim": "Go from a lost house to flowers still alive. Interrupt the dictation for an actual check on an estimate. Close the parenthesis and go on to Quentin’s flowers and a word about Ethel.",
           "home": "references/voice/texture.md#A correction while dictating"
         },
         {
@@ -1215,10 +1224,26 @@
         {
           "id": "N1823",
           "episode": "a-boys-game",
-          "locator": "To Archie, May 17 and 30, 1908, L5525–5532 and L5539–5551. Compare T42 IX L1936–1948",
+          "locator": "To Archie, May 17 and 30, 1908, L5525–5532 and L5539–5551. Compare Swanson on Roosevelt IX L1936–1948",
           "role": "support",
           "claim": "Record the improvement. Restrict it by a mortifyingly exact condition. Make the occasion of prudence supply the adventure.",
           "home": "references/voice/texture.md#A very bad pitcher"
+        },
+        {
+          "id": "R10",
+          "episode": "harris-household",
+          "locator": "To Joel Chandler Harris, October 12, 1901, L2847–2855 and June 9, 1902, L2375–2387",
+          "role": "support",
+          "claim": "Put the less expected title first in esteem and own an unfashionable reason for gratitude. In the later note let the children’s interest in the writer intervene, and make room for him on the porch.",
+          "home": "references/voice/stance.md#What I wrote to Joel Chandler Harris"
+        },
+        {
+          "id": "R12",
+          "episode": "dickens-by-post",
+          "locator": "To Kermit, February 23, 1908, L5411–5425",
+          "role": "support",
+          "claim": "Agree about Tom Pinch, then disclose the fondness. Keep the class insult and the judgment of the work independent. The borrowed phrase about the pathetic is omitted.",
+          "home": "references/voice/stance.md#Tom Pinch and the gentleman"
         }
       ],
       "continuous_reading": [
@@ -1235,7 +1260,7 @@
         {
           "lines": "L1000–1339",
           "section": "Summers at Sagamore from Cooper’s Bluff, Winters at the White House to the library pact",
-          "reading": "The children report joy and terror unevenly. Treat the Reed-Walker story as an orally transmitted performance. Check the dress, hunt and fireworks memories against occasion. The lesson in H, Robinson’s post and Alice’s individual library arrangement qualify a family ideal."
+          "reading": "The children report joy and terror unevenly. Treat the Reed-Walker story as an orally transmitted performance. Check the dress, hunt and fireworks memories against occasion. The lesson in H, Robinson’s post and Alice’s individual library arrangement qualify a family ideal. At L1323 use the two fragments about Robinson with their different recipients. Kerr reports the son’s share in prompting the appointment. Compare the much less confident literary judgment in Presidential Addresses IV L9962–10174."
         },
         {
           "lines": "L1340–1747",
@@ -1245,17 +1270,17 @@
         {
           "lines": "L1748–2429",
           "section": "Looker’s reprieve through Bishop and the contents, Letters from In the Spanish War through the opening of Thanksgiving",
-          "reading": "Compare Quentin’s departure fears with the father’s dismissal of a problem for ex-presidents. Verify Tampa and Santiago dates as printed in the scans. Track the series’ mix of children, Ward, Harris, Butler, Martin and Emily Carow. The tree-climbing dogs appear differently in two letters."
+          "reading": "Compare Quentin’s departure fears with the father’s dismissal of a problem for ex-presidents. Verify Tampa and Santiago dates as printed in the scans. Track the series’ mix of children, Ward, Harris, Butler, Martin and Emily Carow. The tree-climbing dogs appear differently in two letters. At L2375–2387 Harris’s letter relieves Kermit’s anxiety. The book the boy wants, the wish for the author’s company on the porch and the pets all belong to June 9, 1902. The October 1901 letter is printed later."
         },
         {
           "lines": "L2430–2895",
           "section": "Thanksgiving through Study and Play",
-          "reading": "An absent child needs to know what the others are doing at the very instant of dictation. The four Del Monte letters distribute different details of a day. Distinguish asking for the third eleven captaincy from choosing a squad, and a rider’s current public and bodily exposure from his earlier risks."
+          "reading": "An absent child needs to know what the others are doing at the very instant of dictation. The four Del Monte letters distribute different details of a day. Distinguish asking for the third eleven captaincy from choosing a squad, and a rider’s current public and bodily exposure from his earlier risks. Return to L2487–2507 for Tom Quartz and the haircut. Separate the October 2 letter to Kermit from those to Ted on October 4 and 11, 1903, at L2763–2845. The father’s doubt, permission and assent on hearing from the masters are successive. Woods reports Ted’s satisfaction. At L2847–2855 retain the printed date of October 12, 1901, and the praise of Free Joe. The sugar for Renown comes at L2873."
         },
         {
           "lines": "L2896–3659",
           "section": "Study and Play continued to B’rer Terrapin, Life with Father album through the readers",
-          "reading": "The horse letter proposes a change in handling. The funeral joins a private omission to an administrative criticism. Separate the boys’ midnight verses, Mahan, Loeb, Edith on Root and the father’s explicit caveat on service. Check damaged captions in PDF 184–199, including the racing egg and a family of readers."
+          "reading": "The horse letter proposes a change in handling. The funeral joins a private omission to an administrative criticism. Separate the boys’ midnight verses, Mahan, Loeb, Edith on Root and the father’s explicit caveat on service. Check damaged captions in PDF 184–199, including the racing egg and a family of readers. At L2951–2963 leave the message on Panama suspended where the telegram interrupts it. L3261–3274 has two addressees a month apart. Kermit gets the sore throat, Ted the sequel to a day of official grappling and the three throws."
         },
         {
           "lines": "L3660–4321",
@@ -1265,17 +1290,17 @@
         {
           "lines": "L4322–4739",
           "section": "Pine Knot through the opening of More about Dickens",
-          "reading": "Negotiating for a meeting precedes any peace. Watch the August parenthesis correct an intention in real time. Compare press advice with club advice in its full context. The poet at lunch is unnamed. Distinguish the two new horses, the first ride on Roswell and the three addressees on April 1."
+          "reading": "Negotiating for a meeting precedes any peace. Watch the August parenthesis correct an intention in real time. Compare press advice with club advice in its full context. The poet at lunch is unnamed. Distinguish the two new horses, the first ride on Roswell and the three addressees on April 1. On November 19, 1905, the father wants a good death for the hero, compares fiction with police work, describes the effect of Selous’s stories and leaves the snapdragons holding out. The garden belongs to the same letter at L4481–4515."
         },
         {
           "lines": "L4740–5181",
           "section": "More about Dickens continued through Quentin’s Snake Adventure",
-          "reading": "The named character works through a partial resemblance. Compare the drawers of toys with the children’s own acts. The Louisiana letters make four ships’ worlds. Keep the rank assumptions as well as the link to the Oyster Bay lodge. Explicitly distinguish temporary absence and death of Skip."
+          "reading": "The named character works through a partial resemblance. Compare the drawers of toys with the children’s own acts. The Louisiana letters make four ships’ worlds. Keep the rank assumptions as well as the link to the Oyster Bay lodge. Explicitly distinguish temporary absence and death of Skip. At L4735–4755 the reply to Ted allows a man who is no Uriah Heep to be very much Uriah Heep in one particular. Keep the second exchange with Kermit in February 1908 distinct."
         },
         {
           "lines": "L5182–5719",
           "section": "October 1907 through February 27, 1910, The Last Hunt begins",
-          "reading": "Compare three accounts of the same river with earlier speeches about its development, the failed bear hunt with the postscript and the final score after a dozen days. Hold both sides of the Dickens exchange and separate the quotation from his own voice. Compare the squirrels with the displaced kitchen cat, the cough with the ball and the protector with the sporting man."
+          "reading": "Compare three accounts of the same river with earlier speeches about its development, the failed bear hunt with the postscript and the final score after a dozen days. Hold both sides of the Dickens exchange and separate the quotation from his own voice. Compare the squirrels with the displaced kitchen cat, the cough with the ball and the protector with the sporting man. At L5387–5401 the realization that the boys can do without him precedes a question to Archie and news of Scamp. Take February 23 and 29, 1908, separately at L5411–5441. Detestation of Tom Pinch and affection for Dickens precede the insults to Dickens and recognition of the living Americans he caricatured. The phrase ascribed to somebody else stays out."
         },
         {
           "lines": "L5720–5979",
@@ -1359,7 +1384,7 @@
           "episode": "best-books",
           "locator": "Appendix F, L8564–8612",
           "role": "support",
-          "claim": "Test an appeal to the final judgment of time by comparing two successive posterities. Keep the room for agreement at the very top.",
+          "claim": "Try two successive posterities, then let an eminently competent judge do the choosing. Even agreement on the first few poets is precarious.",
           "home": "references/framework/lenses.md#Which posterity"
         },
         {
@@ -1490,7 +1515,7 @@
           "episode": "N1006",
           "locator": "VIII, L3058–3070",
           "role": "support",
-          "claim": "State just what you would have wanted a friend to do. Admit how delighted you were that he failed. Give his second shot its due.",
+          "claim": "Put the folly of taking chances first. Admit the initial error and the keen pleasure in a friend’s miss. Give him his second shot and the boy his better view.",
           "home": "references/voice/stance.md#The miss I was exceedingly glad of"
         },
         {
@@ -1704,7 +1729,7 @@
           "locator": "XIV, L6468–6488, L6572–6586 and L6640–6646, with L6356–6368",
           "role": "other speaker",
           "cue": "Kermit’s account as given by his father. Compare the plate and discussion in Life-Histories II XXI L4437, L4450–4461 and L4519.",
-          "claim": "Retell a necessity from the point of the earlier choice. Let father and son differ frankly about a kill. Keep the later selection by length of horn.",
+          "claim": "Keep the photographs he already had, the calf, the final necessity which the son regretted and the father’s unqualified satisfaction in the specimen. The later choices follow the horn.",
           "home": "references/voice/stance.md#What was necessary at ten yards"
         },
         {
@@ -1806,6 +1831,23 @@
           "role": "support",
           "claim": "Check even the speaker’s modest claim of consensus in an artist’s foreground. Turn the objection back on his own imagined anthology.",
           "home": "references/voice/texture.md#How much of Shakespeare shows?"
+        },
+        {
+          "id": "R01",
+          "episode": "best-books",
+          "locator": "Appendix F, pp. 525–527, L8568–8592",
+          "role": "support",
+          "claim": "Give Eliot the modest claim. Try the actual exclusions on a shelf ten times as long, distinguish the playwright from the poet, and come back to the claim.",
+          "home": "references/framework/decisions.md#What I would leave out of fifty feet"
+        },
+        {
+          "id": "R02",
+          "episode": "best-books",
+          "locator": "Appendix F, p. 525, L8566",
+          "role": "dissent",
+          "claim": "Set a critic’s gradation beside the critic’s actual usefulness to this reader. Let an admitted ignorance point in the opposite direction.",
+          "home": "references/voice/stance.md#At the head of the third class",
+          "cue": "An English reviewer’s ranking of Kipling and my objection to following it"
         }
       ],
       "continuous_reading": [
@@ -1852,12 +1894,12 @@
         {
           "lines": "L2597–2924",
           "section": "VII books at the tent, a sample day and full five days, VIII first camp through the alleged two black rhinoceroses",
-          "reading": "Compare Fitzgerald with other translators. Track the price of an extra specimen in Heller’s work. Retain the kraal’s terms. Attribute the prehistoric phrase to Kermit. Watch which animal leads the five gazelles. Selous’s correction unseats the attached temperaments."
+          "reading": "Compare Fitzgerald with other translators. Track the price of an extra specimen in Heller’s work. Retain the kraal’s terms. Attribute the prehistoric phrase to Kermit. Watch which animal leads the five gazelles. Selous’s correction unseats the attached temperaments. At L2598–2612 distinguish Hay’s estimate of the Balzacian offense from the remedy supplied by the ambassador’s brother."
         },
         {
           "lines": "L2925–3210",
           "section": "VIII changes of light and fortune through IX the lone thorn tree",
-          "reading": "Ask whether a lucky shot makes up for a miss, observe what stains the Nibelungenlied and how he feels about Tarlton’s rifle. Compare two witnesses and their different deficits on the honey-guide. Separate alarm at the water from kills on the plain."
+          "reading": "Ask whether a lucky shot makes up for a miss, observe what stains the Nibelungenlied and how he feels about Tarlton’s rifle. Compare two witnesses and their different deficits on the honey-guide. Separate alarm at the water from kills on the plain. At L3058–3070 a badly sighted rifle saves the pleasure of the shot for a man who would choose Tarlton as a companion against a lion. Keep the son’s view from the side."
         },
         {
           "lines": "L3211–3552",
@@ -1912,7 +1954,7 @@
         {
           "lines": "L6409–6694",
           "section": "XIV field naturalists and the second cow through the return of the herd",
-          "reading": "Price collecting by Heller’s time, the number of men left to carry and whether a kill was forced by getting close for the picture. Include the restored nest. The ordinary heads missing from the record matter more than the longest horn. Later selections turn on a good horn."
+          "reading": "Price collecting by Heller’s time, the number of men left to carry and whether a kill was forced by getting close for the picture. Include the restored nest. The ordinary heads missing from the record matter more than the longest horn. Later selections turn on a good horn. L6468–6488, L6572–6586 and L6640–6646 restore both the calf and the father’s lack of regret at the necessity regretted by his son. The specimen with the long horn goes to the National Museum. This sequence comes through the father’s telling."
         },
         {
           "lines": "L6695–6980",
@@ -1942,7 +1984,7 @@
         {
           "lines": "L8387–8617",
           "section": "E the two common birds to the dropped blankets, F the Pigskin Library through Khartoum, March 15, 1910",
-          "reading": "Turn the claimed inference backward on five possible homes for one coat and forward on several coats in one place. The blankets are dropped when the men themselves think they are close. Preserve the admission about titles from memory and the press of one book on the choice of the next. Read both footnotes against the supposed four universal favorites and take Dante’s list seriously enough to dissent."
+          "reading": "Turn the claimed inference backward on five possible homes for one coat and forward on several coats in one place. The blankets are dropped when the men themselves think they are close. Preserve the admission about titles from memory and the press of one book on the choice of the next. Read both footnotes against the supposed four universal favorites and take Dante’s list seriously enough to dissent. At pp. 525–527, L8566–8592, restore the critic’s three classes and the admission about Kipling. Keep Eliot’s actual choices, the fifty-foot refusal, the final renewed praise and the question of what the list purports to be. No tally of books finished follows."
         }
       ],
       "id": "T03"
@@ -2148,7 +2190,7 @@
         {
           "id": "N23",
           "episode": "cambridge-football",
-          "locator": "Cambridge Union, May 26, L2662–2686 and L2811–2832",
+          "locator": "Cambridge Union, May 26, L2662–2686, L2724–2740 and L2811–2832",
           "role": "other speaker",
           "cue": "An undergraduate’s fear, a rider’s excuse and the speaker’s return to the first objection",
           "claim": "Turn the audience’s warning into permission to speak and wait until after the sermon to acknowledge the offense.",
@@ -2159,7 +2201,7 @@
           "episode": "cambridge-football",
           "locator": "Cambridge Union, L2697–2726",
           "role": "support",
-          "claim": "Attach the reversal to a word the enthusiasts use to describe their achievement.",
+          "claim": "Start with what killing has to do with sentiment. Undo the verb for the game’s development. Want the change all the more for detesting the men who would abolish the sport.",
           "home": "references/voice/texture.md#Undevelop the game a little"
         },
         {
@@ -2242,13 +2284,13 @@
           "locator": "Cambridge, L2724–2740",
           "role": "other speaker",
           "cue": "The correction from the room supplies the turn",
-          "claim": "Make the exaggerated compliment land on the more deserving classmate. Let the house put you right about its own victory. Take up the first sentence again.",
+          "claim": "Put the honors on the classmate. Meet the Cambridge correction with a confession of partiality and go straight back to how much can be done with ordinary powers.",
           "home": "references/voice/texture.md#Which university won?"
         },
         {
           "id": "N1074",
           "episode": "four-possessions",
-          "locator": "Guildhall, L2905–2939, with T03 L7616–7638",
+          "locator": "Guildhall, L2905–2939, with African Game Trails L7616–7638",
           "role": "support",
           "claim": "Put the local official’s advantage ahead of the instruction to his distant superiors. Name their remedy and his claim on them during his tenure.",
           "home": "references/framework/decisions.md#While you keep the Governor"
@@ -2332,7 +2374,7 @@
         {
           "lines": "L2646–3148",
           "section": "Berlin’s farewell, Cambridge, Guildhall, Oxford to the demand that history become a science",
-          "reading": "Retain the game the guest wants changed because he likes it. Use the correction shouted by the undergraduates and the tumbler. Follow the compliment to the absent governor into an injunction to London. At Oxford turn mixed ancestry into a test over time of spiritual kinship and distinguish pure from applied science."
+          "reading": "Retain the game the guest wants changed because he likes it. Use the correction shouted by the undergraduates and the tumbler. Follow the compliment to the absent governor into an injunction to London. At Oxford turn mixed ancestry into a test over time of spiritual kinship and distinguish pure from applied science. At Cambridge the polite rider in the story has left his glasses behind. The student fears a sermon. The guest takes up the room’s correction of Oxford to Cambridge, returns to his capacities and by the close gladly admits he has preached. See L2662–2687, L2697–2740 and L2811–2832."
         },
         {
           "lines": "L3149–3667",
@@ -3666,7 +3708,7 @@
         },
         {
           "id": "O128",
-          "episode": "machine-club",
+          "episode": "murray-first-assembly",
           "locator": "Practical Politics, L653–665 and L691–705",
           "role": "support",
           "claim": "Accept the social description for the purpose of discovering who does the governing. Earn the pronoun through repeated visits, the return after election, an equal stake and fun.",
@@ -3933,9 +3975,9 @@
         {
           "id": "O160",
           "episode": "anthracite",
-          "locator": "Social and Industrial Justice, L4289–4291 and L4303–4307",
+          "locator": "Social and Industrial Justice, L4289–4295 and L4303–4307",
           "role": "support",
-          "claim": "Distinguish the spokesman from his instructions. Reopen the point conceded to be impossible. Make the publicly defensible qualification carry the joke.",
+          "claim": "Keep the relief and derision in the sudden distinction between the man and his title. Follow the solemn absurdity out to Bishop Spalding and the genuine sociologist.",
           "home": "references/voice/architecture.md#A sociologist with practical experience"
         },
         {
@@ -4115,7 +4157,7 @@
           "episode": "N169",
           "locator": "The New York Police, L1747–1749",
           "role": "support",
-          "claim": "Date the comparison, let the reader make a flattering mistake and then bring the quarrel up to the year in which an innocent relative’s promotion is at issue.",
+          "claim": "Date the compliment and let the reader discover what it means. Come back to the entirely separate merits of the kinsman and a kindness the younger man remembered after the Commissioner left.",
           "home": "references/voice/texture.md#An eleventh-century nobleman"
         },
         {
@@ -4163,9 +4205,9 @@
         {
           "id": "N176",
           "episode": "best-books",
-          "locator": "Outdoors and Indoors, L2971–2979 and L3119–3123",
+          "locator": "Outdoors and Indoors, L2971–2979 and L3111–3123",
           "role": "support",
-          "claim": "Join two pleasures often opposed in talk. Bring each within modest means. Move from the specialist’s subject to the question he has to answer about other men.",
+          "claim": "Turn from the special subjects to the most urgent need of a public man. Give him poetry and novels first. Enjoyment need be neither costly nor at odds with serious study.",
           "home": "references/framework/lenses.md#Where the statesman goes for human nature"
         },
         {
@@ -4308,7 +4350,7 @@
           "locator": "Applied Idealism, L1509–1519 and L1522–1529",
           "role": "revision",
           "cue": "increased conviction, with Antin’s dissent",
-          "claim": "Specify the distance traveled. Keep equal rights, different obligations, a dissenting friend and the demand for competent use together.",
+          "claim": "Keep the changed degree of conviction, the unaltered domestic obligations and Antin’s dissent. The exercise of a right matters most to him. His purported contrast to Haiti exposes the racial limits to this reasoning.",
           "home": "references/framework/lenses.md#What changed about woman suffrage"
         },
         {
@@ -4622,18 +4664,18 @@
         },
         {
           "id": "N1218",
-          "episode": "N1218",
-          "locator": "Applied Idealism, January 3, 11 and 21, 1913, L1531–1563",
+          "episode": "mother-letters",
+          "locator": "Applied Idealism, January 11, 1913, L1545–1559",
           "role": "support",
-          "claim": "Take seriously the complainant’s correction of a public exhortation. Except the verdict on herself. Give her something for a private conversation and leave her the choice of the listener.",
+          "claim": "Dismiss the verdict the letter itself disproves. Spare her a judgment of her own husband and give the unqualified name for the conduct she describes. Return both letters for her to use.",
           "home": "references/voice/stance.md#The letter which disposed of one charge"
         },
         {
           "id": "N1220",
           "episode": "police-exams",
-          "locator": "The New York Police, L1627–1637 and Applied Idealism L1379",
+          "locator": "The New York Police, L1627–1639 and Applied Idealism L1379",
           "role": "support",
-          "claim": "Retain the admission against a method one advocates. Distinguish inducing someone fit to enter the competition from procuring him the place.",
+          "claim": "The proper intervention is recruiting. Keep the family’s use of the job and the new friends’ common judgment on the prize fight. Promotions depend on a less easily policed test.",
           "home": "references/framework/inquiry.md#The worse difficulty with the better test"
         },
         {
@@ -4865,7 +4907,7 @@
           "episode": "best-books",
           "locator": "Outdoors and Indoors, L3107, L3135–3147 and L3229–3241",
           "role": "support",
-          "claim": "Concede the comparative advantage claimed and then inquire about the destination. Reverse the relation of profit and pleasure between reading and a household.",
+          "claim": "Concede the distance and dismiss the destination. Compare even the Presidency to the household, with a proviso. Reverse the relation of profit and pleasure between reading and a life.",
           "home": "references/framework/lenses.md#Suppose he does travel farthest"
         },
         {
@@ -5098,7 +5140,7 @@
         {
           "id": "N1289",
           "episode": "arbitration",
-          "locator": "The Peace of Righteousness, L4911–4913, compare T32 L6756–6811",
+          "locator": "The Peace of Righteousness, L4911–4913, compare Progressive Principles L6756–6811",
           "role": "support",
           "claim": "Test the obligation to arbitrate where one thinks the other party has a particularly poor case.",
           "home": "references/framework/decisions.md#The dispute which we are right about"
@@ -5151,6 +5193,49 @@
           "cue": "Do not turn the rule about appointments into an unbroken rule against personal intervention. The request and the musical judgment are the visitor’s.",
           "claim": "Keep the last admission alongside the comic grievance. He reports granting a favor concerning a friend’s nephew but does not say what act followed.",
           "home": "references/voice/stance.md#A petitioner with two cigars"
+        },
+        {
+          "id": "R05",
+          "episode": "best-books",
+          "locator": "Outdoors and Indoors, L3097–3109",
+          "role": "support",
+          "claim": "Enter a private collection by way of the wrong room. What consigned the books there makes them a delight. A collection of personal pride finds practically no admirers.",
+          "home": "references/voice/architecture.md#The best place to browse at Sagamore"
+        },
+        {
+          "id": "R04",
+          "episode": "murray-first-assembly",
+          "locator": "Practical Politics, L677–691 and L703–705",
+          "role": "other speaker",
+          "claim": "The chief of the opposition, beaten in turn, joins the canvass. Leave to the man who secured the nomination the right to take his candidate off the street. End on the outcome.",
+          "home": "references/voice/architecture.md#The whole of my canvass on Sixth Avenue",
+          "cue": "The saloon-keeper’s grievance and Joe Murray’s distribution of the work as I remember them"
+        },
+        {
+          "id": "R06",
+          "episode": "mother-letters",
+          "locator": "Applied Idealism, January 3, 1913, L1531–1543",
+          "role": "other speaker",
+          "claim": "Restore the question about what to tell the daughters and the demand on the public speaker. The account of two minds growing apart and of the household’s conduct is hers.",
+          "home": "references/voice/stance.md#What a Progressive’s wife wanted said to the men",
+          "cue": "The mother’s letter, including her report of her husband’s words"
+        },
+        {
+          "id": "R07",
+          "episode": "mother-letters",
+          "locator": "Applied Idealism, January 21, 1913, L1561",
+          "role": "other speaker",
+          "claim": "The correspondent wants her own story used for others. Distinguish the encouragement she reports from the family conversation she does not report.",
+          "home": "references/voice/stance.md#The use she wished made of her story",
+          "cue": "Her reply to the letter and the gift of the book"
+        },
+        {
+          "id": "R08",
+          "episode": "mother-letters",
+          "locator": "Applied Idealism, L1529 and L1561–1565",
+          "role": "support",
+          "claim": "After leaving the lesson to the two letters, return to the husband’s supposed growth and ask which way he grew. The aside is the last word in the chapter.",
+          "home": "references/voice/stance.md#Parenthetically, about outgrowing one’s wife"
         }
       ],
       "continuous_reading": [
@@ -5172,7 +5257,7 @@
         {
           "lines": "L582–742",
           "section": "The Vigor of Life from the proposed alternative test, Practical Politics through Peter Kelly’s early alignment",
-          "reading": "The letter runs through its forecast of the effect of twenty years of enforcement. Roosevelt makes a separate judgment on the subsequent retreat. Separate Marryat’s general lesson, his own rehearsal and comparison with exceptional talent. The earlier anonymous dockworker X story has a close parallel in the account of Murray with different figures. Distinguish the methods by which nearby legislators came to be independent."
+          "reading": "The letter runs through its forecast of the effect of twenty years of enforcement. Roosevelt makes a separate judgment on the subsequent retreat. Separate Marryat’s general lesson, his own rehearsal and comparison with exceptional talent. The earlier anonymous dockworker X story has a close parallel in the account of Murray with different figures. Distinguish the methods by which nearby legislators came to be independent. At L677–705 the same Joe Murray defeats the reformers, wins the nomination for their man, removes him from a canvass he is ruining and becomes a friend. Keep the two streets, the outcome and the admission about needs neither man saw in 1881."
         },
         {
           "lines": "L743–877",
@@ -5197,17 +5282,17 @@
         {
           "lines": "L1308–1453",
           "section": "Applied Idealism, Grosvenor through Hanna’s fulfillment of his undertaking",
-          "reading": "The strongest point about the Baltimore story is that the defense makes its verification independent of the accuser naming his informant. Follow a threatened removal into another office. The distinction between an open leader and a hidden boss is crucial to the turn towards local services supplied by the latter."
+          "reading": "The strongest point about the Baltimore story is that the defense makes its verification independent of the accuser naming his informant. Follow a threatened removal into another office. The distinction between an open leader and a hidden boss is crucial to the turn towards local services supplied by the latter. L1417 supplies typical services to a widow and a boy in trouble. Preserve them as possibilities. The proposed reformer has to meet the claim of an existing friendship."
         },
         {
           "lines": "L1454–1613",
           "section": "Applied Idealism from Quay to the January correspondence and The New York Police through the power to appoint",
-          "reading": "The request to intervene for the Delawares gives Quay a more telling test than assurances of legislative support. The argument about individual and collective action comes from a later vantage point than his first efforts at reform. The mother’s letter and the reply turn the exhortation to duty around. In the police story separate the dual appointments, the city-wide priorities, the divided command and the use of apparent power."
+          "reading": "The request to intervene for the Delawares gives Quay a more telling test than assurances of legislative support. The argument about individual and collective action comes from a later vantage point than his first efforts at reform. The mother’s letter and the reply turn the exhortation to duty around. In the police story separate the dual appointments, the city-wide priorities, the divided command and the use of apparent power. At L1509–1565 equal access to employment and the insistence on a domestic vocation stand together. The change on suffrage concerns warmth of support. Separate January 3, 11 and 21, 1913. The mother asks what to tell her daughters, the reply sends both letters back to her, she describes the effect upon herself and Roosevelt recovers the last word in a parenthesis. No family reconciliation is reported."
         },
         {
           "lines": "L1614–1775",
           "section": "The New York Police, recruitment and gallantry through the liquor dealers’ agreement",
-          "reading": "Take the comparison between entrance and promotion one step further by naming the vulnerability in the better method. Compare the two jumps down the same opening and the two unarmed captures, the bicycle riders and the officer at the fire. Separate finding the practitioners from proving the cases. The liquor dealers’ agreement matches the earlier narrative."
+          "reading": "Take the comparison between entrance and promotion one step further by naming the vulnerability in the better method. Compare the two jumps down the same opening and the two unarmed captures, the bicycle riders and the officer at the fire. Separate finding the practitioners from proving the cases. The liquor dealers’ agreement matches the earlier narrative. At L1623–1639 the priest and the Methodist minister can inspect the examination papers. Retain the common choice of Fitzsimmons by Roosevelt and Otto Raphael and the later grateful telegram of Jerry Sullivan at L1747–1749 as different matters."
         },
         {
           "lines": "L1776–1919",
@@ -5252,7 +5337,7 @@
         {
           "lines": "L3096–3247",
           "section": "Outdoors and Indoors, books through the family, and The Presidency to fitness of inherited officeholders",
-          "reading": "He admits to the limits of his own forecasts of literary taste. The author of the local maxim is not established. The child’s semantic field, the narrator who registers what adults miss and the changed effect of one story in different mouths give distinct family procedures. Separate the timing of the telegram from the later news of death."
+          "reading": "He admits to the limits of his own forecasts of literary taste. The author of the local maxim is not established. The child’s semantic field, the narrator who registers what adults miss and the changed effect of one story in different mouths give distinct family procedures. Separate the timing of the telegram from the later news of death. The gun-room in L3097–3109 is a pleasure on account of the very miscellany that sent the books upstairs. Few share his pride in the big-game collection. L3111–3241 moves among books, children and the reception of their stories by different listeners."
         },
         {
           "lines": "L3248–3399",
@@ -5287,12 +5372,12 @@
         {
           "lines": "L4252–4405",
           "section": "Social and Industrial Justice, employers’ liability to the union as a democratic agency",
-          "reading": "The burden of defending a public policy is a separate question from its constitutionality. The cases of substitutes for coal, trust in the award and the publicity required by an intervention differ. Verify T1 count against the list and distinguish Gray from the contingency involving Cleveland and Schofield."
+          "reading": "The burden of defending a public policy is a separate question from its constitutionality. The cases of substitutes for coal, trust in the award and the publicity required by an intervention differ. Verify T1 count against the list and distinguish Gray from the contingency involving Cleveland and Schofield. At L4295–4307 distinguish the nomination of a labor leader as a sociologist from Wright’s appointment as recorder and eventual addition to the commission."
         },
         {
           "lines": "L4406–4577",
           "section": "Social and Industrial Justice, criticisms of the union through wages and dividends",
-          "reading": "Read the preference for joining a bad union beside Miller’s reinstatement. The shoe machine tests the maximum two ways. Compare access for the men from Butte with the actual order in Arizona. Separate the letters to two friends, the indictment from the judgment of character, and the railway investigation from the subsequent claim about its success."
+          "reading": "Read the preference for joining a bad union beside Miller’s reinstatement. The shoe machine tests the maximum two ways. Compare access for the men from Butte with the actual order in Arizona. Separate the letters to two friends, the indictment from the judgment of character, and the railway investigation from the subsequent claim about its success. The two grounds in L4433 come from communications by labor organizations. Gompers and the committee hear a final refusal on one and a reservation on the other."
         },
         {
           "lines": "L4578–4763",
@@ -5317,7 +5402,7 @@
         {
           "lines": "L5230–5336",
           "section": "Conclusion on administrative control, The Control of Corporations and The New Freedom, The Blaine Campaign",
-          "reading": "The demand for particulars is clearest on the text of the platform, the chronology of Perkins and the final transfer of attention to Wilson’s performance. Distinguish his interpretation of the proposed limit from an explicit Wilson pledge. Harper and the route from Chicago close the book."
+          "reading": "The demand for particulars is clearest on the text of the platform, the chronology of Perkins and the final transfer of attention to Wilson’s performance. Distinguish his interpretation of the proposed limit from an explicit Wilson pledge. Harper and the route from Chicago close the book. Keep the algebraic signs before the demand for a sentence warranting the disputed proposition at L5271–5283. At L5335 Harper reports a shared journey to New York. Roosevelt denies it, distinguishes the destinations and dates his agreement with Lodge to before the convention."
         }
       ],
       "id": "T09"
@@ -5543,7 +5628,7 @@
           "episode": "service-and-insurance",
           "locator": "III, L3083–3126 and L3187–3252",
           "role": "support",
-          "claim": "Keep separate the general liability, the service required of each and the political consequence claimed for refusing the obligation.",
+          "claim": "Let the tax collector answer the appeal to volunteer. Distinguish a position of greatest service from an exemption. Keep the Kansas correspondent’s wish to include girls and the refusal on which Roosevelt would deprive a man of the vote.",
           "home": "references/framework/decisions.md#Who goes under the same dog tent?"
         },
         {
@@ -5716,7 +5801,7 @@
         {
           "lines": "L2332–3261",
           "section": "II ending and III on defense through the Washington plan",
-          "reading": "Both courses have dangers. Distinguish the certainty ascribed to the cost of weakness from the explicitly qualified prospect of deterrence at L2461. The military, diplomatic and industrial programs are connected through the allocation of responsibilities. Preserve the employer’s double advantage, comic hose, special meaning of universal service and voting sanction. Jefferson and Monroe are quoted, Palmer is reporting on squadron actions and the Kansas widow is an anonymous contributor introduced via Mrs Roosevelt. The principle that conditions which kill also damage survivors is separate from the proposed military screening proxy."
+          "reading": "Both courses have dangers. Distinguish the certainty ascribed to the cost of weakness from the explicitly qualified prospect of deterrence at L2461. The military, diplomatic and industrial programs are connected through the allocation of responsibilities. Preserve the employer’s double advantage, comic hose, special meaning of universal service and voting sanction. Jefferson and Monroe are quoted, Palmer is reporting on squadron actions and the Kansas woman is an anonymous contributor introduced via Mrs Roosevelt. The principle that conditions which kill also damage survivors is separate from the proposed military screening proxy. At L3093–3113 and L3193–3245 the anonymous Kansas woman would include girls. The analogy with paying taxes and the consequence for a man who rejects the military obligation are Roosevelt’s."
         },
         {
           "lines": "L3262–4239",
@@ -6498,7 +6583,7 @@
           "episode": "prowess-and-shame",
           "locator": "V, L7167–7231",
           "role": "support",
-          "claim": "Allow the kind man just time enough to collect an unanswerable consolation. Answer it and end the ride.",
+          "claim": "Start the miss with an inexcusable omission. Give the companion’s disfavor time to work up to a cheap consolation. Answer it and finish the ride in silence.",
           "home": "references/voice/texture.md#I had not done my best"
         },
         {
@@ -6679,7 +6764,7 @@
         {
           "lines": "L7034–7915",
           "section": "V, wounded bucks to return by the valley of the wounded doe",
-          "reading": "His man charged and saved by dog. Use local name in its local sense. Two bucks in almost identical places, four misses, attention to the precise spot. Difference between duties of riders and guns. Separate tracks appropriate to different hours, switch from feeding grounds to beds. Keep the hunter’s self-criticism when he has nearly given up the doe."
+          "reading": "His man charged and saved by dog. Use local name in its local sense. Two bucks in almost identical places, four misses, attention to the precise spot. Difference between duties of riders and guns. Separate tracks appropriate to different hours, switch from feeding grounds to beds. Keep the hunter’s self-criticism when he has nearly given up the doe. The page images at PDF 174–175, printed 154–155, settle the broken line order at L7167–7231. The relief his companion tries to offer comes only after a few hundred yards. The retort concerns whether he has done his best. The rest of the ride passes in silence."
         },
         {
           "lines": "L7916–8865",
@@ -6767,7 +6852,7 @@
           "episode": "two-periods",
           "locator": "Hunting in the Cattle Country, L8560–8691",
           "role": "revision",
-          "cue": "The same ranch account recurs with adjusted dates and estimates in T22 V, L6346–6414. The ratios are estimates of the bag.",
+          "cue": "The ranch account recurs with adjusted dates and estimates in Outdoor Pastimes V, L6346–6414. The ratios are estimates of the bag.",
           "claim": "Distinguish a change in shares from a change in stock and ask how the disappearance of one animal redirects the hunter to another.",
           "home": "references/framework/mechanisms.md#A deer for a deer"
         },
@@ -9171,7 +9256,7 @@
         {
           "lines": "L4497–5196",
           "section": "III to end and IV through White Eye",
-          "reading": "No witness stayed by the steer. Keep the estimate of the two roles conditional. For apparent contradictions among authorities try varying the relative extent of habitat, locality, season and age. He needs dawn for his own horse journey. Retain the new case where all bands can see one another."
+          "reading": "No witness stayed by the steer. Keep the estimate of the two roles conditional. For apparent contradictions among authorities try varying the relative extent of habitat, locality, season and age. He needs dawn for his own horse journey. Retain the new case where all bands can see one another. At L4678–4776 allow the possibility of a different experience while refusing the statement about the rarity of fights among bull wapiti."
         },
         {
           "lines": "L5197–5889",
@@ -9186,7 +9271,7 @@
         {
           "lines": "L6614–7299",
           "section": "VI from the willow pool through the wounded buck",
-          "reading": "Lake feeding changes without complete migration. His ranking of sports increases with the breadth and kind of demands even if a specialty is harder. Set the boy’s first success beside the disapproval of the method. The exception to the rule of waiting turns on the failing light and the different object of following."
+          "reading": "Lake feeding changes without complete migration. His ranking of sports increases with the breadth and kind of demands even if a specialty is harder. Set the boy’s first success beside the disapproval of the method. The exception to the rule of waiting turns on the failing light and the different object of following. At L6770–6808 and L6877–6931 the ranking of the whitetail can remain unsettled while its sight admits of a very definite comparison."
         },
         {
           "lines": "L7300–8010",
@@ -9226,12 +9311,12 @@
         {
           "lines": "L12333–13051",
           "section": "XII end and XIII through Burroughs’s visit",
-          "reading": "Jackson saw the grip loosen before the end. The letter and the author’s inserted note disagree about cattle. Young distinguishes wild and penned animals. Track, sound and an observer next door extend the reach of the eye. Capturing one specimen requires a second judgment after the identification."
+          "reading": "Jackson saw the grip loosen before the end. The letter and the author’s inserted note disagree about cattle. Young distinguishes wild and penned animals. Track, sound and an observer next door extend the reach of the eye. Capturing one specimen requires a second judgment after the identification. L12449–12486 preserves Norboe’s count at the den without inferring the exact arrangement. At L12959–13041 the women’s return to the warbler settles the identification for Roosevelt. He fears that other observers will discount their authority. The mockingbird comparison limits his justification for shooting."
         },
         {
           "lines": "L13052–13561",
           "section": "XIII remainder, note 8 and transcriber’s notice",
-          "reading": "Compare four successive observations of nesting against earlier non-observations. The two pigeon dates must remain distinct. A three-day hunt can end with an easy shot. The last paragraph goes further than the appointment rule generally allows."
+          "reading": "Compare four successive observations of nesting against earlier non-observations. The two pigeon dates must remain distinct. A three-day hunt can end with an easy shot. The last paragraph goes further than the appointment rule generally allows. At L13443–13477 use the very photograph which misrepresents Roswell to make a less assured defense of the rider."
         }
       ],
       "id": "T22"
@@ -9382,7 +9467,7 @@
         {
           "lines": "L1999–2661",
           "section": "Tolstoy end, A Southerner’s View, The Thraldom of Names, Give Me Neither and transcription note",
-          "reading": "The Dawson review asks for critics as well as an audience. The attribution to Steevens is explicitly condensed and interrupted. The railway monopoly and the reaction that did not follow the Commune are fully stated here. Keep the graduated inheritance tax with the succeeding piece."
+          "reading": "The Dawson review asks for critics as well as an audience. The attribution to Steevens is explicitly condensed and interrupted. The railway monopoly and the reaction that did not follow the Commune are fully stated here. Keep the graduated inheritance tax with the succeeding piece. At L2595–2651 the grounds for honoring a fortune, the claim of the heir and the risk of driving young reformers into revolution call for distinct judgments. The example drawn from Kropotkin is Roosevelt’s reading of the memoir."
         }
       ],
       "id": "T23"
@@ -9745,10 +9830,10 @@
         },
         {
           "id": "N568",
-          "episode": "N568",
+          "episode": "dakota-stops-1903",
           "locator": "Medora, April 7, 1903, L11129–11157",
           "role": "support",
-          "claim": "Date the relationship by the height of the children. Let recognition do the work of a formal tribute, then stop to greet the people.",
+          "claim": "Date the relationship by the height of the children. After asking for time to shake hands, dwell on the old night guard. Narrow the State to this end of it and tell the neighbors how it feels to be back.",
           "home": "references/voice/texture.md#A middling old settler"
         },
         {
@@ -9814,6 +9899,14 @@
           "role": "support",
           "claim": "Identify an irreplaceable exception to wise use and name the particular action to forgo. Give ordinary woodland a different rule.",
           "home": "references/framework/decisions.md#Which forest, and which tree?"
+        },
+        {
+          "id": "R09",
+          "episode": "dakota-stops-1903",
+          "locator": "Jamestown, April 7, 1903, L11158–11230",
+          "role": "support",
+          "claim": "A letter of thanks suggests the topic. Object to the name commonly given the legislation, go from the two shippers to the third party in a public settlement, and return to pride in the people and the chance the law can offer.",
+          "home": "references/voice/texture.md#A word of thanks from a labor organization"
         }
       ],
       "continuous_reading": [
@@ -9885,7 +9978,7 @@
         {
           "lines": "L10634–11451",
           "section": "Sioux Falls close, Fargo, Medora, Jamestown, Yellowstone and Omaha opening",
-          "reading": "Intervention in labor shifts with conditions. Separate proposed Washington and Navy rules from enacted car safety rules. Fargo crediting the civil government uses Rizal and turns to the General Staff. At Medora cut the talk to shake hands. Jamestown returns to the letter and arbitral record. Yellowstone pairs ownership with winter access and distinguishes benefits outside its boundary. Omaha begins on Grant’s anniversary."
+          "reading": "Intervention in labor shifts with conditions. Separate proposed Washington and Navy rules from enacted car safety rules. Fargo crediting the civil government uses Rizal and turns to the General Staff. At Medora cut the talk to shake hands. Jamestown returns to the letter and arbitral record. Yellowstone pairs ownership with winter access and distinguishes benefits outside its boundary. Omaha begins on Grant’s anniversary. On April 7, 1903, L11129–11230 the President asks to keep time for handshakes before reminiscing at Medora. At Jamestown a union’s letter starts the talk. He objects to the name for the laws, adds the public to a dispute and returns to pride in his listeners."
         },
         {
           "lines": "L11452–12281",
@@ -10023,7 +10116,7 @@
         {
           "id": "N595",
           "episode": "rate-revision",
-          "locator": "Second session, Fifty-seventh Congress, L7280–7298, compare volume I, T25 L6511–6519 and L10340–10349",
+          "locator": "Second session, Fifty-seventh Congress, L7280–7298, compare Presidential Addresses I L6511–6519 and L10340–10349",
           "role": "revision",
           "cue": "The second session message qualifies the absolute statement at Cincinnati and precedes the report of action at Minneapolis.",
           "claim": "Give a narrow change its actual office. A measure of little ordinary effect may be justified for the occasion when it matters.",
@@ -10783,8 +10876,8 @@
         },
         {
           "id": "N691",
-          "episode": "N691",
-          "locator": "The Children of the Night, L9962–10010, L10042–10095 and L10174–10178",
+          "episode": "robinson-and-kermit",
+          "locator": "The Children of the Night, L9962–10011, L10042–10096 and L10172–10174",
           "role": "support",
           "claim": "Shift the certainty from explanation to pleasure. Put a local image beside a very old feeling. Give the small volume its due and keep the larger question open.",
           "home": "references/voice/texture.md#Precisely how far I am sure of a poem"
@@ -10910,7 +11003,7 @@
         {
           "lines": "L9800–10720",
           "section": "Annual message end, Children of the Night, juvenile and education addresses, January reports and requests through Manassas and opening February engineering choice",
-          "reading": "The canal route and feasibility precede choice of type. Separate authorized total from spendable appropriation. Follow the cost of cable news into diplomacy. Separate Robinson’s lines from the verdict on sustained power. The January appraisal defends staff, compares administrative preparedness and distinguishes the incidental value of drill. Manassas credits Dean. Keep the two engineering votes separate."
+          "reading": "The canal route and feasibility precede choice of type. Separate authorized total from spendable appropriation. Follow the cost of cable news into diplomacy. Separate Robinson’s lines from the verdict on sustained power. The January appraisal defends staff, compares administrative preparedness and distinguishes the incidental value of drill. Manassas credits Dean. Keep the two engineering votes separate. Keep the uncertainty of interpretation beside the certainty of pleasure in Luke Havergal, and read through L10172–10174 before judging the reach of the praise. The given name at L9983 differs from Edwin in A Bully Father L1323."
         },
         {
           "lines": "L10721–11568",
@@ -12901,10 +12994,10 @@
         {
           "id": "N29",
           "episode": "sheriffs-work",
-          "locator": "VIII, the missing boat, L6954–7107, L7372–7404 and L7860–7900",
+          "locator": "VIII, the missing boat, L6954–7107, L7372–7404 and L7858–7900",
           "role": "other speaker",
           "cue": "The pursuer’s inference and the prisoner’s letter",
-          "claim": "Separate proof of loss, the inference about who took the boat and the explanation offered for taking it.",
+          "claim": "The horse-stealing charge could be false, the threat real and the boat stolen. Let their confidence in escape determine the pursuit, then let the prisoner explain what stopped him from asking for help.",
           "home": "references/framework/inquiry.md#What the red mitten failed to explain"
         },
         {
@@ -12934,7 +13027,7 @@
         {
           "id": "N33",
           "episode": "sheriffs-work",
-          "locator": "VIII, the conversation and footnote, L7690–7718 and L7860–7900",
+          "locator": "VIII, the conversation and footnote, L7690–7718 and L7858–7900",
           "role": "other speaker",
           "cue": "Finnigan’s remark and a letter attributed to one of the prisoners",
           "claim": "Give a captive’s pride the room it claims without pretending the two men were free to come and go on the same terms.",
@@ -13169,12 +13262,12 @@
         {
           "lines": "L6391–7400",
           "section": "VII remainder, VIII through the approach to camp",
-          "reading": "The final hedge on Manitou’s encounter matters. Compare the horse reprisals with what the two cowboys discuss. The author concedes innocent hangings while praising the result. Separate the current morning’s rise from the March 1886 break. The steersman’s protest at the wind is overheard, while the earlier boast about the hunters’ power is a generalization."
+          "reading": "The final hedge on Manitou’s encounter matters. Compare the horse reprisals with what the two cowboys discuss. The author concedes innocent hangings while praising the result. Separate the current morning’s rise from the March 1886 break. The steersman’s protest at the wind is overheard, while the earlier boast about the hunters’ power is a generalization. At L6954–7107 and L7372–7404 the mitten, rope end and two boats belong to the account of the pursuit. They cannot decide the separate horse-stealing charge."
         },
         {
           "lines": "L7401–8382",
           "section": "VIII end and prisoner’s letter, IX antelope through the lost camp",
-          "reading": "At the jam local observation defeats the first explanation. In the letter the captive says a leak, a feared mob and expected refusal of help account for the taking. Keep it as his version. Observe concentration on burns, pressure on survivors and the brief period in which a kid relies on concealment."
+          "reading": "At the jam local observation defeats the first explanation. In the letter the captive says a leak, a feared mob and expected refusal of help account for the taking. Keep it as his version. Observe concentration on burns, pressure on survivors and the brief period in which a kid relies on concealment. At L7858–7900 read to the end of the captive’s account. His explanation of the taking is distinct from the pursuer’s. The Winchester is his picture of what might have happened had he asked for help. Only one of the men is identified as the correspondent, without a name."
         },
         {
           "lines": "L8383–9388",
@@ -13867,7 +13960,7 @@
           "episode": "yellowstone",
           "locator": "The Wapiti, L5491–5502 and L5932–5960",
           "role": "revision",
-          "cue": "Later distinction between bands from T22 VIII and IX, L8513–8535, L8848–8862 and L9766–9795.",
+          "cue": "Later distinction between bands in Outdoor Pastimes VIII and IX, L8513–8535, L8848–8862 and L9766–9795.",
           "claim": "Draw the boundary a second time for the season in which the animals must get their food.",
           "home": "references/framework/decisions.md#A reserve for the wrong season"
         },
@@ -15391,7 +15484,7 @@
           "episode": "progressive-remedies",
           "locator": "Osawatomie L6728–6956 and Colorado legislature L8771–8998",
           "role": "revision",
-          "cue": "In 1910 he insists on publication before election. See the refusal in September 1908, T31 L45701–46188.",
+          "cue": "In 1910 he insists on publication before election. See the refusal in September 1908, Presidential Addresses VII L45701–46188.",
           "claim": "Test a popular device with the unscrupulous candidate already in the race. Work backward from when the people will have the opportunity of acting on what they learn.",
           "home": "references/framework/decisions.md#The honest man in the direct primary"
         },
@@ -16010,7 +16103,7 @@
         {
           "id": "N1838",
           "episode": "campaign-money",
-          "locator": "The Eighth and Ninth Commandments in Politics, May 12, 1900, L387–391, compared with annual message, December 5, 1905, T28 L7833–7891",
+          "locator": "The Eighth and Ninth Commandments in Politics, May 12, 1900, L387–391, compared with the annual message of December 5, 1905, Presidential Addresses IV L7833–7891",
           "role": "revision",
           "cue": "The earlier remedy and the changed recommendation, without an invented account of the conversion",
           "claim": "Preserve the change in remedy. Set the objection to an unenforceable prohibition beside the later argument about whose money was spent. The test for favors survives both positions.",
@@ -16131,7 +16224,7 @@
         {
           "lines": "L394–491",
           "section": "End of Eighth and Ninth, Best and Good, Promise and Performance, American Boy, Military Preparedness opening",
-          "reading": "Truth in the impression reinforces the case against indiscriminate attacks. The distinction between policy and principle goes as far as a possible public takeover of utilities. Repeated terms serve the young reader differently. Old fox-hunting anecdote reversed, Kipling judged book by book. Loti embodies two American errors at once."
+          "reading": "Truth in the impression reinforces the case against indiscriminate attacks. The distinction between policy and principle goes as far as a possible public takeover of utilities. Repeated terms serve the young reader differently. Old fox-hunting anecdote reversed, Kipling judged book by book. Loti embodies two American errors at once. L459–471 makes the disagreement about Kipling specific to two books and to a boy’s reading. Compare African Game Trails L8566 for the critic’s ranking of the poems."
         },
         {
           "lines": "L492–561",
@@ -16224,7 +16317,7 @@
           "episode": "hunter-and-settler",
           "locator": "I, L495–562",
           "role": "support",
-          "claim": "Separate the man who opened a way from the people able to hold the ground, even where both figured in the conquest.",
+          "claim": "Preserve Roosevelt’s delight in the hunter’s attraction to a life he helped displace, the hunter’s own retreat and the farms that made conquest last.",
           "home": "references/framework/mechanisms.md#The pioneer who moved on"
         },
         {
@@ -16404,7 +16497,7 @@
         {
           "lines": "L41–977",
           "section": "Dedication through I, ranch provision",
-          "reading": "The likeness of temperate zones and the prominence of exceptions in folk memory are different truths. The hunter as an economic class disappears before every last animal. Identify evidence from tracks only on soil that can register the difference. Compare the goat assessment with VII."
+          "reading": "The likeness of temperate zones and the prominence of exceptions in folk memory are different truths. The hunter as an economic class disappears before every last animal. Identify evidence from tracks only on soil that can register the difference. Compare the goat assessment with VII. L495–562 holds together the hunter’s attraction to the way of life he helped drive out, his own retreat and the work of the settlers who stayed."
         },
         {
           "lines": "L978–1770",
@@ -18838,7 +18931,7 @@
           "episode": "two-democracy-books",
           "locator": "The Pennsylvania election, L61–69",
           "role": "support",
-          "claim": "Distinguish what someone expected a choice to achieve from what it would achieve.",
+          "claim": "Roosevelt asserts his explanation of the vote without any poll of the miners here. Preserve the force of both his attributions and the distinction between the promise he thought they trusted and the prospect he saw.",
           "home": "references/framework/inquiry.md#Why men vote for the machine that defeated their bills"
         },
         {
@@ -18854,7 +18947,7 @@
         {
           "lines": "L9–82",
           "section": "Two Noteworthy Books on Democracy, pp. 648–651 with original book note, English",
-          "reading": "The refusal to abridge opens a comparison of the questions asked. Retain Croly's two questions, the way direct action might renew representatives, and the reach of popular control. Preserve Lippmann's test of organized labor, the distinction between a precedent for national power and regular administration, and the reviewer's rebuke to both books. The wage-earner facing a shut factory and the men at clubs both see the broad colors. Refer only to this review for the conclusions it attributes to the books. One of the spellings of Lippmann differs at L41."
+          "reading": "The refusal to abridge opens a comparison of the questions asked. Retain Croly's two questions, the way direct action might renew representatives, and the reach of popular control. Preserve Lippmann's test of organized labor, the distinction between a precedent for national power and regular administration, and the reviewer's rebuke to both books. The wage-earner facing a shut factory and the men at clubs both see the broad colors. Refer only to this review for the conclusions it attributes to the books. One of the spellings of Lippmann differs at L41. In L61–69 the attribution of a motive to the Pennsylvania voters and the emphatic judgment that they were mistaken are both the reviewer’s. There is no independent canvass of opinion here."
         }
       ],
       "id": "T50"
@@ -18970,7 +19063,7 @@
         {
           "lines": "L7–85",
           "section": "Productive Scholarship, English with four book references",
-          "reading": "Cope and General Alexander expand the class before Taylor narrows it. Church architecture and sagas outlive official intellectual authority. Keep a reservation about the Carolingians and one about Attila. Thayer’s politics does not settle free trade. The scholar who makes play of a life of Cooper has fought at Gettysburg. The Browning verdict depends upon the kind of pleasure, the anthology upon its owner's growing predicament. The references name the four books. No frequency claim from the number of times one reads a poet."
+          "reading": "Cope and General Alexander expand the class before Taylor narrows it. Church architecture and sagas outlive official intellectual authority. Keep a reservation about the Carolingians and one about Attila. Thayer’s politics does not settle free trade. The scholar who makes play of a life of Cooper has fought at Gettysburg. The Browning verdict depends upon the kind of pleasure, the anthology upon its owner's growing predicament. The references name the four books. No frequency claim from the number of times one reads a poet. Joinville’s thirty mortal sins at L19–27 do more for the explanation than the charge of intellectual docility alone. At L59–67 the pleasure of finding omissions, two anthologies for one owner and the swelling edition return the reader to Lounsbury’s achievement."
         }
       ],
       "id": "T52"
@@ -19033,7 +19126,7 @@
       "contributions": [
         {
           "id": "O19",
-          "episode": "two-orders-of-merit",
+          "episode": "chamberlain-review",
           "locator": "The Teutonic thesis, L11–23",
           "role": "dissent",
           "cue": "Chamberlain’s classification under attack",
@@ -19042,7 +19135,7 @@
         },
         {
           "id": "O20",
-          "episode": "two-orders-of-merit",
+          "episode": "chamberlain-review",
           "locator": "The value of the book, L7, L15 and L23–27",
           "role": "support",
           "claim": "Make an uncompromising recommendation after an uncompromising quarrel, giving the reasons for both.",
@@ -19056,13 +19149,21 @@
           "cue": "The danger claimed by Chamberlain and the critic’s reply",
           "claim": "Date the alleged danger before giving the destruction of a rival the credit for saving a civilization.",
           "home": "references/framework/inquiry.md#At what period was Carthage formidable?"
+        },
+        {
+          "id": "R11",
+          "episode": "chamberlain-review",
+          "locator": "The roll of antipathies, L11, and note 9, L37",
+          "role": "support",
+          "claim": "In a footnote to the indictment of Chamberlain’s hatreds, own the pleasure taken in one entirely gratuitous attack. The critic’s preference can stand without an instruction to banish Latin.",
+          "home": "references/voice/stance.md#An antipathy I share with Chamberlain"
         }
       ],
       "continuous_reading": [
         {
           "lines": "L7–37",
           "section": "The Foundations of the Nineteenth Century, English with both notes",
-          "reading": "The translated argument comes through a critic who shares some of the author's prejudices but rejects the category made to fit his likes. Reapply the test to the Normans, then to Fiske’s two kinds of work. Keep the reasons for wanting an untrustworthy book on the shelf. The treatment of Carthage and Corinth supplies a further dated check on retrospective necessity. The Greek and Latin preferences are the reviewer’s."
+          "reading": "The translated argument comes through a critic who shares some of the author's prejudices but rejects the category made to fit his likes. Reapply the test to the Normans, then to Fiske’s two kinds of work. Keep the reasons for wanting an untrustworthy book on the shelf. The treatment of Carthage and Corinth supplies a further dated check on retrospective necessity. The Greek and Latin preferences are the reviewer’s. L11 and note 9 at L37 allow a particularly sharp exception to the indictment of Chamberlain’s hatreds. The derision of the conventional pairing of Latin and Greek belongs to the reviewer too."
         }
       ],
       "id": "T54"
@@ -19115,7 +19216,7 @@
         {
           "id": "O34",
           "episode": "two-sides-of-investigation",
-          "locator": "Hyde and the closing appeal, L67–75 and L133",
+          "locator": "Hyde and the closing appeal, L67–75, L125 and L133",
           "role": "support",
           "claim": "Distinguish a highly personal recommendation from a public demand one does mean to make on others.",
           "home": "references/voice/stance.md#Prescribe the book for oneself"
@@ -19134,7 +19235,7 @@
         {
           "lines": "L7–133",
           "section": "The Search for Truth in a Reverent Spirit, English and book list",
-          "reading": "Reyles, Dwight and the price of toleration. Evolution and its explanations admit different tests. Bernard’s demand for justice on the page denying free will supplies a further use of a neighboring sentence. Keep the writer's practical commitment to accountability. James, Boutroux, Bergson, Hyde and the appeal to worship and work together have distinct roles. The last note denies a plan to review the works generally."
+          "reading": "Reyles, Dwight and the price of toleration. Evolution and its explanations admit different tests. Bernard’s demand for justice on the page denying free will supplies a further use of a neighboring sentence. Keep the writer's practical commitment to accountability. James, Boutroux, Bergson, Hyde and the appeal to worship and work together have distinct roles. The last note denies a plan to review the works generally. At L71–75, L125 and L133 the reader’s gratitude to Hyde is personal and emphatic. The closing demand for liberty of worship and for common work reaches much further. The title comes from the book list."
         }
       ],
       "id": "T55"
@@ -19171,7 +19272,7 @@
           "episode": "a-visit-to-the-exhibition",
           "locator": "The cave drawings, L19–23",
           "role": "support",
-          "claim": "Judge similar results against what was within each maker’s reach and what he was trying to accomplish.",
+          "claim": "The resemblance leads to opposite verdicts. The second judgment turns on an imputation of deliberate imitation and a historical scheme the critic took for granted.",
           "home": "references/framework/inquiry.md#How far has the draughtsman come"
         },
         {
@@ -19204,7 +19305,7 @@
         {
           "lines": "L7–27",
           "section": "An Art Exhibition, English",
-          "reading": "Thank the organizers before quarrelling with the extremists. The American work tests whether the change has freed a serious artist. Keep the rug, the cave paintings, the mantis and the cathedral. The final rush of objects records what the visitor wished to own. Preserve his uncertainty about the labels and the difference between a suspicion about buyers and an observed sale."
+          "reading": "Thank the organizers before quarrelling with the extremists. The American work tests whether the change has freed a serious artist. Keep the rug, the cave paintings, the mantis and the cathedral. The final rush of objects records what the visitor wished to own. Preserve his uncertainty about the labels and the difference between a suspicion about buyers and an observed sale. At L7–27 give Lehmbruck’s figure the value of an extravagant caricature, then put the gargoyle back on the cathedral. Leave the gratitude to the organizers and the unfulfilled shopping list room to develop after the ridicule."
         }
       ],
       "id": "T56"
@@ -19281,7 +19382,7 @@
           "episode": "historical-imagination",
           "locator": "Boston address, L73–81 and L125–137",
           "role": "support",
-          "claim": "Examine the evidence for ordinary life and for what might have deflected its course.",
+          "claim": "Demand an imaginative reconstruction of daily life from its remains. Allow slow change its full weight, then resist a comparison of an equal number of hours with Gettysburg. That comparison is about intensity.",
           "home": "references/framework/inquiry.md#Hides and woollens on a working day"
         },
         {
@@ -19289,7 +19390,7 @@
           "episode": "historical-imagination",
           "locator": "Boston address, L77–89",
           "role": "support",
-          "claim": "Follow a principle into the case in which its author most wants to excuse a favorite.",
+          "claim": "Grant the sermon its power and the book its literary excellence. Track the extra step from admiration to an asserted moral consistency and let the biblical comparison land against Carlyle.",
           "home": "references/framework/inquiry.md#When the moralist changes the meaning of a word"
         },
         {
@@ -19297,7 +19398,7 @@
           "episode": "historical-imagination",
           "locator": "Boston address, L49–57 and L113–121",
           "role": "support",
-          "claim": "An account that stays in the reader’s mind can come to stand for the fact it explains.",
+          "claim": "Roosevelt attributed a revolution in thought chiefly to prose, judging natural selection itself an incomplete explanation. Bring his period view into the argument about a picture displacing the record.",
           "home": "references/framework/mechanisms.md#The explanation that gets onto the bookshelf"
         },
         {
@@ -19305,7 +19406,7 @@
           "episode": "historical-imagination",
           "locator": "Boston address, L129–145",
           "role": "support",
-          "claim": "Identify the rewards offered to local competitors during a long occupation and the rule that outlives it.",
+          "claim": "Ask which rivals a violent occupation rewarded, then what their success cost. Keep the racial and civilizational cast of Roosevelt’s account of despotism, including the comparison with the Tuareg of his own day.",
           "home": "references/framework/mechanisms.md#How a conquered prince wins independence and keeps a despotism"
         },
         {
@@ -19313,7 +19414,7 @@
           "episode": "historical-imagination",
           "locator": "Boston address, L141–153",
           "role": "support",
-          "claim": "Change a procession of distant lives into an account the listeners’ own children will hear.",
+          "claim": "Let sound gather the listeners into the old worlds. Carry the glory past the victor to those who paid for it, then bring the historian to the hearers’ own children and finish on the moral assurance of the address.",
           "home": "references/voice/architecture.md#From the sound of a keel to a judgment on the audience"
         },
         {
@@ -19329,7 +19430,7 @@
         {
           "lines": "L9–161",
           "section": "History as Literature, English with Boston note",
-          "reading": "Trace the dispute about specialization through the surgeon, inscription, Gibbon and what the working day takes. At L81 he expressly compares Gettysburg to an equal duration of common life. At L129–141 the proof by a long history interrupted by conquest concerns Russia. Keep both. The moral issue in Carlyle, Robinson’s authority, the procession of scenes and the future readers looking back at the present take different parts in the address."
+          "reading": "Trace the dispute about specialization through the surgeon, inscription, Gibbon and what the working day takes. At L81 he expressly compares Gettysburg to an equal duration of common life. At L129–141 the proof by a long history interrupted by conquest concerns Russia. Keep both. The moral issue in Carlyle, Robinson’s authority, the procession of scenes and the future readers looking back at the present take different parts in the address. At L49–57 and L113–121 distinguish the claim about persuasiveness and the period judgment on natural selection. Follow the grand procession in L145 through galley slaves to the people whose descendants will read their history at L149–153. This occasion does end in a moral."
         }
       ],
       "id": "T59"
